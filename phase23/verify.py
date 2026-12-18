@@ -51,8 +51,8 @@ def diagnostic(samples):
                 worst_ack_us=max(samples,key=lambda x:x['frame_ack']))
 
 
-def compare(rows):
-    order = ['shared' if x=='prior' else 'split' for x in ORDER]*3
+def compare(rows, order=None):
+    order = order or ['shared' if x=='prior' else 'split' for x in ORDER]*3
     require([r['variant'] for r in rows]==order,'crossover order')
     ids = rows[0]['binaries']
     require(len(ids)==len(set(ids))==2 and all(len(bytes.fromhex(i))==32 for i in ids),'binary identity')
@@ -73,7 +73,7 @@ def compare(rows):
             require(len(v)==100 and all(0<x<math.inf for x in v),'invalid sample')
         require(all(e<=i<=a for e,i,a in zip(d['enqueue'],d['inbox'],d['frame_ack'])),'delivery order')
     result = {}
-    for variant in ('shared','split'):
+    for variant in dict.fromkeys(order):
         group = [r for r in rows if r['variant']==variant]
         release = {s:gate([p95(r['delivery'][s][1::4]) for r in group],limit) for s,limit in gates.items()}
         for label,func in [('median_ms',statistics.median),('p95_ms',p95)]:

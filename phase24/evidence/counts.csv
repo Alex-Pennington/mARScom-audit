@@ -1,0 +1,17 @@
+build,rows,cpu_ns_per_read
+prior,0,22135
+prior,100,57423
+candidate,0,6518
+candidate,100,32153
+candidate,0,4706
+candidate,100,28546
+prior,0,29713
+prior,100,71295
+prior,0,33872
+prior,100,58121
+candidate,0,4539
+candidate,100,30809
+candidate,0,4742
+candidate,100,31073
+prior,0,23056
+prior,100,50608

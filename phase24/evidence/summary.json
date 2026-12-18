@@ -1,0 +1,1486 @@
+{
+  "before": {
+    "shared": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 5.82,
+          "handoff": 1.622,
+          "locks": 4.746,
+          "port": 0.053,
+          "receive": 5.35,
+          "rx_wait": 1.194,
+          "visibility": 8.089,
+          "wake_wait": 1.634
+        },
+        "worst_ack_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 51471,
+          "enqueue": 6473,
+          "enter": 32299,
+          "frame_ack": 105334,
+          "inbox": 30473,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 30883,
+          "rx_wait": 0,
+          "seen": 33578,
+          "trial": 3,
+          "wake": 32192,
+          "wake_wait": 1273
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 16255,
+          "enqueue": 1890,
+          "enter": 11717,
+          "frame_ack": 17782,
+          "inbox": 14100,
+          "locks": 3206,
+          "mode": "ACP127-Z",
+          "post": 5485,
+          "rx_wait": 287,
+          "seen": 15185,
+          "trial": 2,
+          "wake": 11677,
+          "wake_wait": 6182
+        }
+      },
+      "observation_us": {
+        "p95": 7943,
+        "p95_by_span": {
+          "admission": 426,
+          "gap": 2192,
+          "handler": 2960,
+          "read": 1739,
+          "receiver": 3237,
+          "response": 3505
+        },
+        "partition": {
+          "admission": 0,
+          "gap": 0,
+          "handler": 40663,
+          "read": 8185,
+          "receiver": 0,
+          "response": 2754
+        },
+        "trace": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 51471,
+          "enqueue": 6473,
+          "enter": 32299,
+          "frame_ack": 105334,
+          "inbox": 30473,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "polls": [
+            {
+              "client_wait": 9294,
+              "connected": 6645,
+              "done": 10124,
+              "end": 10409,
+              "entered": 6839,
+              "ready": 6861,
+              "side": "receiver",
+              "start": 6484,
+              "worker_wait": 282
+            },
+            {
+              "client_wait": 21609,
+              "connected": 48343,
+              "done": 100319,
+              "end": 103073,
+              "entered": 48809,
+              "ready": 59656,
+              "side": "sender",
+              "start": 30876,
+              "worker_wait": 31978
+            }
+          ],
+          "post": 30883,
+          "rx_wait": 0,
+          "seen": 33578,
+          "trial": 3,
+          "wake": 32192,
+          "wake_wait": 1273
+        },
+        "worst": 51602
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 7.778752000000001,
+          "passed": 4,
+          "values": [
+            7.392636,
+            17.516203,
+            11.127739,
+            8.164868,
+            7.180213,
+            5.036403
+          ],
+          "worst": 17.516203
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 28.5096365,
+          "passed": 3,
+          "values": [
+            21.024355,
+            37.130553,
+            35.499082,
+            33.635295,
+            23.383978,
+            21.30641
+          ],
+          "worst": 37.130553
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 23.4417925,
+          "passed": 3,
+          "values": [
+            12.59066,
+            28.512288,
+            31.684126,
+            29.756911,
+            18.371297,
+            15.791415
+          ],
+          "worst": 31.684126
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.3532545,
+          "passed": 6,
+          "values": [
+            0.339231,
+            0.41241799999999995,
+            0.3246785,
+            0.368304,
+            0.367278,
+            0.33464649999999996
+          ],
+          "worst": 0.41241799999999995
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 3.5131805,
+          "passed": 1,
+          "values": [
+            4.095718,
+            4.52775,
+            1.505059,
+            3.853055,
+            3.173306,
+            2.684774
+          ],
+          "worst": 4.52775
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 3.462,
+          "handoff": 0.62,
+          "locks": 4.32,
+          "port": 0.105,
+          "receive": 4.987,
+          "rx_wait": 1.256,
+          "visibility": 5.612,
+          "wake_wait": 0.451
+        },
+        "worst_ack_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 186532,
+          "enqueue": 104683,
+          "enter": 184813,
+          "frame_ack": 189791,
+          "inbox": 188184,
+          "locks": 702,
+          "mode": "ACP127-P",
+          "post": 184775,
+          "rx_wait": 0,
+          "seen": 185777,
+          "trial": 20,
+          "wake": 184784,
+          "wake_wait": 0
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 11031,
+          "enqueue": 2340,
+          "enter": 9817,
+          "frame_ack": 15163,
+          "inbox": 7220,
+          "locks": 0,
+          "mode": "ACP127-P",
+          "post": 7542,
+          "rx_wait": 0,
+          "seen": 10040,
+          "trial": 1,
+          "wake": 9803,
+          "wake_wait": 1593
+        }
+      },
+      "observation_us": {
+        "p95": 5272,
+        "p95_by_span": {
+          "admission": 410,
+          "gap": 2137,
+          "handler": 3077,
+          "read": 167,
+          "receiver": 1949,
+          "response": 593
+        },
+        "partition": {
+          "admission": 0,
+          "gap": 0,
+          "handler": 27786,
+          "read": 0,
+          "receiver": 0,
+          "response": 509
+        },
+        "trace": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 15294,
+          "enqueue": 1571,
+          "enter": 7794,
+          "frame_ack": 43790,
+          "inbox": 7768,
+          "locks": 53,
+          "mode": "ACP127-P",
+          "polls": [
+            {
+              "client_wait": 273,
+              "connected": 1751,
+              "done": 7463,
+              "end": 7637,
+              "entered": 1675,
+              "ready": 1779,
+              "side": "receiver",
+              "start": 1574,
+              "worker_wait": 329
+            },
+            {
+              "client_wait": 182,
+              "connected": 7939,
+              "done": 43080,
+              "end": 43589,
+              "entered": 7896,
+              "ready": 7961,
+              "side": "sender",
+              "start": 7774,
+              "worker_wait": 0
+            }
+          ],
+          "post": 7632,
+          "rx_wait": 0,
+          "seen": 8023,
+          "trial": 2,
+          "wake": 7776,
+          "wake_wait": 87
+        },
+        "worst": 28295
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.017349,
+          "passed": 5,
+          "values": [
+            4.118997,
+            12.042777,
+            1.953233,
+            2.383538,
+            7.026108,
+            3.915701
+          ],
+          "worst": 12.042777
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.00837,
+          "passed": 5,
+          "values": [
+            11.670625,
+            48.18889,
+            17.053161,
+            13.249181,
+            27.236201,
+            16.963579
+          ],
+          "worst": 48.18889
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 15.417632000000001,
+          "passed": 5,
+          "values": [
+            9.255356,
+            46.551443,
+            15.681647,
+            10.259483,
+            15.525416,
+            15.309848
+          ],
+          "worst": 46.551443
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.35735875,
+          "passed": 6,
+          "values": [
+            0.311575,
+            0.46667400000000003,
+            0.3280645,
+            0.40960949999999996,
+            0.318262,
+            0.386653
+          ],
+          "worst": 0.46667400000000003
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.7016455,
+          "passed": 6,
+          "values": [
+            0.446479,
+            1.878782,
+            0.488381,
+            0.950403,
+            0.431727,
+            0.91491
+          ],
+          "worst": 1.878782
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "hosted": {
+    "batch": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 3.051,
+          "handoff": 0.895,
+          "locks": 3.654,
+          "port": 0.02,
+          "receive": 3.872,
+          "rx_wait": 1.272,
+          "visibility": 5.4,
+          "wake_wait": 0.888
+        },
+        "worst_ack_us": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 345480,
+          "enqueue": 2645,
+          "enter": 341596,
+          "frame_ack": 346505,
+          "inbox": 344190,
+          "locks": 2091,
+          "mode": "ACP127-O",
+          "post": 340855,
+          "rx_wait": 193,
+          "seen": 343884,
+          "trial": 1,
+          "wake": 341574,
+          "wake_wait": 712
+        },
+        "worst_handoff_us": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 5657,
+          "enqueue": 3978,
+          "enter": 5289,
+          "frame_ack": 7020,
+          "inbox": 5105,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 3256,
+          "rx_wait": 0,
+          "seen": 5479,
+          "trial": 24,
+          "wake": 5274,
+          "wake_wait": 2013
+        }
+      },
+      "observation_us": {
+        "p95": 5339,
+        "p95_by_span": {
+          "admission": 693,
+          "gap": 2128,
+          "handler": 2556,
+          "read": 121,
+          "receiver": 2640,
+          "response": 1071
+        },
+        "partition": {
+          "admission": 150,
+          "gap": 182,
+          "handler": 174853,
+          "read": 77,
+          "receiver": 0,
+          "response": 231
+        },
+        "trace": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 52313,
+          "enqueue": 44480,
+          "enter": 50463,
+          "frame_ack": 227934,
+          "inbox": 49268,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 133,
+              "connected": 44662,
+              "done": 49073,
+              "end": 49198,
+              "entered": 44625,
+              "ready": 44697,
+              "side": "receiver",
+              "start": 44487,
+              "worker_wait": 115
+            },
+            {
+              "client_wait": 88,
+              "connected": 49485,
+              "done": 50204,
+              "end": 50334,
+              "entered": 49413,
+              "ready": 49546,
+              "side": "sender",
+              "start": 49272,
+              "worker_wait": 26
+            },
+            {
+              "client_wait": 51,
+              "connected": 52675,
+              "done": 227575,
+              "end": 227806,
+              "entered": 52645,
+              "ready": 52722,
+              "side": "sender",
+              "start": 52495,
+              "worker_wait": 239
+            }
+          ],
+          "post": 50422,
+          "rx_wait": 0,
+          "seen": 50651,
+          "trial": 4,
+          "wake": 50446,
+          "wake_wait": 19
+        },
+        "worst": 175493
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.308618,
+          "passed": 5,
+          "values": [
+            11.982,
+            4.304102,
+            4.313134,
+            3.206406,
+            6.188052,
+            3.975856
+          ],
+          "worst": 11.982
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 20.842576,
+          "passed": 4,
+          "values": [
+            241.224109,
+            18.005205,
+            220.064941,
+            16.228224,
+            22.679091,
+            19.006061
+          ],
+          "worst": 241.224109
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 14.2033855,
+          "passed": 4,
+          "values": [
+            235.34336,
+            16.319523,
+            67.357136,
+            10.528668,
+            11.224907,
+            12.087248
+          ],
+          "worst": 235.34336
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.32482225,
+          "passed": 6,
+          "values": [
+            0.316357,
+            0.3194515,
+            0.3312495,
+            0.3240435,
+            0.3280745,
+            0.32560100000000003
+          ],
+          "worst": 0.3312495
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.0658625,
+          "passed": 6,
+          "values": [
+            1.630759,
+            0.403128,
+            0.441055,
+            1.582687,
+            1.884933,
+            0.549038
+          ],
+          "worst": 1.884933
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 3.209,
+          "handoff": 0.844,
+          "locks": 2.793,
+          "port": 0.02,
+          "receive": 3.17,
+          "rx_wait": 1.568,
+          "visibility": 6.054,
+          "wake_wait": 0.838
+        },
+        "worst_ack_us": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 248990,
+          "enqueue": 4784,
+          "enter": 246640,
+          "frame_ack": 250941,
+          "inbox": 249534,
+          "locks": 486,
+          "mode": "ACP127-Z",
+          "post": 246571,
+          "rx_wait": 15,
+          "seen": 247328,
+          "trial": 8,
+          "wake": 246623,
+          "wake_wait": 48
+        },
+        "worst_handoff_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 11058,
+          "enqueue": 4162,
+          "enter": 10062,
+          "frame_ack": 12008,
+          "inbox": 10556,
+          "locks": 0,
+          "mode": "ACP127-R",
+          "post": 7309,
+          "rx_wait": 0,
+          "seen": 10252,
+          "trial": 4,
+          "wake": 10045,
+          "wake_wait": 2730
+        }
+      },
+      "observation_us": {
+        "p95": 5987,
+        "p95_by_span": {
+          "admission": 692,
+          "gap": 2125,
+          "handler": 2089,
+          "read": 130,
+          "receiver": 3958,
+          "response": 1801
+        },
+        "partition": {
+          "admission": 241,
+          "gap": 138,
+          "handler": 748,
+          "read": 21,
+          "receiver": 126368,
+          "response": 150
+        },
+        "trace": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 12004,
+          "enqueue": 4132,
+          "enter": 8018,
+          "frame_ack": 139745,
+          "inbox": 138516,
+          "locks": 1964,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 212,
+              "connected": 4271,
+              "done": 138003,
+              "end": 138372,
+              "entered": 4236,
+              "ready": 4303,
+              "side": "receiver",
+              "start": 4120,
+              "worker_wait": 1017
+            },
+            {
+              "client_wait": 46,
+              "connected": 138667,
+              "done": 139520,
+              "end": 139670,
+              "entered": 138751,
+              "ready": 138772,
+              "side": "sender",
+              "start": 138510,
+              "worker_wait": 0
+            }
+          ],
+          "post": 7267,
+          "rx_wait": 974,
+          "seen": 10173,
+          "trial": 12,
+          "wake": 7998,
+          "wake_wait": 725
+        },
+        "worst": 127666
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 11.015732,
+          "passed": 3,
+          "values": [
+            14.228307,
+            93.0461,
+            7.803157,
+            4.340536,
+            3.977358,
+            33.191331
+          ],
+          "worst": 93.0461
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 50.3710435,
+          "passed": 1,
+          "values": [
+            82.977448,
+            135.023708,
+            29.656361,
+            16.986517,
+            39.252013,
+            61.490074
+          ],
+          "worst": 135.023708
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 48.278365,
+          "passed": 1,
+          "values": [
+            78.98502,
+            124.073192,
+            23.288679,
+            10.99398,
+            37.961878,
+            58.594852
+          ],
+          "worst": 124.073192
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.33177275,
+          "passed": 6,
+          "values": [
+            0.3219155,
+            0.337558,
+            0.327759,
+            0.343949,
+            0.3262475,
+            0.3357865
+          ],
+          "worst": 0.343949
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.723081,
+          "passed": 1,
+          "values": [
+            2.795414,
+            2.568489,
+            3.039824,
+            2.650748,
+            0.522838,
+            3.060502
+          ],
+          "worst": 3.060502
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 1.104,
+          "handoff": 0.163,
+          "locks": 1.06,
+          "port": 0.022,
+          "receive": 1.329,
+          "rx_wait": 0.605,
+          "visibility": 3.016,
+          "wake_wait": 0.161
+        },
+        "worst_ack_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 384826,
+          "enqueue": 586,
+          "enter": 383860,
+          "frame_ack": 385699,
+          "inbox": 384343,
+          "locks": 0,
+          "mode": "ACP127-P",
+          "post": 383811,
+          "rx_wait": 479,
+          "seen": 384575,
+          "trial": 22,
+          "wake": 383838,
+          "wake_wait": 19
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 7027,
+          "enqueue": 1275,
+          "enter": 6135,
+          "frame_ack": 10355,
+          "inbox": 4760,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "post": 5321,
+          "rx_wait": 0,
+          "seen": 6351,
+          "trial": 24,
+          "wake": 6117,
+          "wake_wait": 789
+        }
+      },
+      "observation_us": {
+        "p95": 2953,
+        "p95_by_span": {
+          "admission": 201,
+          "gap": 263,
+          "handler": 901,
+          "read": 84,
+          "receiver": 997,
+          "response": 155
+        },
+        "partition": {
+          "admission": 164,
+          "gap": 132,
+          "handler": 600,
+          "read": 25,
+          "receiver": 101154,
+          "response": 107
+        },
+        "trace": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 3132,
+          "enqueue": 779,
+          "enter": 2371,
+          "frame_ack": 105379,
+          "inbox": 104409,
+          "locks": 302,
+          "mode": "ACP127-P",
+          "polls": [
+            {
+              "client_wait": 53,
+              "connected": 961,
+              "done": 104066,
+              "end": 104286,
+              "entered": 908,
+              "ready": 1012,
+              "side": "receiver",
+              "start": 782,
+              "worker_wait": 237
+            },
+            {
+              "client_wait": 0,
+              "connected": 104559,
+              "done": 105207,
+              "end": 105314,
+              "entered": 104582,
+              "ready": 104607,
+              "side": "sender",
+              "start": 104418,
+              "worker_wait": 0
+            }
+          ],
+          "post": 2340,
+          "rx_wait": 135,
+          "seen": 2823,
+          "trial": 9,
+          "wake": 2353,
+          "wake_wait": 0
+        },
+        "worst": 102182
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.2973615,
+          "passed": 5,
+          "values": [
+            17.100413,
+            0.977704,
+            1.266269,
+            1.055021,
+            1.328454,
+            1.699301
+          ],
+          "worst": 17.100413
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 19.7179655,
+          "passed": 3,
+          "values": [
+            68.033404,
+            5.195965,
+            36.221852,
+            11.133621,
+            7.330524,
+            28.30231
+          ],
+          "worst": 68.033404
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 15.7112235,
+          "passed": 3,
+          "values": [
+            66.966234,
+            4.131089,
+            21.209483,
+            10.212964,
+            4.254896,
+            27.380131
+          ],
+          "worst": 66.966234
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26757325,
+          "passed": 6,
+          "values": [
+            0.2738935,
+            0.26463400000000004,
+            0.26789850000000004,
+            0.2672175,
+            0.267248,
+            0.26833450000000003
+          ],
+          "worst": 0.2738935
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.3370785,
+          "passed": 6,
+          "values": [
+            0.350759,
+            0.335807,
+            0.337779,
+            0.51749,
+            0.336378,
+            0.333362
+          ],
+          "worst": 0.51749
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "local": {
+    "batch": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 2.648,
+          "handoff": 1.288,
+          "locks": 2.295,
+          "port": 0.054,
+          "receive": 2.732,
+          "rx_wait": 0.827,
+          "visibility": 5.402,
+          "wake_wait": 1.285
+        },
+        "worst_ack_us": {
+          "batch": 2,
+          "chunks": 6,
+          "commit": 34251,
+          "enqueue": 4164,
+          "enter": 33455,
+          "frame_ack": 42115,
+          "inbox": 39350,
+          "locks": 0,
+          "mode": "ACP127-P",
+          "post": 33335,
+          "rx_wait": 0,
+          "seen": 33714,
+          "trial": 1,
+          "wake": 33416,
+          "wake_wait": 69
+        },
+        "worst_handoff_us": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 11224,
+          "enqueue": 2340,
+          "enter": 7962,
+          "frame_ack": 18015,
+          "inbox": 9366,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "post": 4649,
+          "rx_wait": 0,
+          "seen": 8576,
+          "trial": 20,
+          "wake": 7944,
+          "wake_wait": 3233
+        }
+      },
+      "observation_us": {
+        "p95": 5153,
+        "p95_by_span": {
+          "admission": 239,
+          "gap": 2180,
+          "handler": 1805,
+          "read": 147,
+          "receiver": 1060,
+          "response": 419
+        },
+        "partition": {
+          "admission": 199,
+          "gap": 171,
+          "handler": 4519,
+          "read": 29,
+          "receiver": 9193,
+          "response": 272
+        },
+        "trace": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 7618,
+          "enqueue": 2011,
+          "enter": 5631,
+          "frame_ack": 22209,
+          "inbox": 16965,
+          "locks": 424,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 19,
+              "connected": 2297,
+              "done": 16501,
+              "end": 16811,
+              "entered": 2403,
+              "ready": 2443,
+              "side": "receiver",
+              "start": 2149,
+              "worker_wait": 4428
+            },
+            {
+              "client_wait": 0,
+              "connected": 17146,
+              "done": 21729,
+              "end": 22001,
+              "entered": 17181,
+              "ready": 17210,
+              "side": "sender",
+              "start": 16982,
+              "worker_wait": 61
+            }
+          ],
+          "post": 5507,
+          "rx_wait": 90,
+          "seen": 6569,
+          "trial": 1,
+          "wake": 5601,
+          "wake_wait": 88
+        },
+        "worst": 14383
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.573036,
+          "passed": 6,
+          "values": [
+            2.69311,
+            4.739501,
+            2.928105,
+            3.049664,
+            4.096408,
+            5.544638
+          ],
+          "worst": 5.544638
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 13.588069,
+          "passed": 6,
+          "values": [
+            13.393321,
+            13.782817,
+            11.021799,
+            12.294346,
+            15.289571,
+            14.899878
+          ],
+          "worst": 15.289571
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.8586345,
+          "passed": 6,
+          "values": [
+            8.315411,
+            10.127857,
+            9.550927,
+            10.573139,
+            9.589412,
+            10.298846
+          ],
+          "worst": 10.573139
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.23347825,
+          "passed": 6,
+          "values": [
+            0.2133235,
+            0.223495,
+            0.2799885,
+            0.2277505,
+            0.266547,
+            0.239206
+          ],
+          "worst": 0.2799885
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.734468,
+          "passed": 5,
+          "values": [
+            0.426807,
+            2.094854,
+            0.841253,
+            0.340551,
+            0.853156,
+            0.627683
+          ],
+          "worst": 2.094854
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 5.519,
+          "handoff": 1.209,
+          "locks": 4.818,
+          "port": 0.048,
+          "receive": 5.429,
+          "rx_wait": 1.101,
+          "visibility": 8.244,
+          "wake_wait": 1.172
+        },
+        "worst_ack_us": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 60478,
+          "enqueue": 49520,
+          "enter": 32944,
+          "frame_ack": 74045,
+          "inbox": 69197,
+          "locks": 7340,
+          "mode": "ACP127-O",
+          "post": 32732,
+          "rx_wait": 924,
+          "seen": 40981,
+          "trial": 3,
+          "wake": 32801,
+          "wake_wait": 0
+        },
+        "worst_handoff_us": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 16484,
+          "enqueue": 1341,
+          "enter": 8273,
+          "frame_ack": 21862,
+          "inbox": 8996,
+          "locks": 6666,
+          "mode": "ACP127-O",
+          "post": 4330,
+          "rx_wait": 19,
+          "seen": 15455,
+          "trial": 15,
+          "wake": 8249,
+          "wake_wait": 3868
+        }
+      },
+      "observation_us": {
+        "p95": 8124,
+        "p95_by_span": {
+          "admission": 406,
+          "gap": 2459,
+          "handler": 3884,
+          "read": 2548,
+          "receiver": 2229,
+          "response": 3412
+        },
+        "partition": {
+          "admission": 834,
+          "gap": 2812,
+          "handler": 6323,
+          "read": 16964,
+          "receiver": 3979,
+          "response": 468
+        },
+        "trace": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 20710,
+          "enqueue": 8916,
+          "enter": 16582,
+          "frame_ack": 52274,
+          "inbox": 27284,
+          "locks": 2470,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 4640,
+              "connected": 11583,
+              "done": 22042,
+              "end": 24689,
+              "entered": 9364,
+              "ready": 11779,
+              "side": "receiver",
+              "start": 9032,
+              "worker_wait": 2594
+            },
+            {
+              "client_wait": 22951,
+              "connected": 44944,
+              "done": 51622,
+              "end": 52090,
+              "entered": 28335,
+              "ready": 45299,
+              "side": "sender",
+              "start": 27501,
+              "worker_wait": 3781
+            }
+          ],
+          "post": 16358,
+          "rx_wait": 24,
+          "seen": 19765,
+          "trial": 12,
+          "wake": 16510,
+          "wake_wait": 144
+        },
+        "worst": 31380
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 6.2655595,
+          "passed": 6,
+          "values": [
+            7.482227,
+            8.520428,
+            4.964673,
+            6.775762,
+            5.755357,
+            5.661594
+          ],
+          "worst": 8.520428
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 22.437947,
+          "passed": 6,
+          "values": [
+            23.00056,
+            21.875334,
+            25.594809,
+            15.474352,
+            19.410801,
+            23.980376
+          ],
+          "worst": 25.594809
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 16.7863205,
+          "passed": 5,
+          "values": [
+            15.531788,
+            13.881779,
+            23.377698,
+            12.251861,
+            18.040853,
+            19.642196
+          ],
+          "worst": 23.377698
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.27331475,
+          "passed": 6,
+          "values": [
+            0.2337725,
+            0.272007,
+            0.283168,
+            0.23938700000000002,
+            0.289171,
+            0.2746225
+          ],
+          "worst": 0.289171
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.7258795,
+          "passed": 3,
+          "values": [
+            3.336788,
+            0.843527,
+            2.608232,
+            0.443453,
+            0.614585,
+            3.063602
+          ],
+          "worst": 3.336788
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 1.793,
+          "handoff": 0.153,
+          "locks": 1.868,
+          "port": 0.037,
+          "receive": 2.335,
+          "rx_wait": 0.893,
+          "visibility": 3.579,
+          "wake_wait": 0.188
+        },
+        "worst_ack_us": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 28073,
+          "enqueue": 10862,
+          "enter": 14764,
+          "frame_ack": 31578,
+          "inbox": 15655,
+          "locks": 12226,
+          "mode": "ACP127-R",
+          "post": 14673,
+          "rx_wait": 81,
+          "seen": 27374,
+          "trial": 4,
+          "wake": 14743,
+          "wake_wait": 64
+        },
+        "worst_handoff_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 20887,
+          "enqueue": 19192,
+          "enter": 19533,
+          "frame_ack": 23819,
+          "inbox": 22037,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 5294,
+          "rx_wait": 0,
+          "seen": 20102,
+          "trial": 18,
+          "wake": 19511,
+          "wake_wait": 11054
+        }
+      },
+      "observation_us": {
+        "p95": 3501,
+        "p95_by_span": {
+          "admission": 214,
+          "gap": 2130,
+          "handler": 1358,
+          "read": 84,
+          "receiver": 1315,
+          "response": 330
+        },
+        "partition": {
+          "admission": 314,
+          "gap": 222,
+          "handler": 4339,
+          "read": 30,
+          "receiver": 10369,
+          "response": 183
+        },
+        "trace": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 12928,
+          "enqueue": 1565,
+          "enter": 8834,
+          "frame_ack": 28488,
+          "inbox": 23420,
+          "locks": 708,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 0,
+              "connected": 1655,
+              "done": 4047,
+              "end": 4134,
+              "entered": 1725,
+              "ready": 1751,
+              "side": "receiver",
+              "start": 1585,
+              "worker_wait": 93
+            },
+            {
+              "client_wait": 483,
+              "connected": 6558,
+              "done": 21190,
+              "end": 23297,
+              "entered": 6659,
+              "ready": 6686,
+              "side": "receiver",
+              "start": 6350,
+              "worker_wait": 1672
+            },
+            {
+              "client_wait": 85,
+              "connected": 23800,
+              "done": 28202,
+              "end": 28385,
+              "entered": 23833,
+              "ready": 23863,
+              "side": "sender",
+              "start": 23519,
+              "worker_wait": 110
+            }
+          ],
+          "post": 8518,
+          "rx_wait": 3,
+          "seen": 10944,
+          "trial": 1,
+          "wake": 8810,
+          "wake_wait": 273
+        },
+        "worst": 15457
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.605502,
+          "passed": 5,
+          "values": [
+            6.743892,
+            2.43084,
+            15.158786,
+            1.49968,
+            2.780164,
+            1.821487
+          ],
+          "worst": 15.158786
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.3725055,
+          "passed": 5,
+          "values": [
+            27.250333,
+            19.429609,
+            50.813048,
+            15.315402,
+            12.353164,
+            13.309356
+          ],
+          "worst": 50.813048
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 10.826003499999999,
+          "passed": 5,
+          "values": [
+            13.674344,
+            7.993623,
+            36.204326,
+            12.048057,
+            7.677548,
+            9.60395
+          ],
+          "worst": 36.204326
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.286417,
+          "passed": 6,
+          "values": [
+            0.290109,
+            0.22919899999999999,
+            0.2852665,
+            0.29202,
+            0.2701775,
+            0.2875675
+          ],
+          "worst": 0.29202
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.5650075,
+          "passed": 6,
+          "values": [
+            0.926128,
+            0.368354,
+            0.617843,
+            0.599934,
+            0.530081,
+            0.459385
+          ],
+          "worst": 0.926128
+        }
+      },
+      "throttles": 0
+    }
+  }
+}
