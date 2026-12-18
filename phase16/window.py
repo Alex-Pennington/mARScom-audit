@@ -39,7 +39,7 @@ def run(directory, mode, command):
     # Lock a common directory inode. Busy jobs can overlap each other.
     fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
     try:
-        fcntl.flock(fd, fcntl.LOCK_EX if mode == 'time' else fcntl.LOCK_SH)
+        fcntl.flock(fd, fcntl.LOCK_SH if mode == 'busy' else fcntl.LOCK_EX)
         if mode == 'busy':
             return subprocess.call(command)
         # The storage crossover pins the pair to 0/1 and its competitor to 2.

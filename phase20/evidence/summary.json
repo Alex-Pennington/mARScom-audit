@@ -1,0 +1,739 @@
+{
+  "concurrent": {
+    "status": {
+      "worst": {
+        "group": 2,
+        "trial": 43,
+        "elapsed": 134.71375,
+        "between": 0.0,
+        "connect": 0.909103,
+        "dispatch": 0.0,
+        "startup": 8.008845,
+        "read": 1.849471,
+        "handler": 75.086446,
+        "response": 48.859885,
+        "client_wait": 32.520941,
+        "handler_wait": 46.210143,
+        "mutex": 13.220029,
+        "sql": 45.762403,
+        "sync": 0.0,
+        "sync_any": 0.0
+      },
+      "p95": {
+        "elapsed": 6.565387,
+        "between": 0.0,
+        "connect": 0.232924,
+        "dispatch": 0.118515,
+        "startup": 2.605717,
+        "read": 0.258992,
+        "handler": 0.576962,
+        "response": 0.919608,
+        "client_wait": 2.792016,
+        "handler_wait": 0.045859,
+        "mutex": 0.000281,
+        "sql": 0.487329,
+        "sync": 0.0,
+        "sync_any": 0.0
+      }
+    },
+    "O-enqueue": {
+      "worst": {
+        "group": 1,
+        "trial": 4,
+        "elapsed": 55.061989,
+        "between": 0.0,
+        "connect": 1.519424,
+        "dispatch": 0.0,
+        "startup": 0.471216,
+        "read": 1.80806,
+        "handler": 19.490719,
+        "response": 31.77257,
+        "client_wait": 20.795372,
+        "handler_wait": 7.204604,
+        "mutex": 0.0005,
+        "sql": 8.528988,
+        "sync": 0.799592,
+        "sync_any": 18.666422
+      },
+      "p95": {
+        "elapsed": 10.293084,
+        "between": 0.0,
+        "connect": 0.268176,
+        "dispatch": 0.198363,
+        "startup": 1.520025,
+        "read": 0.657341,
+        "handler": 6.702097,
+        "response": 2.208622,
+        "client_wait": 2.644077,
+        "handler_wait": 3.584,
+        "mutex": 0.0003,
+        "sql": 6.593934,
+        "sync": 5.575914,
+        "sync_any": 6.589811
+      }
+    },
+    "O-inbox": {
+      "worst": {
+        "group": 3,
+        "trial": 23,
+        "elapsed": 162.13422,
+        "between": 71.465776,
+        "connect": 4.220583,
+        "dispatch": 0.270409,
+        "startup": 13.576208,
+        "read": 20.792062,
+        "handler": 26.691853,
+        "response": 25.117329,
+        "client_wait": 17.153561,
+        "handler_wait": 23.396052,
+        "mutex": 1.78729,
+        "sql": 13.117045,
+        "sync": 0.974278,
+        "sync_any": 55.350829
+      },
+      "p95": {
+        "elapsed": 26.203194,
+        "between": 4.574026,
+        "connect": 1.10657,
+        "dispatch": 1.096465,
+        "startup": 3.803018,
+        "read": 1.499695,
+        "handler": 12.267331,
+        "response": 3.662532,
+        "client_wait": 5.4374,
+        "handler_wait": 5.954141,
+        "mutex": 5.376403,
+        "sql": 8.423418,
+        "sync": 5.575914,
+        "sync_any": 15.42596
+      }
+    },
+    "O-frame_ack": {
+      "worst": {
+        "group": 3,
+        "trial": 23,
+        "elapsed": 165.10037,
+        "between": 72.354709,
+        "connect": 4.566323,
+        "dispatch": 0.270409,
+        "startup": 13.762153,
+        "read": 20.991056,
+        "handler": 27.768042,
+        "response": 25.387678,
+        "client_wait": 18.592753,
+        "handler_wait": 23.396052,
+        "mutex": 1.787561,
+        "sql": 13.824228,
+        "sync": 0.974278,
+        "sync_any": 55.350829
+      },
+      "p95": {
+        "elapsed": 32.350113,
+        "between": 5.784304,
+        "connect": 1.356083,
+        "dispatch": 2.084519,
+        "startup": 5.006294,
+        "read": 2.019343,
+        "handler": 14.846759,
+        "response": 5.859675,
+        "client_wait": 9.916686,
+        "handler_wait": 5.954141,
+        "mutex": 5.376723,
+        "sql": 10.404388,
+        "sync": 5.575914,
+        "sync_any": 17.834864
+      }
+    }
+  },
+  "trace": {
+    "status": {
+      "worst": {
+        "group": 2,
+        "trial": 99,
+        "elapsed": 15.478972,
+        "between": 0.0,
+        "connect": 0.921845,
+        "dispatch": 0.0,
+        "startup": 11.85788,
+        "read": 0.076563,
+        "handler": 0.618386,
+        "response": 2.004298,
+        "client_wait": 8.523589,
+        "handler_wait": 0.156141,
+        "mutex": 0.00032,
+        "sql": 0.487841,
+        "sync": 0.0,
+        "sync_any": 0.0
+      },
+      "p95": {
+        "elapsed": 1.588286,
+        "between": 0.0,
+        "connect": 0.139797,
+        "dispatch": 0.104464,
+        "startup": 0.281126,
+        "read": 0.18194,
+        "handler": 0.371218,
+        "response": 0.310881,
+        "client_wait": 0.253286,
+        "handler_wait": 0.0,
+        "mutex": 0.000241,
+        "sql": 0.306775,
+        "sync": 0.0,
+        "sync_any": 0.0
+      }
+    },
+    "O-enqueue": {
+      "worst": {
+        "group": 2,
+        "trial": 1,
+        "elapsed": 69.576684,
+        "between": 0.0,
+        "connect": 3.727279,
+        "dispatch": 0.0,
+        "startup": 8.004914,
+        "read": 4.158518,
+        "handler": 30.558851,
+        "response": 23.127122,
+        "client_wait": 47.923159,
+        "handler_wait": 14.867966,
+        "mutex": 0.000761,
+        "sql": 17.172431,
+        "sync": 1.157334,
+        "sync_any": 3.520222
+      },
+      "p95": {
+        "elapsed": 3.271693,
+        "between": 0.0,
+        "connect": 0.396477,
+        "dispatch": 0.139626,
+        "startup": 0.721406,
+        "read": 0.31674,
+        "handler": 1.938615,
+        "response": 0.697987,
+        "client_wait": 0.827776,
+        "handler_wait": 0.564796,
+        "mutex": 0.00033,
+        "sql": 1.60485,
+        "sync": 1.149993,
+        "sync_any": 1.428671
+      }
+    },
+    "O-inbox": {
+      "worst": {
+        "group": 2,
+        "trial": 1,
+        "elapsed": 225.686217,
+        "between": 88.267687,
+        "connect": 8.073004,
+        "dispatch": 0.0,
+        "startup": 10.774981,
+        "read": 28.974987,
+        "handler": 59.172081,
+        "response": 30.423477,
+        "client_wait": 77.541521,
+        "handler_wait": 25.935741,
+        "mutex": 0.002252,
+        "sql": 36.263907,
+        "sync": 1.157334,
+        "sync_any": 30.306052
+      },
+      "p95": {
+        "elapsed": 13.986425,
+        "between": 3.365965,
+        "connect": 0.826894,
+        "dispatch": 0.714075,
+        "startup": 3.501283,
+        "read": 0.932972,
+        "handler": 7.710852,
+        "response": 1.524586,
+        "client_wait": 2.270944,
+        "handler_wait": 1.415376,
+        "mutex": 4.262593,
+        "sql": 4.233255,
+        "sync": 1.149993,
+        "sync_any": 8.530018
+      }
+    },
+    "O-frame_ack": {
+      "worst": {
+        "group": 2,
+        "trial": 1,
+        "elapsed": 316.869125,
+        "between": 164.328322,
+        "connect": 10.131142,
+        "dispatch": 1.805293,
+        "startup": 14.918913,
+        "read": 29.781581,
+        "handler": 63.85123,
+        "response": 32.052644,
+        "client_wait": 77.541521,
+        "handler_wait": 26.858198,
+        "mutex": 0.002512,
+        "sql": 38.965297,
+        "sync": 1.157334,
+        "sync_any": 30.306052
+      },
+      "p95": {
+        "elapsed": 21.358597,
+        "between": 5.812939,
+        "connect": 1.082469,
+        "dispatch": 0.880841,
+        "startup": 3.982229,
+        "read": 1.137751,
+        "handler": 11.306923,
+        "response": 1.882472,
+        "client_wait": 2.769142,
+        "handler_wait": 1.895119,
+        "mutex": 4.962814,
+        "sql": 5.813971,
+        "sync": 1.149993,
+        "sync_any": 10.563192
+      }
+    }
+  },
+  "polls": {
+    "status": {
+      "worst": {
+        "group": 2,
+        "trial": 31,
+        "elapsed": 12.700111,
+        "between": 0.0,
+        "connect": 0.067099,
+        "dispatch": 0.0,
+        "startup": 0.088321,
+        "read": 2.810731,
+        "handler": 0.375895,
+        "response": 9.358065,
+        "client_wait": 10.390735,
+        "handler_wait": 0.0,
+        "mutex": 0.00029,
+        "sql": 0.274694,
+        "sync": 0.0,
+        "sync_any": 0.0
+      },
+      "p95": {
+        "elapsed": 3.449224,
+        "between": 0.0,
+        "connect": 0.149841,
+        "dispatch": 0.146553,
+        "startup": 0.508791,
+        "read": 0.681206,
+        "handler": 0.533478,
+        "response": 0.44753,
+        "client_wait": 2.148312,
+        "handler_wait": 0.0,
+        "mutex": 0.000311,
+        "sql": 0.390588,
+        "sync": 0.0,
+        "sync_any": 0.0
+      }
+    },
+    "O-enqueue": {
+      "worst": {
+        "group": 2,
+        "trial": 9,
+        "elapsed": 9.280336,
+        "between": 0.0,
+        "connect": 0.088641,
+        "dispatch": 0.0,
+        "startup": 0.213475,
+        "read": 1.247272,
+        "handler": 7.445295,
+        "response": 0.285653,
+        "client_wait": 1.367226,
+        "handler_wait": 1.076806,
+        "mutex": 0.0002,
+        "sql": 6.281098,
+        "sync": 5.99284,
+        "sync_any": 6.369777
+      },
+      "p95": {
+        "elapsed": 5.705546,
+        "between": 0.0,
+        "connect": 0.145575,
+        "dispatch": 0.163011,
+        "startup": 0.488932,
+        "read": 0.569892,
+        "handler": 4.041077,
+        "response": 0.67757,
+        "client_wait": 1.031028,
+        "handler_wait": 0.95186,
+        "mutex": 0.00036,
+        "sql": 2.964237,
+        "sync": 2.712201,
+        "sync_any": 3.311071
+      }
+    },
+    "O-inbox": {
+      "worst": {
+        "group": 2,
+        "trial": 12,
+        "elapsed": 36.180062,
+        "between": 2.558067,
+        "connect": 0.334245,
+        "dispatch": 0.144193,
+        "startup": 4.189557,
+        "read": 0.244501,
+        "handler": 27.784974,
+        "response": 0.924525,
+        "client_wait": 0.0,
+        "handler_wait": 15.44295,
+        "mutex": 5.046482,
+        "sql": 21.833656,
+        "sync": 2.325385,
+        "sync_any": 21.121003
+      },
+      "p95": {
+        "elapsed": 20.182176,
+        "between": 4.741723,
+        "connect": 0.693755,
+        "dispatch": 1.180048,
+        "startup": 1.900968,
+        "read": 1.549099,
+        "handler": 9.887633,
+        "response": 1.660107,
+        "client_wait": 3.383353,
+        "handler_wait": 2.546492,
+        "mutex": 3.672524,
+        "sql": 5.451095,
+        "sync": 2.712201,
+        "sync_any": 13.372286
+      }
+    },
+    "O-frame_ack": {
+      "worst": {
+        "group": 4,
+        "trial": 18,
+        "elapsed": 45.697719,
+        "between": 17.92383,
+        "connect": 4.582071,
+        "dispatch": 0.099604,
+        "startup": 0.971208,
+        "read": 2.288525,
+        "handler": 14.305699,
+        "response": 5.526782,
+        "client_wait": 8.645579,
+        "handler_wait": 4.570202,
+        "mutex": 1.023306,
+        "sql": 7.583322,
+        "sync": 0.987218,
+        "sync_any": 20.880959
+      },
+      "p95": {
+        "elapsed": 27.481256,
+        "between": 5.324385,
+        "connect": 0.971734,
+        "dispatch": 2.119385,
+        "startup": 4.067894,
+        "read": 2.288525,
+        "handler": 11.730119,
+        "response": 2.605428,
+        "client_wait": 3.705921,
+        "handler_wait": 2.749372,
+        "mutex": 4.864949,
+        "sql": 6.270167,
+        "sync": 2.712201,
+        "sync_any": 17.648192
+      }
+    }
+  },
+  "sleep": {
+    "n": 386,
+    "median": 2.1052845,
+    "p95": 2.854905,
+    "worst": 12.961162,
+    "worst_wait": 10.877766
+  },
+  "status-busy": {
+    "alone-fresh": {
+      "p95": [
+        1.856752,
+        1.434048,
+        0.618339,
+        0.799982
+      ],
+      "reviews": 0
+    },
+    "alone-reuse": {
+      "p95": [
+        0.845089,
+        2.524549,
+        0.465107,
+        0.40801
+      ],
+      "reviews": 1
+    },
+    "writer-fresh": {
+      "p95": [
+        5.637446,
+        4.904825,
+        6.1467,
+        3.373182
+      ],
+      "reviews": 4
+    },
+    "writer-reuse": {
+      "p95": [
+        0.721576,
+        1.242795,
+        0.603812,
+        0.295186
+      ],
+      "reviews": 0
+    }
+  },
+  "status": {
+    "alone-fresh": {
+      "p95": [
+        0.556632,
+        0.652504,
+        0.742707,
+        0.793972
+      ],
+      "reviews": 0
+    },
+    "alone-reuse": {
+      "p95": [
+        0.346351,
+        0.477425,
+        0.445958,
+        0.342631
+      ],
+      "reviews": 0
+    },
+    "writer-fresh": {
+      "p95": [
+        3.341372,
+        2.684492,
+        9.766588,
+        3.483534
+      ],
+      "reviews": 4
+    },
+    "writer-reuse": {
+      "p95": [
+        0.251712,
+        0.397167,
+        0.259852,
+        0.345237
+      ],
+      "reviews": 0
+    }
+  },
+  "controls": {
+    "cpu": {
+      "median_p95": {
+        "enqueue": 4.308,
+        "inbox": 21.843,
+        "frame_ack": 27.3
+      },
+      "worst_p95": {
+        "enqueue": 14.163,
+        "inbox": 42.21,
+        "frame_ack": 46.929
+      },
+      "passed": {
+        "enqueue": 5,
+        "inbox": 3,
+        "frame_ack": 3
+      },
+      "wal_ms": {
+        "A": [
+          0.742,
+          1.974,
+          8.293
+        ],
+        "B": [
+          0.715,
+          2.038,
+          4.631
+        ]
+      },
+      "writer_ms": null,
+      "concurrent_wal_count": 0,
+      "concurrent_wal_ms": null,
+      "other_wal_ms": [
+        0.731,
+        2.015,
+        8.293
+      ],
+      "sync_count": 1420,
+      "wait_ms": [
+        0.014,
+        0.493,
+        3.388
+      ],
+      "longest_overlap_ms": [
+        1.354,
+        3.236,
+        8.293
+      ],
+      "throttled_messages": 1
+    },
+    "same": {
+      "median_p95": {
+        "enqueue": 4.668,
+        "inbox": 26.105,
+        "frame_ack": 32.545
+      },
+      "worst_p95": {
+        "enqueue": 15.415,
+        "inbox": 86.571,
+        "frame_ack": 90.467
+      },
+      "passed": {
+        "enqueue": 5,
+        "inbox": 2,
+        "frame_ack": 2
+      },
+      "wal_ms": {
+        "A": [
+          0.757,
+          2.474,
+          9.911
+        ],
+        "B": [
+          0.62,
+          2.214,
+          10.988
+        ]
+      },
+      "writer_ms": [
+        0.739,
+        3.864,
+        5.66
+      ],
+      "concurrent_wal_count": 118,
+      "concurrent_wal_ms": [
+        0.987,
+        5.094,
+        10.988
+      ],
+      "other_wal_ms": [
+        0.681,
+        2.298,
+        9.911
+      ],
+      "sync_count": 1420,
+      "wait_ms": [
+        0.016,
+        0.578,
+        3.346
+      ],
+      "longest_overlap_ms": [
+        1.532,
+        4.722,
+        10.892
+      ],
+      "throttled_messages": 1
+    }
+  },
+  "quiet": {
+    "cpu": {
+      "median_p95": {
+        "enqueue": 3.23,
+        "inbox": 10.158,
+        "frame_ack": 13.722
+      },
+      "worst_p95": {
+        "enqueue": 5.088,
+        "inbox": 15.821,
+        "frame_ack": 17.556
+      },
+      "passed": {
+        "enqueue": 6,
+        "inbox": 6,
+        "frame_ack": 6
+      },
+      "wal_ms": {
+        "A": [
+          0.598,
+          1.692,
+          5.55
+        ],
+        "B": [
+          0.627,
+          1.495,
+          5.11
+        ]
+      },
+      "writer_ms": null,
+      "concurrent_wal_count": 0,
+      "concurrent_wal_ms": null,
+      "other_wal_ms": [
+        0.611,
+        1.623,
+        5.55
+      ],
+      "sync_count": 1420,
+      "wait_ms": [
+        0.013,
+        0.617,
+        3.274
+      ],
+      "longest_overlap_ms": [
+        1.211,
+        3.158,
+        5.55
+      ],
+      "throttled_messages": 0
+    },
+    "same": {
+      "median_p95": {
+        "enqueue": 4.408,
+        "inbox": 15.225,
+        "frame_ack": 21.008
+      },
+      "worst_p95": {
+        "enqueue": 5.462,
+        "inbox": 19.675,
+        "frame_ack": 23.846
+      },
+      "passed": {
+        "enqueue": 6,
+        "inbox": 6,
+        "frame_ack": 6
+      },
+      "wal_ms": {
+        "A": [
+          0.623,
+          1.753,
+          19.011
+        ],
+        "B": [
+          0.53,
+          1.503,
+          5.603
+        ]
+      },
+      "writer_ms": [
+        0.531,
+        1.153,
+        3.042
+      ],
+      "concurrent_wal_count": 84,
+      "concurrent_wal_ms": [
+        0.773,
+        2.511,
+        19.011
+      ],
+      "other_wal_ms": [
+        0.58,
+        1.574,
+        8.689
+      ],
+      "sync_count": 1419,
+      "wait_ms": [
+        0.012,
+        0.508,
+        17.172
+      ],
+      "longest_overlap_ms": [
+        1.106,
+        3.216,
+        19.011
+      ],
+      "throttled_messages": 0
+    }
+  }
+}

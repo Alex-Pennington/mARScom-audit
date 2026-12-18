@@ -1,0 +1,58 @@
+{
+  "status-busy.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 1.934,
+    "waited_s": 13.008,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 28
+  },
+  "replay.txt": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 1.638,
+    "waited_s": 1.0,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 5
+  },
+  "controls": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.612,
+    "waited_s": 38.03,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 20
+  },
+  "polls": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 1.102,
+    "waited_s": 1.002,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 18
+  },
+  "trace": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.004,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "status": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.024,
+    "waited_s": 1.015,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "quiet": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.056,
+    "waited_s": 1.001,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 0
+  }
+}

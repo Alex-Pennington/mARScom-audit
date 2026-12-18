@@ -1,3 +1,5 @@
+import fcntl
+import os
 import sys
 import tempfile
 import unittest
@@ -33,6 +35,24 @@ class Capacity(unittest.TestCase):
     def test_timeout(self):
         with self.assertRaises(TimeoutError):
             self.simulate([(0,0),(100,1)])
+
+    def test_only_busy_jobs_share_the_directory(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(window, 'admit', return_value={}):
+            def check_lock(args):
+                other = os.open(d, os.O_RDONLY | os.O_DIRECTORY)
+                try:
+                    if args[0] == 'busy':
+                        fcntl.flock(other, fcntl.LOCK_SH | fcntl.LOCK_NB)
+                    else:
+                        with self.assertRaises(BlockingIOError):
+                            fcntl.flock(other, fcntl.LOCK_SH | fcntl.LOCK_NB)
+                finally:
+                    os.close(other)
+                return 0
+
+            with patch.object(window.subprocess, 'call', side_effect=check_lock):
+                for mode in ('busy', 'storage', 'time'):
+                    self.assertEqual(window.run(d, mode, [mode]), 0)
 
     def test_failure_propagates_once(self):
         with tempfile.TemporaryDirectory() as d, patch.object(window, 'admit', return_value={}), \
