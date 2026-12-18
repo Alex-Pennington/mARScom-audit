@@ -1,0 +1,19 @@
+{
+  "start": "2026-12-18T11:39:36.093138+00:00",
+  "G": "9e790b613d5d88330b50681082e6b70f83ca57d8",
+  "runner": "fb3f74d0cc0b6f966b0a73c353b98f17663c34e524d0d7be3a1580c5d81c00d3",
+  "binaries": {
+    "bG/s5066-node": "a518932008a4f7e55d9f88dafddb23a1234efe328e009ca27b8f9b12d76080c4",
+    "bG/s5066-channel": "1f2953039c76ce0d6e15ed94899548b33d05ce5c7e5281bf901a2220e1c32750"
+  },
+  "payload_sha256": "68933dd5e12cfec150ac3ba3f1f82f4fea776a8b6c002627c560f80154688e68",
+  "cpu_affinity": [
+    4
+  ],
+  "rate_bps": 2400,
+  "delay_ms": 50,
+  "turnaround_ms": 100,
+  "channel_seed": 1,
+  "end": "2026-12-18T11:40:06.358868+00:00",
+  "csv_sha256": "3f73512e863927b70b9a46dc1f85d50fde5dca70abc6657d5798c01122fe232b"
+}
