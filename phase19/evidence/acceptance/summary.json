@@ -1,0 +1,156 @@
+{
+  "cpu": {
+    "median_p95": {
+      "enqueue": 2.019,
+      "inbox": 9.222,
+      "frame_ack": 11.789
+    },
+    "worst_p95": {
+      "enqueue": 5.632,
+      "inbox": 11.778,
+      "frame_ack": 16.523
+    },
+    "passed": {
+      "enqueue": 6,
+      "inbox": 6,
+      "frame_ack": 6
+    },
+    "wal_ms": {
+      "A": [
+        0.546,
+        1.728,
+        8.499
+      ],
+      "B": [
+        0.666,
+        1.964,
+        9.276
+      ]
+    },
+    "writer_ms": null,
+    "concurrent_wal_count": 0,
+    "concurrent_wal_ms": null,
+    "other_wal_ms": [
+      0.604,
+      1.913,
+      9.276
+    ],
+    "sync_count": 1419,
+    "wait_ms": [
+      0.011,
+      0.457,
+      3.082
+    ],
+    "longest_overlap_ms": [
+      1.227,
+      4.447,
+      9.276
+    ],
+    "throttled_messages": 0,
+    "station_syncs": {
+      "A": 812,
+      "B": 607
+    },
+    "diagnostic_spikes": {
+      "enqueue": {
+        "count": 0,
+        "majority_in_wal": 0,
+        "longest_ms": 0.0,
+        "max_outside_wal_ms": 0.0
+      },
+      "inbox": {
+        "count": 1,
+        "majority_in_wal": 0,
+        "longest_ms": 20.941,
+        "max_outside_wal_ms": 11.741
+      },
+      "frame_ack": {
+        "count": 0,
+        "majority_in_wal": 0,
+        "longest_ms": 0.0,
+        "max_outside_wal_ms": 0.0
+      }
+    }
+  },
+  "same": {
+    "median_p95": {
+      "enqueue": 1.722,
+      "inbox": 8.892,
+      "frame_ack": 11.038
+    },
+    "worst_p95": {
+      "enqueue": 5.643,
+      "inbox": 14.412,
+      "frame_ack": 24.063
+    },
+    "passed": {
+      "enqueue": 6,
+      "inbox": 6,
+      "frame_ack": 6
+    },
+    "wal_ms": {
+      "A": [
+        0.656,
+        2.039,
+        23.722
+      ],
+      "B": [
+        0.535,
+        1.406,
+        23.314
+      ]
+    },
+    "writer_ms": [
+      0.56,
+      2.335,
+      12.992
+    ],
+    "concurrent_wal_count": 92,
+    "concurrent_wal_ms": [
+      0.718,
+      3.775,
+      23.722
+    ],
+    "other_wal_ms": [
+      0.586,
+      1.649,
+      10.414
+    ],
+    "sync_count": 1420,
+    "wait_ms": [
+      0.013,
+      0.524,
+      3.538
+    ],
+    "longest_overlap_ms": [
+      1.202,
+      3.728,
+      23.722
+    ],
+    "throttled_messages": 0,
+    "station_syncs": {
+      "A": 812,
+      "B": 608
+    },
+    "diagnostic_spikes": {
+      "enqueue": {
+        "count": 1,
+        "majority_in_wal": 0,
+        "longest_ms": 10.872,
+        "max_outside_wal_ms": 7.674
+      },
+      "inbox": {
+        "count": 2,
+        "majority_in_wal": 2,
+        "longest_ms": 34.795,
+        "max_outside_wal_ms": 10.046
+      },
+      "frame_ack": {
+        "count": 1,
+        "majority_in_wal": 1,
+        "longest_ms": 39.053,
+        "max_outside_wal_ms": 4.698
+      }
+    }
+  }
+}

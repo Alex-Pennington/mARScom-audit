@@ -1,0 +1,78 @@
+{
+  "base": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.004,
+    "waited_s": 1.0,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "new": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.016,
+    "waited_s": 1.009,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "shared": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.016,
+    "waited_s": 1.01,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "replay": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.211,
+    "waited_s": 1.001,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "status.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.003,
+    "waited_s": 1.0,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "admitted.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.983,
+    "waited_s": 8.015,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 3
+  },
+  "confirmation.json": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.966,
+    "waited_s": 1.0,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 2
+  },
+  "acceptance/status.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.003,
+    "waited_s": 1.0,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "acceptance/shared.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.016,
+    "waited_s": 1.012,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "acceptance/controls.json": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.015,
+    "waited_s": 1.01,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 0
+  }
+}

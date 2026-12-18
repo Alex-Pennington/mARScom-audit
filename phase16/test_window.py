@@ -15,15 +15,20 @@ class Capacity(unittest.TestCase):
     def pause(self, seconds):
         self.now += seconds
 
-    def simulate(self, readings):
+    def simulate(self, readings, reserve=2):
         seq = iter(dict(usage_usec=u, nr_throttled=t) for u, t in readings)
         with patch.object(window.Path, 'read_text', return_value='400000 100000'), \
                 patch.object(window.os, 'sched_getaffinity', return_value=set(range(5))):
-            return window.admit(len(readings)//2, lambda: next(seq), lambda: self.now, self.pause)
+            return window.admit(len(readings)//2, lambda: next(seq), lambda: self.now, self.pause, reserve=reserve)
 
     def test_defer_throttled_and_full(self):
         r = self.simulate([(0,0),(100,1),(100,1),(3000100,1),(3000100,1),(4000100,1)])
         self.assertEqual(r['waited_s'], 3)
+
+    def test_storage_counts_the_competing_cpu(self):
+        series = [(0,0),(1500000,0),(1500000,0),(2000000,0)]
+        self.assertEqual(self.simulate(series)['waited_s'], 1)
+        self.assertEqual(self.simulate(series, reserve=3)['waited_s'], 2)
 
     def test_timeout(self):
         with self.assertRaises(TimeoutError):

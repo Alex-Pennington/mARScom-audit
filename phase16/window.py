@@ -13,13 +13,13 @@ def read_stats():
             Path('/sys/fs/cgroup/cpu.stat').read_text().splitlines())}
 
 
-def admit(timeout, sample=read_stats, clock=time.monotonic, pause=time.sleep):
+def admit(timeout, sample=read_stats, clock=time.monotonic, pause=time.sleep, *, reserve=2):
     quota, period = Path('/sys/fs/cgroup/cpu.max').read_text().split()
     capacity = len(os.sched_getaffinity(0))
     if quota != 'max':
         capacity = min(capacity, int(quota)/int(period))
-    if capacity < 2:
-        raise RuntimeError('need two CPUs for this comparison')
+    if reserve < 2 or capacity < reserve:
+        raise RuntimeError(f'need {reserve} CPUs for this comparison')
     start = clock()
     while clock() - start < timeout:
         before = sample()
@@ -27,22 +27,25 @@ def admit(timeout, sample=read_stats, clock=time.monotonic, pause=time.sleep):
         pause(1)
         after = sample()
         usage = (after['usage_usec'] - before['usage_usec']) / (1e6 * (clock() - t))
-        if after.get('nr_throttled', 0) == before.get('nr_throttled', 0) and usage <= capacity-2:
+        if after.get('nr_throttled', 0) == before.get('nr_throttled', 0) and usage <= capacity-reserve:
             return dict(cpu_capacity=capacity, busy_cores=round(usage, 3),
                         waited_s=round(clock()-start, 3))
-    raise TimeoutError('no two-CPU window available, no measurements started')
+    raise TimeoutError(f'no {reserve}-CPU window available, no measurements started')
 
 
 def run(directory, mode, command):
-    if mode not in ('time', 'busy') or not command:
-        raise ValueError('usage: window.py shared-directory time|busy PROGRAM [ARGS...]')
+    if mode not in ('time', 'storage', 'busy') or not command:
+        raise ValueError('usage: window.py shared-directory time|storage|busy PROGRAM [ARGS...]')
     # Lock a common directory inode. Busy jobs can overlap each other.
     fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
     try:
         fcntl.flock(fd, fcntl.LOCK_EX if mode == 'time' else fcntl.LOCK_SH)
         if mode == 'busy':
             return subprocess.call(command)
-        metadata = admit(60)
+        # The storage crossover pins the pair to 0/1 and its competitor to 2.
+        reserve = 3 if mode == 'storage' else 2
+        metadata = admit(60, reserve=reserve)
+        metadata['required_capacity'] = reserve
         before = read_stats()
         result = subprocess.call(command)
         after = read_stats()
