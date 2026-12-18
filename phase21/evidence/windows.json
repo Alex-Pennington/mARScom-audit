@@ -1,0 +1,46 @@
+{
+  "replay.txt": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 1.445,
+    "waited_s": 1.002,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "status.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.005,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "shared.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.004,
+    "waited_s": 1.0,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "storage.json": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.002,
+    "waited_s": 1.001,
+    "required_capacity": 3,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "trace.jsonl": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.002,
+    "waited_s": 1.0,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "writer_cycles": {
+    "busy": 613,
+    "status.jsonl": 426
+  }
+}
