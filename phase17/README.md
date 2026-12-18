@@ -4,7 +4,17 @@
 
 ## Scope
 
-Only the CPU and same-filesystem controls were available for this release. The workspace has one writable disk-backed filesystem. The [GitHub VM survey](https://github.com/Alex-Pennington/mARScom/actions/runs/50370720455) found a single NVMe disk, with /tmp, /mnt and the runner workspace on the same partition. Neither qualifies for the independent-volume experiment.
+**Independent storage comparison completed. Strict timing qualification failed at 53/54.** The [decision table](evidence/independent/decisions.csv) and [diagnostic summary](evidence/independent/storage-summary.json) publish the verified results without machine identifiers or raw private logs. All four original file checksums matched. Regenerating the summary reproduced it byte for byte. Collection exited 0 and strict reporting exited 1.
+
+| Writer placement | Enqueue | Inbox | Frame ACK | Checks passed |
+| --- | ---: | ---: | ---: | ---: |
+| CPU only | 3.691 / 3.956 | 17.182 / 21.106 | 18.650 / 22.326 | 17/18 |
+| Same disk | 3.915 / 4.121 | 15.987 / 20.775 | 17.880 / 22.030 | 18/18 |
+| Separate disk | 3.744 / 4.598 | 16.920 / 18.121 | 18.324 / 19.416 | 18/18 |
+
+Times are median / worst batch p95 in milliseconds. Both databases and WALs stayed on the primary NVMe. Moving the writer to a separate SATA SSD reduced worst inbox and ACK p95 by 12.8% and 11.9%. Both medians increased slightly. Independent storage remains optional. The two drives have different performance characteristics.
+
+The final CPU-only batch was the sole miss. Its O inbox p95 was 21.105891 ms against 20.819561 ms. Enqueue for that observation took 1.776373 ms. Across all conditions, 35 of the 36 slowest two O inbox deliveries per batch fell within trials 16–22. This is a retrospective finding. The traces came from separate batches and cannot identify the cause of the failed observation.
 
 ## Design
 

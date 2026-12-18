@@ -1,0 +1,165 @@
+{
+  "cpu": {
+    "median_p95": {
+      "enqueue": 3.691,
+      "inbox": 17.182,
+      "frame_ack": 18.65
+    },
+    "worst_p95": {
+      "enqueue": 3.956,
+      "inbox": 21.106,
+      "frame_ack": 22.326
+    },
+    "passed": {
+      "enqueue": 6,
+      "inbox": 5,
+      "frame_ack": 6
+    },
+    "wal_ms": {
+      "A": [
+        1.538,
+        3.114,
+        7.435
+      ],
+      "B": [
+        1.911,
+        3.965,
+        6.109
+      ]
+    },
+    "writer_ms": null,
+    "concurrent_wal_count": 0,
+    "concurrent_wal_ms": null,
+    "other_wal_ms": [
+      1.584,
+      3.608,
+      7.435
+    ],
+    "sync_count": 1743,
+    "wait_ms": [
+      0.0,
+      0.156,
+      3.689
+    ],
+    "longest_overlap_ms": [
+      3.278,
+      4.287,
+      7.435
+    ],
+    "throttled_messages": 0
+  },
+  "same": {
+    "median_p95": {
+      "enqueue": 3.915,
+      "inbox": 15.987,
+      "frame_ack": 17.88
+    },
+    "worst_p95": {
+      "enqueue": 4.121,
+      "inbox": 20.775,
+      "frame_ack": 22.03
+    },
+    "passed": {
+      "enqueue": 6,
+      "inbox": 6,
+      "frame_ack": 6
+    },
+    "wal_ms": {
+      "A": [
+        1.568,
+        3.363,
+        6.839
+      ],
+      "B": [
+        2.008,
+        4.08,
+        8.206
+      ]
+    },
+    "writer_ms": [
+      1.193,
+      2.528,
+      3.065
+    ],
+    "concurrent_wal_count": 247,
+    "concurrent_wal_ms": [
+      2.535,
+      4.474,
+      8.206
+    ],
+    "other_wal_ms": [
+      1.586,
+      3.485,
+      4.83
+    ],
+    "sync_count": 1739,
+    "wait_ms": [
+      0.0,
+      0.149,
+      3.636
+    ],
+    "longest_overlap_ms": [
+      3.425,
+      4.571,
+      8.206
+    ],
+    "throttled_messages": 0
+  },
+  "separate": {
+    "median_p95": {
+      "enqueue": 3.744,
+      "inbox": 16.92,
+      "frame_ack": 18.324
+    },
+    "worst_p95": {
+      "enqueue": 4.598,
+      "inbox": 18.121,
+      "frame_ack": 19.416
+    },
+    "passed": {
+      "enqueue": 6,
+      "inbox": 6,
+      "frame_ack": 6
+    },
+    "wal_ms": {
+      "A": [
+        1.541,
+        3.151,
+        6.802
+      ],
+      "B": [
+        1.929,
+        3.972,
+        5.954
+      ]
+    },
+    "writer_ms": [
+      0.575,
+      0.843,
+      0.934
+    ],
+    "concurrent_wal_count": 199,
+    "concurrent_wal_ms": [
+      2.003,
+      4.03,
+      5.632
+    ],
+    "other_wal_ms": [
+      1.578,
+      3.558,
+      6.802
+    ],
+    "sync_count": 1744,
+    "wait_ms": [
+      0.0,
+      0.205,
+      1.105
+    ],
+    "longest_overlap_ms": [
+      3.334,
+      4.788,
+      6.802
+    ],
+    "throttled_messages": 0
+  }
+}
