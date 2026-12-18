@@ -1,0 +1,19 @@
+{
+  "harness": "d4773f981cb9cbda72a91287ea0699f128a37e71",
+  "contracts": "498c5256d43d988aa976c94b81f7e1b0a1f2ba42",
+  "children": {
+    "mARScom-modem": {
+      "revision": "7af038701620950b579d2b71e99e17654d2c4c6d",
+      "binaries": ["bG/bench_channel", "bG/appc_rx", "bG/appc_tx", "bM/bin/modem_tx_wav", "bM/bin/m110a_rx", "bM/bin/m110d_tx", "bM/bin/m110d_rx"]
+    },
+    "mARScom-link": {
+      "revision": "c4c69c2120fc21d30ba5d6a089dfb80958f46666",
+      "binaries": ["bG/ale-rx", "bG/make_ale_wav", "bG/s5066-node", "bG/s5066-channel"]
+    }
+  },
+  "integration": {
+    "source": "Phoenix Phase 2 assembled tree",
+    "tree": "15e7a2a38473d3587dd30d782e9dcd9aaf82bc53",
+    "binaries": ["bP/appliance-core"]
+  }
+}

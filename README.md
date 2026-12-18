@@ -1,5 +1,9 @@
 # mARScom offline performance baselines
 
+[Phase 3 modem and link extraction](phase3/README.md) · [Timing comparison](phase3/comparison.csv)
+
+## Phase 1 reference
+
 [Parent index](https://github.com/Alex-Pennington/mARScom) · [Contracts](https://github.com/Alex-Pennington/mARScom-contracts/tree/effe483367bea0bcb7e43208eca92d50540f915d) · [Method](METHOD.md) · [Reproduce](REPRODUCE.md) · [Audit follow-up](status.md)
 
 Greybeard at 9e790b61 and Phoenix at f1e2d402 exchanged six ACP 127 messages through two simulated STANAG 5066 nodes. Every receiver returned the formatted body exactly and each sender observed a frame ACK. The median time to the inbox was **1.640 seconds**. This is an offline reference for direct SIS with a simulated channel. Controller, radio and operator receipt time remain unmeasured.
