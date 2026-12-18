@@ -2,9 +2,29 @@
 
 [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6) · [Phase 17 independent results](../phase17/evidence/independent) · [Hosted comparison](https://github.com/Alex-Pennington/mARScom/actions/runs/50375651697) · [Network replay](evidence/replay/comparison.csv)
 
+## Independent two-disk verification
+
+**Phase 18 passed 54/54 checks in one idle-window comparison.** Phase 17 passed 53/54. Both phases kept the original 9.309444, 20.819561 and 27.851160 ms limits for enqueue, inbox and frame ACK. Each condition used six batches of 25 O deliveries, with rank 24 setting the batch p95. Both station databases and WALs stayed on the primary disk.
+
+Worst batch p95 in milliseconds, Phase 17 → Phase 18
+
+| Competition | Enqueue | Inbox | Frame ACK | Passed |
+| --- | ---: | ---: | ---: | ---: |
+| CPU only | 3.956 → 4.221 | 21.106 → 14.422 | 22.326 → 18.173 | 17 → 18 |
+| Same disk | 4.121 → 5.016 | 20.775 → 16.311 | 22.030 → 17.452 | 18 → 18 |
+| Separate disk | 4.598 → 4.615 | 18.121 → 15.622 | 19.416 → 16.945 | 18 → 18 |
+
+The previous concentration did not recur. Counting the two slowest O inbox deliveries per batch, trials 16–22 accounted for 35/36 in Phase 17 and 5/36 in Phase 18. Counts by condition fell from 12, 11 and 12 to 1, 3 and 1. The slowest individual Phase 18 O inbox delivery was 17.496525 ms, CPU-only batch 5, trial 1. All 450 O inbox observations cleared the limit.
+
+Worst inbox p95 improved by 31.7%, 21.5% and 13.8% respectively. Worst enqueue p95 rose in every condition, most on the same disk (+21.7%), with all values still under the limit. Diagnostic station WAL syncs fell from 5,226 to 4,860 (−7.0%). Individual passive insert syncs fell from 178 to zero in ordinary probes and 214 to zero in paced probes. These separate traces support the batching explanation but cannot identify the cause of a particular uninstrumented delay.
+
+We verified all 22 checksum entries across the two archives, regenerated both summaries byte for byte, reproduced strict exits 1 and 0, and independently reconstructed 108 decisions, 72 ranked deliveries and all 93 comparison rows. The [Phase 18 decisions](evidence/independent/decisions.csv), [summary](evidence/independent/storage-summary.json) and [comparison](evidence/independent/phase17-vs-phase18.csv) contain measurement results only. Machine details and raw traces remain private. The release verifier checks the published ranks, decisions, summaries and strict outcomes.
+
+Keep Network #6 open for the separate shared-host failures. Repeat in another idle window and trace enqueue stalls under contention. Neither writer placement failed in either phase, so the evidence does not justify requiring a second disk.
+
 ## Why trials 16–22
 
-In the independent comparison, 35 of the 36 slowest and second-slowest O inbox deliveries across 18 batches occurred in this window. The failed batch was CPU-only. Message position and elapsed time track each other in a repeated loopback test. A count-based SQLite checkpoint and a time-based BBS scan could both produce a cluster. The earlier WAL diagnostics came from different batches and could not identify the cause of an individual miss.
+In the Phase 17 independent comparison, 35 of the 36 slowest and second-slowest O inbox deliveries across 18 batches occurred in this window. The failed batch was CPU-only. Message position and elapsed time track each other in a repeated loopback test. A count-based SQLite checkpoint and a time-based BBS scan could both produce a cluster. The earlier WAL diagnostics came from different batches and could not identify the cause of an individual miss.
 
 The BBS worker runs a scan, then waits about a second. In Phase 17 it attempted a durable seen marker for each new inbound ID before classifying the message, even with automatic functions disabled. This creates a burst of SQLite commits on the receiver while it is handling new traffic.
 
@@ -63,4 +83,4 @@ Both local diagnostic conditions recorded 1,620 WAL syncs across their two batch
 
 In the [paced comparison](evidence/paced.jsonl), the first prior marker inserts began 887 and 940 ms after the first send. Waiting 400 ms before the first send moved those starts to 517 and 539 ms. Individual claim syncs fell from 59, 65, 41 and 44 to zero in each corresponding candidate run. The first through last insert spanned 53.51–161.47 ms previously and 0.35–4.05 ms after batching. Those spans exclude the final group commit and are not inbox timings.
 
-The independent replay matched 418 outcomes in 17 profiles with no timing reviews. All 73 native and five simulated browser cases passed. A repeat of the previous independent-storage comparison on the updated release is still needed to validate the original environment.
+The independent replay matched 418 outcomes in 17 profiles with no timing reviews. All 73 native and five simulated browser cases passed.

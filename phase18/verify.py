@@ -72,7 +72,51 @@ def positions(name, batches):
     print(name, 'inbox ranks 24 and 25 in trials 16–22', sum(16<=i<=22 for i in peaks), '/12')
 
 
+def verify_independent():
+    from statistics import median
+    from report import timing
+
+    limits = timing.limits()
+    conditions = ('cpu','same','separate')
+    expected = {(c, str(i), s) for c in conditions for i in range(1,7) for s in limits}
+    for version, passes, peak_counts, status in [(17,53,[12,11,12],1),(18,54,[1,3,1],0)]:
+        path = ROOT.parent/f'phase{version}/evidence/independent'
+        rows = table(path/'decisions.csv')
+        summary = json.loads((path/'storage-summary.json').read_text())
+        require(len(rows)==54 and {(r['condition'],r['batch'],r['stage']) for r in rows}==expected,
+                'missing or duplicate two-disk decision')
+        peaks = []
+        total = 0
+        for c in conditions:
+            count = 0
+            for s, limit in limits.items():
+                values = []
+                for r in rows:
+                    if (r['condition'],r['stage']) != (c,s):
+                        continue
+                    value = float(r['p95_ms'])
+                    require(0 < value <= float(r['worst_ms']) < math.inf and
+                            float(r['limit_ms'])==limit, 'invalid benchmark time or gate')
+                    trials = {int(r['p95_trial']), int(r['worst_trial'])}
+                    require(len(trials)==2 and trials <= set(range(1,26)), 'bad trial ranks')
+                    if s=='inbox':
+                        count += len(trials & set(range(16,23)))
+                    require(r['decision']==('pass' if value<=limit else 'review'), 'gate mismatch')
+                    values.append(value)
+                n = sum(v<=limit for v in values)
+                require(summary[c]['passed'][s]==n and
+                        summary[c]['median_p95'][s]==round(median(values),3) and
+                        summary[c]['worst_p95'][s]==round(max(values),3), 'benchmark summary mismatch')
+                total += n
+            peaks.append(count)
+        require(total==passes and peaks==peak_counts and
+                int((path/'strict-exit-status.txt').read_text())==status==int(total!=54),
+                'two-disk result drift')
+        print(f'Phase {version} independent {total}/54, trials 16–22 {sum(peaks)}/36, strict {status}')
+
+
 def verify():
+    verify_independent()
     replay_gates()
     replay = json.loads((E/'replay/manifest.json').read_text())
     old = json.loads((ROOT.parent/'phase17/evidence/replay/manifest.json').read_text())
