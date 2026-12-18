@@ -11,6 +11,12 @@ sys.path.insert(0, str(here.parent))
 import pairs
 
 
+def throttles():
+    # Cgroup-wide, not a per-thread attribution.
+    stats = pathlib.Path('/sys/fs/cgroup/cpu.stat')
+    return int(dict(line.split() for line in stats.read_text().splitlines())['nr_throttled'])
+
+
 def sample(root, so):
     original = subprocess.Popen
     def pair(*args, **kw):
@@ -20,14 +26,14 @@ def sample(root, so):
     request = pairs.call
     def call(port, **kwargs):
         if kwargs['cmd'] == 'send_acp127':
-            print('START16', kwargs['prec'], time.monotonic_ns(), file=sys.stderr)
+            print('START16', kwargs['prec'], throttles(), time.monotonic_ns(), file=sys.stderr)
         return request(port, **kwargs)
     pairs.call = call
     def record(stage, mode, trial, elapsed, ok, **extra):
         if not ok:
             raise ValueError(stage)
         if stage != 'status':
-            print('END16', stage, time.monotonic_ns(), file=sys.stderr)
+            print('END16', stage, time.monotonic_ns(), throttles(), file=sys.stderr)
     pairs.phoenix(root, None, False, record, 25)
 
 
@@ -45,23 +51,23 @@ def measure(root):
                 raise ValueError('missing schedstat or failed sync')
             syncs.append((int(a), int(b), int(w)))
         elif line.startswith('START16 '):
-            _, p, start = line.split()
-            trials.append((p, int(start), {}))
+            _, p, count, start = line.split()
+            trials.append((p, int(start), int(count), {}))
         elif line.startswith('END16 '):
-            _, event, end = line.split()
-            trials[-1][2][event] = int(end)
+            _, event, end, count = line.split()
+            trials[-1][3][event] = int(end), int(count)
     if not syncs or ''.join(t[0] for t in trials) != 'ZOPR'*25:
         raise ValueError('incomplete probe')
     out = csv.writer(sys.stdout, lineterminator='\n')
-    out.writerow('prec stage elapsed_ms syncs longest_sync_ms runnable_in_sync_ms'.split())
-    for p, start, stages in trials:
+    out.writerow('prec stage elapsed_ms syncs longest_sync_ms runnable_in_sync_ms cgroup_throttles'.split())
+    for p, start, initial, stages in trials:
         for event in ('enqueue', 'inbox', 'frame_ack'):
-            end = stages[event]
+            end, count = stages[event]
             # Longest overlapping portion of a single sync. Parallel syncs overlap.
             length, wait = max(((min(b,end)-max(a,start),w) for a,b,w in syncs
                                 if a < end and b > start), default=(0,0))
             out.writerow([p,event,(end-start)/1e6,sum(start <= a < end for a,_,_ in syncs),
-                          length/1e6,wait/1e6])
+                          length/1e6,wait/1e6,count-initial])
 
 
 if __name__ == '__main__':

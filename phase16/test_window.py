@@ -1,0 +1,45 @@
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import shared
+import window
+
+
+class Capacity(unittest.TestCase):
+    def setUp(self):
+        self.now = 0
+        self.readings = iter([])
+
+    def pause(self, seconds):
+        self.now += seconds
+
+    def simulate(self, readings):
+        seq = iter(dict(usage_usec=u, nr_throttled=t) for u, t in readings)
+        with patch.object(window.Path, 'read_text', return_value='400000 100000'), \
+                patch.object(window.os, 'sched_getaffinity', return_value=set(range(5))):
+            return window.admit(len(readings)//2, lambda: next(seq), lambda: self.now, self.pause)
+
+    def test_defer_throttled_and_full(self):
+        r = self.simulate([(0,0),(100,1),(100,1),(3000100,1),(3000100,1),(4000100,1)])
+        self.assertEqual(r['waited_s'], 3)
+
+    def test_timeout(self):
+        with self.assertRaises(TimeoutError):
+            self.simulate([(0,0),(100,1)])
+
+    def test_failure_propagates_once(self):
+        with tempfile.TemporaryDirectory() as d, patch.object(window, 'admit', return_value={}), \
+                patch.object(window.subprocess, 'call', return_value=7) as run:
+            self.assertEqual(window.run(d, 'time', [sys.executable]), 7)
+            run.assert_called_once()
+
+    def test_load_required(self):
+        for counts in [[0]*3, [1,1,2], [None]*3]:
+            with self.assertRaisesRegex(ValueError, 'load record'):
+                shared.evaluate([dict(group_syncs=c) for c in counts])
+
+
+if __name__ == '__main__':
+    unittest.main()
