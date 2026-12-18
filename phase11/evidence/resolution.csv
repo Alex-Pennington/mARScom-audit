@@ -1,0 +1,9 @@
+mode,ms
+native/test_frame,7.84529
+dsp/appa,4.18681
+bM/test_appd_preamble,5.60701
+bM/test_appa_proto,5.37998
+bG/ale_aqc_address,6.25043
+bG/ale_signal_sinad_lower-clamp,2.74875
+bG/sis,4.88428
+build/cat_clock,4.89634

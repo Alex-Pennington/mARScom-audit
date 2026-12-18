@@ -1,0 +1,61 @@
+table,entry,group,layer,scope,probe,operations,ms
+groups,SIM,SIM,L1B/L2C,see modules,G / SIM / import | G / SIM / station,2,
+groups,PROP,PROP,L3,see modules,P / PROP / legacy,1,
+groups,CP,CP,L7,see modules,P / CP / legacy,1,
+groups,MAP,MAP,L7,see modules,P / MAP / legacy,1,
+groups,OPS,OPS,Management,see modules,G / OPS / station | P / OPS / station,2,
+groups,AUDIT,AUDIT,Cross-layer,see modules,G / AUDIT / station,1,
+modules,G / AUDIT / station,AUDIT,Cross-layer,offline,daylog,9,2910.091368
+modules,G / HARNESS / import,HARNESS,Cross-layer,offline,CMake configure,1,2126.213803
+modules,G / HARNESS / station,HARNESS,Cross-layer,offline,harness_waits,5,5481.649116
+modules,G / HARNESS / upstream,HARNESS,Cross-layer,offline,CMake configure,1,2558.781975
+modules,G / OPS / station,OPS,Management,offline,deploy_station,15,1001.228236
+modules,G / SIM / import,SIM,L1B/L2C,offline,six frequency offsets,6,9318.151834
+modules,G / SIM / station,SIM,L1B/L2C,channel path,median SIS far indication across voice clips,6,1853.120319
+modules,G / TUNER / station,TUNER,L0,offline,ldg_tuner,12,511.186609
+modules,P / ADAPTER / legacy,ADAPTER,L2C/L3,Qt component,modem object lifecycle,1000,0.051296
+modules,P / CP / legacy,CP,L7,Qt component,V3 XML message construction,1000,22.1982
+modules,P / FORMAT / legacy,FORMAT,L6,Qt component,Baudot round trip,1000,5.06157
+modules,P / HEAD / station,HEAD,L0/L2A,offline,chanlist-test,10,667.326191
+modules,P / MAP / legacy,MAP,L7,Qt component,roster hit and miss,1000,0.105346
+modules,P / OPS / station,OPS,Management,offline,propagation dependency check,1,290.58751
+modules,P / PROP / legacy,PROP,L3,offline,coordinate round trips,10000,10.742703
+modules,P / QUEUE / legacy,QUEUE,L4,Qt component,enqueue and dequeue,1000,3.21704
+modes,110D >3 kHz / A>B,110D,L1B,not applicable,outside 3 kHz profile,1,
+modes,110D >3 kHz / B>A,110D,L1B,not applicable,outside 3 kHz profile,1,
+modes,ARQ 1200L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1432.134141
+modes,ARQ 1200L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1161.922217
+modes,ARQ 1200S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1410.599741
+modes,ARQ 1200S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,811.513534
+modes,ARQ 150L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1462.455147
+modes,ARQ 150L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,833.131559
+modes,ARQ 150S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1569.508686
+modes,ARQ 150S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,832.067091
+modes,ARQ 2400L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1576.658313
+modes,ARQ 2400L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,841.948179
+modes,ARQ 2400S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1504.412172
+modes,ARQ 2400S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,824.661507
+modes,ARQ 300L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1492.750384
+modes,ARQ 300L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,811.590171
+modes,ARQ 300S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1436.349086
+modes,ARQ 300S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,849.76094
+modes,ARQ 600L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1456.45856
+modes,ARQ 600L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,824.695188
+modes,ARQ 600S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1541.078858
+modes,ARQ 600S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1023.699237
+modes,ARQ 75L / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1505.99001
+modes,ARQ 75L / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,945.466057
+modes,ARQ 75S / A>B,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1457.681146
+modes,ARQ 75S / B>A,ARQ,L2C,simulated,"ARQ submission to confirm, simulated bursts",1,1032.902918
+modes,ale / A>B,LINK,L2B,simulated,audio link or follow-on negotiation,1,8721.062461
+modes,ale / B>A,LINK,L2B,simulated,audio link or follow-on negotiation,1,8692.657329
+modes,ale_follow_on / A>B,LINK,L2B,simulated,audio link or follow-on negotiation,1,6360.084941
+modes,ale_follow_on / B>A,LINK,L2B,simulated,audio link or follow-on negotiation,1,6369.840969
+modes,aqc-ale / A>B,LINK,L2B,simulated,audio link or follow-on negotiation,1,6792.249878
+modes,aqc-ale / B>A,LINK,L2B,simulated,audio link or follow-on negotiation,1,6822.639353
+modes,melpe-1200 / A>B,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,1839.382586
+modes,melpe-1200 / B>A,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,1866.858052
+modes,melpe-2400 / A>B,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,1185.578796
+modes,melpe-2400 / B>A,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,1824.598191
+modes,melpe-600 / A>B,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,4386.58273
+modes,melpe-600 / B>A,VOICE,L6/L7,simulated,"SIS indication, framed voice (synthetic frames only)",1,4345.634324

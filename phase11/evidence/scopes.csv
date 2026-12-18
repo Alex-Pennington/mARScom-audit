@@ -1,0 +1,11 @@
+module,probe,operations,ms
+G / AUDIT / station,daylog,9,2910.091368
+G / OPS / station,deploy_station,15,1001.228236
+G / TUNER / station,ldg_tuner,12,511.186609
+G / HARNESS / station,harness_waits,5,5481.649116
+P / HEAD / station,chanlist-test,10,667.326191
+P / OPS / station,propagation dependency check,1,290.58751
+P / PROP / legacy,coordinate round trips,10000,10.742703
+G / HARNESS / import,CMake configure,1,2126.213803
+G / HARNESS / upstream,CMake configure,1,2558.781975
+G / SIM / import,six frequency offsets,6,9318.151834

@@ -1,0 +1,21 @@
+{
+  "host1": {
+    "schema_checked_calls": 33,
+    "steps": 20
+  },
+  "host2": {
+    "schema_checked_calls": 32,
+    "steps": 20
+  },
+  "host3": {
+    "schema_checked_calls": 31,
+    "steps": 20
+  },
+  "fake_station_tests": 171,
+  "negative_control": {
+    "failed_checks_on_previous_host": 2,
+    "test": "test_core"
+  },
+  "queue_tests": 4,
+  "contracts": "pass"
+}

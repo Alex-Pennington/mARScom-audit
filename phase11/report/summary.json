@@ -1,0 +1,19 @@
+{
+  "audio_medians_ms": {
+    "after": 30.0546,
+    "before": 32.5138
+  },
+  "coverage": {
+    "Qt component": 5,
+    "channel path": 1,
+    "not applicable": 2,
+    "offline": 10,
+    "see modules": 6,
+    "simulated": 36
+  },
+  "reviews": {
+    "cleared": 83,
+    "reproduced": 3,
+    "variable": 6
+  }
+}

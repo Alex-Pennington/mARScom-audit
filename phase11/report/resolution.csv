@@ -1,0 +1,10 @@
+mode,historical_ms,reference_ms,ms,decision
+native/test_frame,0.0,7.84529,7.84529,first reference
+dsp/appa,0.0,4.18681,4.18681,first reference
+bM/test_appd_preamble,0.0,5.60701,5.60701,first reference
+bM/test_appa_proto,0.0,5.37998,5.37998,first reference
+bG/ale_aqc_address,0.0,6.25043,6.25043,first reference
+bG/ale_signal_sinad_lower-clamp,0.0,2.74875,2.74875,first reference
+bG/sis,0.0,4.88428,4.88428,first reference
+build/cat_clock,0.0,4.89634,4.89634,first reference
+leg 2: each station in the other's book,0,,,setup skipped by design
