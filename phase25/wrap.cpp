@@ -14,10 +14,17 @@ WRAP(pthread_mutex_lock,mutex,(pthread_mutex_t* m),(m))
 WRAP(sqlite3_open,open_db,(const char* f, sqlite3** db),(f,db))
 namespace meter {
 Stage ddl(const char* sql) {
+#ifdef TRACE_ADMISSION
+    // Phase 26 labels these slots only on send requests.
+    if (sql && !std::strcmp(sql,"BEGIN IMMEDIATE")) return schema;
+    if (sql && !std::strcmp(sql,"COMMIT")) return purge;
+    return receipts;
+#else
     if (sql && std::strstr(sql,"inbox_purge")) return purge;
     if (sql && std::strstr(sql,"inbox_receipts_msg")) return index_check;
     if (sql && std::strstr(sql,"inbox_receipts")) return receipts;
     return schema;
+#endif
 }
 }
 WRAP(sqlite3_exec,ddl(sql),(sqlite3* db,const char* sql,sqlite3_callback cb,void* ctx,char** e),(db,sql,cb,ctx,e))

@@ -11,6 +11,7 @@ includes=['-I',os.environ['SQLITE_INCLUDE']] if 'SQLITE_INCLUDE' in os.environ e
 root, out = (Path(x).resolve() for x in sys.argv[1:])
 src = root/'P/src/appliance-core/src'
 build = root/'bP'
+targeted = 'arrival->ready.wait_for' in (src/'core.cpp').read_text()
 (out/'bP').mkdir(parents=True)
 for name in ('P','contracts'):
     (out/name).symlink_to(root/name, target_is_directory=True)
@@ -22,6 +23,8 @@ def instrument(name, changes):
         if code.count(site)!=1:
             raise ValueError(site)
         code = code.replace(site,site+'\n'+extra)
+    if targeted and name=='line_server.cpp':
+        code=code.replace('API25 %u','API26 %u')
     if name=='line_server.cpp':
         code=code.replace('send_all(fd, handler_(line)', 'send_all(fd, response')
     (out/name).write_text(code)
@@ -45,7 +48,8 @@ instrument('api_server.cpp', [
      'meter::current.transition(meter::finish);')
 ])
 instrument('core.cpp', [
-    ('auto generation = received_generation_;','meter::Scope waiting25(meter::arrival);'),
+    ('++arrival->readers;\n        try {' if targeted else 'auto generation = received_generation_;',
+     'meter::Scope waiting25(meter::arrival);'),
     ('        Answer a = acks_.front();','probe::dispatch=a.f.id;'),
     ('void Core::handle_rx(const std::string& bytes) {\n    raw_rx(bytes);','auto lock23=probe::now();'),
     ('    std::lock_guard<std::mutex> g(mu_);\n    // The air heard now restarts the gap; a late decode\'s bytes do not (kLateDecodeS).',
@@ -71,7 +75,8 @@ instrument('line_server.cpp', [
         fprintf(stderr,"API25 %u %lld %lld %lld %lld%s\\n",unsigned(ntohs(remote.sin_port)),entered,ready,done,delay,meter::current.serialize().c_str());
     """)
 ])
-subprocess.run(['c++','-std=c++17','-O3',*includes,'-c',here/'wrap.cpp','-o',out/'wrap.o'],check=True)
+subprocess.run(['c++','-std=c++17','-O3',*includes,*(['-DTRACE_ADMISSION'] if targeted else []),
+                '-c',here/'wrap.cpp','-o',out/'wrap.o'],check=True)
 subprocess.run(['c++',*FLAGS,'-o',out/'bP/appliance-core',out/'api_server.o',out/'wrap.o',out/'line_server.o',out/'core.o',out/'loopback_modem.o',
     'CMakeFiles/appliance-core.dir/src/main.cpp.o','CMakeFiles/pna_core_startup.dir/src/core_startup.cpp.o',
     'libpna_core.a','libpna_ale.a','-l:libsqlite3.so.0','-lcrypto','-lz','-lexpat','-ldl','-pthread'],

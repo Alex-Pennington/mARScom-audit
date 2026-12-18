@@ -43,7 +43,7 @@ def batch(root, number):
             if kw['cmd']=='send_acp127':
                 if result['id'] in rows:
                     raise ValueError('duplicate synthetic ID')
-                rows[result['id']] = dict(start=start, batch=number, port=port, polls=[])
+                rows[result['id']] = dict(start=start, batch=number, port=port, polls=[], admission=event)
             return result
 
         def record(stage, mode, trial, elapsed, ok, **kw):
@@ -58,16 +58,20 @@ def batch(root, number):
             pairs.phoenix(root,None,False,record,25)
         log.seek(0)
         for line in log:
-            if line.startswith(('API24 ','API25 ')):
+            if line.startswith(('API24 ','API25 ','API26 ')):
                 port,entered,ready,done,delay,*spans = map(int,line.split()[1:])
                 local,event = pending.pop(0)
                 if local!=port:
                     raise ValueError('client and worker mismatch')
-                if line.startswith('API25 '):
+                if line.startswith(('API25 ','API26 ')):
                     from phase25.stages import STAGES
                     if len(spans)!=4*len(STAGES) or sum(spans[::4])!=done-ready:
                         raise ValueError('handler accounting')
                     event['stages']={key:spans[i*4:i*4+4] for i,key in enumerate(STAGES)}
+                    if line.startswith('API26 ') and event.get('side') is None:
+                        stages=event['stages']
+                        for source,key in [('schema','begin'),('purge','commit'),('receipts','other_exec')]:
+                            stages[key]=stages.pop(source)
                 elif spans:
                     raise ValueError('unexpected counters')
                 event.update(entered=entered,ready=ready,done=done,worker_wait=delay)
@@ -87,7 +91,9 @@ def batch(root, number):
                     base = row['start'] if field in ('post','wake','enter','seen','commit') else 0
                     row[field] = round((int(value)-base)/1000)
     for row in rows.values():
-        for poll in row['polls']:
+        if 'begin' not in row['admission'].get('stages',{}):
+            del row['admission']
+        for poll in row['polls']+([row['admission']] if 'admission' in row else []):
             for k in poll.keys()-{'side','stages'}:
                 poll[k]=round((poll[k]-(0 if k.endswith('_wait') else row['start']))/1000)
         del row['start'],row['port']
