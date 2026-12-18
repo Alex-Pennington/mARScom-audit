@@ -25,8 +25,8 @@ def sample(root, so, delay):
     probe.sample(root, so)
 
 
-def measure(root, so, delay):
-    result = subprocess.run([sys.executable, '-B', __file__, root, so, str(delay)],
+def measure(root, so, delay, script=__file__):
+    result = subprocess.run([sys.executable, '-B', script, root, so, str(delay)],
                             stderr=subprocess.PIPE, text=True, check=True)
     commits = []
     starts, inbox, claims, db = [], [], [], []
