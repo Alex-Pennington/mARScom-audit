@@ -1,0 +1,45 @@
+"""Relink two translation units without changing the release executable."""
+from pathlib import Path
+import subprocess
+import sys
+
+root, out = (Path(x).resolve() for x in sys.argv[1:])
+src = root/'P/src/appliance-core/src'
+build = root/'bP'
+(out/'bP').mkdir(parents=True)
+for name in ('P','contracts'):
+    (out/name).symlink_to(root/name, target_is_directory=True)
+
+
+def instrument(name, changes):
+    code = (src/name).read_text()
+    for site, extra in changes:
+        if code.count(site)!=1:
+            raise ValueError(site)
+        code = code.replace(site,site+'\n'+extra)
+    (out/name).write_text(code)
+    subprocess.run(['c++','-std=c++17','-O3','-DNDEBUG','-fPIC','-I',src,
+                    '-include',Path(__file__).with_name('events.h'),'-c',out/name,
+                    '-o',out/(Path(name).stem+'.o')],check=True)
+
+
+instrument('loopback_modem.cpp', [
+    ('pending_.push_back(bytes);','probe::post(this);'),
+    ('std::unique_lock<std::mutex> lk(mu_);','auto parked23 = probe::wait_ns();'),
+    ('cv_.wait(lk, [this] { return !running_ || !pending_.empty(); });',
+     'if (running_) probe::wake(this, parked23, probe::now());'),
+    ('if (!peer->open || !peer->cb.on_rx) continue;', 'probe::rx.entered = probe::now();')
+])
+instrument('core.cpp', [
+    ('        Answer a = acks_.front();','probe::dispatch=a.f.id;'),
+    ('void Core::handle_rx(const std::string& bytes) {\n    raw_rx(bytes);','auto lock23=probe::now();'),
+    ('    std::lock_guard<std::mutex> g(mu_);\n    // The air heard now restarts the gap; a late decode\'s bytes do not (kLateDecodeS).',
+     'probe::rx.locks+=probe::now()-lock23; ++probe::rx.chunks;'),
+    ('        if (f.type == FrameType::Ack) {','probe::observed(f.id);'),
+    ('                            record_event(f.id, event);\n                        });',
+     'fprintf(stderr,"COMMIT23 %s %lld\\n", f.id.c_str(),probe::now());')
+])
+subprocess.run(['c++','-o',out/'bP/appliance-core',out/'core.o',out/'loopback_modem.o',
+    'CMakeFiles/appliance-core.dir/src/main.cpp.o','CMakeFiles/pna_core_startup.dir/src/core_startup.cpp.o',
+    'libpna_core.a','libpna_ale.a','-l:libsqlite3.so.0','-lcrypto','-lz','-lexpat','-ldl','-pthread'],
+    cwd=build,check=True)
