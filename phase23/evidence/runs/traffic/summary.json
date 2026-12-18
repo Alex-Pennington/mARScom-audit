@@ -1,0 +1,25 @@
+{
+  "case": "traffic",
+  "passed": 1,
+  "elapsed_ms": 96686.246,
+  "keys": [
+    {
+      "standing": null,
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 7.13
+    },
+    {
+      "standing": null,
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 7.73
+    },
+    {
+      "standing": null,
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 11.93
+    }
+  ]
+}

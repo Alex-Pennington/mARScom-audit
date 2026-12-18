@@ -1,0 +1,34 @@
+{
+  "replay": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.003,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "run": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.025,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "status": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.264,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  },
+  "compact": {
+    "cpu_capacity": 4.0,
+    "busy_cores": 0.001,
+    "waited_s": 1.001,
+    "required_capacity": 2,
+    "exit_code": 0,
+    "throttles": 0
+  }
+}
