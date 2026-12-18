@@ -14,7 +14,10 @@ import pairs
 from phase16.shared import compete
 
 
-def batch(root, number):
+def batch(root, number, timing=None):
+    status = []
+    commits = []
+    sync = None
     rows = {}
     popen = subprocess.Popen
     pending = []
@@ -36,6 +39,8 @@ def batch(root, number):
             end = time.monotonic_ns()
             event = dict(start=start,connected=connected,end=end,client_wait=wait()-initial)
             pending.append((local,event))
+            if timing is not None and kw['cmd']=='status':
+                status.append(event)
             if kw['cmd']=='get':
                 row = rows[kw['id']]
                 event['side']='sender' if port==row['port'] else 'receiver'
@@ -58,9 +63,22 @@ def batch(root, number):
             pairs.phoenix(root,None,False,record,25)
         log.seek(0)
         for line in log:
+            if line.startswith('SYNC27 '):
+                if sync is not None or timing is None:
+                    raise ValueError('unexpected sync trace')
+                sync = list(map(int,line.split()[1:]))
+                continue
             if line.startswith(('API24 ','API25 ','API26 ')):
                 port,entered,ready,done,delay,*spans = map(int,line.split()[1:])
                 local,event = pending.pop(0)
+                if timing is not None:
+                    if not sync or sync[0]!=port or len(sync)!=7:
+                        raise ValueError('unmatched sync trace')
+                    if any(sync[1:]):
+                        if len(commits)>=len(rows) or list(rows.values())[len(commits)]['admission'] is not event:
+                            raise ValueError('sync outside admission')
+                        commits.append(sync[1:])
+                    sync=None
                 if local!=port:
                     raise ValueError('client and worker mismatch')
                 if line.startswith(('API25 ','API26 ')):
@@ -97,6 +115,12 @@ def batch(root, number):
             for k in poll.keys()-{'side','stages'}:
                 poll[k]=round((poll[k]-(0 if k.endswith('_wait') else row['start']))/1000)
         del row['start'],row['port']
+    if timing is not None:
+        if sync is not None or len(commits)!=len(rows) or len(status)<102:
+            raise ValueError('incomplete startup or commit trace')
+        from phase27.startup import status_row
+        timing.update(readiness=[status_row(x) for x in status[:-100]],
+                      requests=[status_row(x) for x in status[-100:]],commits=commits)
     if pending:
         raise ValueError('missing response')
     return list(rows.values())
@@ -122,7 +146,7 @@ def release(root, progress):
     return dict(status=samples,delivery=deliveries,progress=snapshots+[progress()])
 
 
-def run(plan,root,probe):
+def run(plan,root,probe,timing=False):
     # Same clients, same pair, same writer code, two independent writers.
     # Only the competing processes move between comparisons.
     import hashlib
@@ -153,7 +177,7 @@ def run(plan,root,probe):
                     return [(Path(tmp)/str(i)).stat().st_size for i in range(2)]
                 start = progress()
                 output = subprocess.check_output([*command,'foreground','--',sys.executable,'-B',__file__,
-                                                  'trial',root,probe,str(counts[name]),tmp],text=True)
+                                                  'trial',root,probe,str(counts[name]),tmp,*(['--timing'] if timing else [])],text=True)
                 after = read_stats()
                 syncs = [b-a for a,b in zip(start,progress())]
                 if min(syncs)<=0 or any(j.poll() is not None for j in jobs):
@@ -192,8 +216,14 @@ if __name__=='__main__':
         def progress():
             return [(Path(sys.argv[5])/str(i)).stat().st_size for i in range(2)]
         result = release(root,progress)
-        result['samples'] = batch(probe,int(sys.argv[4]))
+        extra = {} if sys.argv[-1]=='--timing' else None
+        result['samples'] = batch(probe,int(sys.argv[4]),extra)
+        if extra is not None:
+            result.update(extra)
         result['progress'].append(progress())
         print(json.dumps(result))
     else:
-        run(*(Path(x).resolve() for x in sys.argv[1:]))
+        timing = sys.argv[-1]=='--timing'
+        if timing:
+            sys.argv.pop()
+        run(*(Path(x).resolve() for x in sys.argv[1:]),timing=timing)

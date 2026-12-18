@@ -27,7 +27,24 @@ Stage ddl(const char* sql) {
 #endif
 }
 }
+#ifdef TIMING27
+#define TIMING_STATE_ONLY
+#include "../phase27/sync.h"
+#define EXEC_PARAMS (sqlite3* db,const char* sql,sqlite3_callback cb,void* ctx,char** e)
+extern "C" int __real_sqlite3_exec EXEC_PARAMS;
+extern "C" int __wrap_sqlite3_exec EXEC_PARAMS {
+    if (!meter::current.active) return __real_sqlite3_exec(db,sql,cb,ctx,e);
+    auto stage=meter::ddl(sql);
+    meter::Scope span(stage);
+    if (stage==meter::purge) {
+        timing::Commit commit;
+        return __real_sqlite3_exec(db,sql,cb,ctx,e);
+    }
+    return __real_sqlite3_exec(db,sql,cb,ctx,e);
+}
+#else
 WRAP(sqlite3_exec,ddl(sql),(sqlite3* db,const char* sql,sqlite3_callback cb,void* ctx,char** e),(db,sql,cb,ctx,e))
+#endif
 WRAP(sqlite3_prepare_v2,prepare,(sqlite3* db,const char* sql,int n,sqlite3_stmt** s,const char** end),(db,sql,n,s,end))
 WRAP(sqlite3_step,step,(sqlite3_stmt* s),(s))
 WRAP(sqlite3_finalize,cleanup,(sqlite3_stmt* s),(s))

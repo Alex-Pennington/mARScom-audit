@@ -8,6 +8,8 @@ from stages import FLAGS
 here=Path(__file__).resolve().parent
 includes=['-I',os.environ['SQLITE_INCLUDE']] if 'SQLITE_INCLUDE' in os.environ else []
 
+timing = sys.argv[-1]=="--timing"
+if timing: sys.argv.pop()
 root, out = (Path(x).resolve() for x in sys.argv[1:])
 src = root/'P/src/appliance-core/src'
 build = root/'bP'
@@ -26,10 +28,18 @@ def instrument(name, changes):
     if targeted and name=='line_server.cpp':
         code=code.replace('API25 %u','API26 %u')
     if name=='line_server.cpp':
+        if timing:
+            code=code.replace('auto ready=meter', 'timing::trace={}; auto ready=meter')
+            site='fprintf(stderr,"API26'
+            if code.count(site)!=1: raise ValueError("missing admission probe")
+            code=code.replace(site, r'''auto& z=timing::trace;
+        fprintf(stderr,"SYNC27 %u %lld %lld %lld %lld %lld %lld\n",unsigned(ntohs(remote.sin_port)),
+                z.commit_wait,z.wal,z.wal_cpu,z.wal_wait,z.calls,z.other);
+        '''+site)
         code=code.replace('send_all(fd, handler_(line)', 'send_all(fd, response')
     (out/name).write_text(code)
     subprocess.run(['c++','-std=c++17','-O3','-DNDEBUG','-fPIC','-I',src,
-                    '-include',here/'meter.h',*includes,'-c',out/name,
+                    '-include',here/'meter.h',*(['-include',here.parent/'phase27/sync.h'] if timing and name=='line_server.cpp' else []),*includes,'-c',out/name,
                     '-o',out/(Path(name).stem+'.o')],check=True)
 
 
@@ -76,8 +86,8 @@ instrument('line_server.cpp', [
     """)
 ])
 subprocess.run(['c++','-std=c++17','-O3',*includes,*(['-DTRACE_ADMISSION'] if targeted else []),
-                '-c',here/'wrap.cpp','-o',out/'wrap.o'],check=True)
-subprocess.run(['c++',*FLAGS,'-o',out/'bP/appliance-core',out/'api_server.o',out/'wrap.o',out/'line_server.o',out/'core.o',out/'loopback_modem.o',
+                *(['-DTIMING27'] if timing else []),'-c',here/'wrap.cpp','-o',out/'wrap.o'],check=True)
+subprocess.run(['c++',*FLAGS,*(['-Wl,--export-dynamic-symbol=fsync,--export-dynamic-symbol=fdatasync'] if timing else []),'-o',out/'bP/appliance-core',out/'api_server.o',out/'wrap.o',out/'line_server.o',out/'core.o',out/'loopback_modem.o',
     'CMakeFiles/appliance-core.dir/src/main.cpp.o','CMakeFiles/pna_core_startup.dir/src/core_startup.cpp.o',
     'libpna_core.a','libpna_ale.a','-l:libsqlite3.so.0','-lcrypto','-lz','-lexpat','-ldl','-pthread'],
     cwd=build,check=True)
