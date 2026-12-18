@@ -15,7 +15,7 @@ groups = dict(sqlite=STAGES[7:], mutex=['mutex'], arrival=['arrival'],
 ddl = ['schema','purge','receipts','index_check']
 
 
-def validate(p, final):
+def validate(p, final, startup=False):
     spans=p['stages']
     require(set(spans)==set(STAGES),'stage names')
     for name,values in spans.items():
@@ -28,7 +28,8 @@ def validate(p, final):
     require(calls['arrival']<=int(p['side']=='receiver'),'arrival side')
     full=calls['finish']
     require(full in (0,1) and (full or (not final and p['side']=='receiver')),'missing reply')
-    require(all(calls[k]==full for k in ['extras','open_db',*ddl]),'incomplete inbox')
+    require(all(calls[k]==full for k in ['extras','open_db']),'incomplete inbox')
+    require(all(calls[k]==(0 if startup else full) for k in ddl),'inbox schema placement')
     duration=sum(b[0] for b in spans.values())
     require(abs(duration-1000*(p['done']-p['ready']))<=1000,'elapsed mismatch')
 
@@ -74,7 +75,7 @@ def summarize(records):
                 worst=dict(**ident,poll=p,ms={k:v[index]/1e6 for k,v in times.items()}))
 
 
-def inspect(rows):
+def inspect(rows, startup=False):
     records=defaultdict(list)
     clean=[]
     for r in rows:
@@ -85,7 +86,7 @@ def inspect(rows):
                 calls=[p for p in polls if p['side']==side]
                 require(calls,'missing poll side')
                 for i,p in enumerate(calls,1):
-                    validate(p,i==len(calls))
+                    validate(p,i==len(calls),startup)
                     ident=dict(batch=x['batch'],mode=x['mode'],trial=x['trial'],attempt=i,commit=x['commit'])
                     records[r['variant'],side].append((ident,p))
             samples.append(dict(x,polls=[{k:v for k,v in p.items() if k!='stages'} for p in polls]))

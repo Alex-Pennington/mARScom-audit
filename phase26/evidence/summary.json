@@ -1,0 +1,4112 @@
+{
+  "hosted": {
+    "batch": {
+      "admission": {
+        "batch": 5,
+        "mode": "ACP127-R",
+        "p95_ms": {
+          "begin": 0.004871,
+          "client_wait": 0.975,
+          "commit": 1.961632,
+          "commit_cpu": 0.089271,
+          "dispatch": 0.427696,
+          "elapsed": 4.195,
+          "mutex": 0.007801,
+          "request": 0.948,
+          "response": 1.043,
+          "sql": 0.148857,
+          "worker_wait": 2.089
+        },
+        "sample": {
+          "client_wait": 971,
+          "connected": 128,
+          "done": 5322,
+          "end": 6345,
+          "entered": 90,
+          "ready": 166,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              4812,
+              4782,
+              0,
+              1
+            ],
+            "cleanup": [
+              4437,
+              4464,
+              0,
+              4
+            ],
+            "commit": [
+              4239692,
+              91877,
+              3,
+              1
+            ],
+            "dispatch": [
+              133608,
+              133828,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              6700,
+              6817,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              52097,
+              51999,
+              0,
+              4
+            ],
+            "step": [
+              714410,
+              45923,
+              1,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 4467
+        },
+        "trial": 15,
+        "worst_ms": {
+          "begin": 0.004812,
+          "client_wait": 0.971,
+          "commit": 4.239692,
+          "commit_cpu": 0.091877,
+          "dispatch": 0.133608,
+          "elapsed": 6.345,
+          "mutex": 0.0067,
+          "request": 0.166,
+          "response": 1.023,
+          "sql": 0.770944,
+          "worker_wait": 4.467
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 2.365,
+          "handoff": 0.837,
+          "locks": 2.96,
+          "port": 0.017,
+          "receive": 3.134,
+          "rx_wait": 1.706,
+          "visibility": 5.042,
+          "wake_wait": 0.85
+        },
+        "worst_ack_us": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 14842,
+          "enqueue": 2013,
+          "enter": 8358,
+          "frame_ack": 18999,
+          "inbox": 7851,
+          "locks": 4466,
+          "mode": "ACP127-R",
+          "post": 8291,
+          "rx_wait": 978,
+          "seen": 12963,
+          "trial": 14,
+          "wake": 8345,
+          "wake_wait": 49
+        },
+        "worst_handoff_us": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 12842,
+          "enqueue": 1989,
+          "enter": 9751,
+          "frame_ack": 13678,
+          "inbox": 8775,
+          "locks": 0,
+          "mode": "ACP127-P",
+          "post": 6871,
+          "rx_wait": 0,
+          "seen": 9920,
+          "trial": 8,
+          "wake": 9744,
+          "wake_wait": 2869
+        }
+      },
+      "observation_us": {
+        "p95": 4973,
+        "p95_by_span": {
+          "admission": 639,
+          "gap": 2123,
+          "handler": 2660,
+          "read": 82,
+          "receiver": 3335,
+          "response": 955
+        },
+        "partition": {
+          "admission": 151,
+          "gap": 67,
+          "handler": 3506,
+          "read": 14,
+          "receiver": 3552,
+          "response": 483
+        },
+        "trace": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 5187,
+          "enqueue": 759,
+          "enter": 4447,
+          "frame_ack": 13035,
+          "inbox": 8802,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 156,
+              "connected": 913,
+              "done": 8621,
+              "end": 8739,
+              "entered": 873,
+              "ready": 937,
+              "side": "receiver",
+              "start": 762,
+              "worker_wait": 1925
+            },
+            {
+              "client_wait": 360,
+              "connected": 8913,
+              "done": 12477,
+              "end": 12960,
+              "entered": 8957,
+              "ready": 8971,
+              "side": "sender",
+              "start": 8806,
+              "worker_wait": 2850
+            }
+          ],
+          "post": 4194,
+          "rx_wait": 258,
+          "seen": 4937,
+          "trial": 19,
+          "wake": 4439,
+          "wake_wait": 242
+        },
+        "worst": 7773
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 5.805962,
+          "arrival_cpu": 0.013403,
+          "arrival_off_cpu": 5.793321,
+          "cleanup": 0.070099,
+          "ddl": 0.0,
+          "handler": 7.01833,
+          "index_check": 0.0,
+          "mutex": 3.082893,
+          "mutex_cpu": 0.009961,
+          "mutex_off_cpu": 3.073823,
+          "open_db": 0.05745,
+          "other": 0.031289,
+          "other_cpu": 0.030356,
+          "other_off_cpu": 0.0,
+          "prepare": 0.829332,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.192254,
+          "response_cpu": 0.192419,
+          "response_off_cpu": 5.1e-05,
+          "schema": 0.0,
+          "sqlite": 1.297763,
+          "sqlite_cpu": 0.696147,
+          "sqlite_off_cpu": 0.702581,
+          "step": 0.147524
+        },
+        "polls": 769,
+        "slow_leaders": {
+          "arrival": 1
+        },
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 5,
+          "commit": 9904,
+          "mode": "ACP127-P",
+          "ms": {
+            "arrival": 5.931086,
+            "arrival_cpu": 0.009424,
+            "arrival_off_cpu": 5.921662,
+            "cleanup": 0.055455,
+            "ddl": 0.0,
+            "handler": 10.730457,
+            "index_check": 0.0,
+            "mutex": 3.975683,
+            "mutex_cpu": 0.007417,
+            "mutex_off_cpu": 3.968266,
+            "open_db": 0.036181,
+            "other": 0.030049,
+            "other_cpu": 0.030356,
+            "other_off_cpu": 0.0,
+            "prepare": 0.391518,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.177432,
+            "response_cpu": 0.177872,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 0.616207,
+            "sqlite_cpu": 0.615611,
+            "sqlite_off_cpu": 0.000596,
+            "step": 0.133053
+          },
+          "poll": {
+            "client_wait": 193,
+            "connected": 791,
+            "done": 11932,
+            "end": 12253,
+            "entered": 1185,
+            "ready": 1202,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                5931086,
+                9424,
+                3,
+                1
+              ],
+              "cleanup": [
+                55455,
+                55318,
+                0,
+                19
+              ],
+              "dispatch": [
+                11857,
+                12003,
+                0,
+                1
+              ],
+              "extras": [
+                157505,
+                157963,
+                0,
+                1
+              ],
+              "finish": [
+                11260,
+                11238,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                8667,
+                8671,
+                0,
+                1
+              ],
+              "mutex": [
+                3975683,
+                7417,
+                1,
+                5
+              ],
+              "open_db": [
+                36181,
+                36049,
+                0,
+                1
+              ],
+              "prepare": [
+                391518,
+                391145,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                133053,
+                133099,
+                0,
+                95
+              ],
+              "view": [
+                18192,
+                18353,
+                0,
+                1
+              ]
+            },
+            "start": 709,
+            "worker_wait": 411
+          },
+          "trial": 19
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.1116605,
+          "passed": 6,
+          "values": [
+            3.956642,
+            4.353034,
+            4.752158,
+            3.965141,
+            3.797639,
+            4.25818
+          ],
+          "worst": 4.752158
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 15.899939499999999,
+          "passed": 6,
+          "values": [
+            15.944059,
+            15.85582,
+            16.998747,
+            18.12015,
+            15.782395,
+            14.525946
+          ],
+          "worst": 18.12015
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 11.1074865,
+          "passed": 6,
+          "values": [
+            10.596542,
+            10.415793,
+            13.029527,
+            11.618431,
+            12.129944,
+            9.795505
+          ],
+          "worst": 13.029527
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.21432674999999998,
+          "passed": 6,
+          "values": [
+            0.21515600000000001,
+            0.21432099999999998,
+            0.21433249999999998,
+            0.213692,
+            0.2134305,
+            0.226543
+          ],
+          "worst": 0.226543
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.5605835,
+          "passed": 6,
+          "values": [
+            0.699421,
+            0.379876,
+            0.421746,
+            0.324688,
+            0.844068,
+            1.902785
+          ],
+          "worst": 1.902785
+        }
+      },
+      "sender": {
+        "complete": 795,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.074889,
+          "ddl": 0.0,
+          "handler": 4.483493,
+          "index_check": 0.0,
+          "mutex": 3.690332,
+          "mutex_cpu": 0.009165,
+          "mutex_off_cpu": 3.680448,
+          "open_db": 0.045207,
+          "other": 0.02529,
+          "other_cpu": 0.025343,
+          "other_off_cpu": 0.0,
+          "prepare": 1.252794,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.122913,
+          "response_cpu": 0.123648,
+          "response_off_cpu": 0.0,
+          "schema": 0.0,
+          "sqlite": 1.493018,
+          "sqlite_cpu": 0.62231,
+          "sqlite_off_cpu": 0.956659,
+          "step": 0.099854
+        },
+        "polls": 795,
+        "slow_leaders": {},
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 1,
+          "commit": 14842,
+          "mode": "ACP127-R",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.0502,
+            "ddl": 0.0,
+            "handler": 9.490938,
+            "index_check": 0.0,
+            "mutex": 6.944686,
+            "mutex_cpu": 0.009473,
+            "mutex_off_cpu": 6.935213,
+            "open_db": 0.9858,
+            "other": 0.022262,
+            "other_cpu": 0.022519,
+            "other_off_cpu": 0.0,
+            "prepare": 0.361561,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.105468,
+            "response_cpu": 0.105769,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 2.418522,
+            "sqlite_cpu": 0.544256,
+            "sqlite_off_cpu": 1.874266,
+            "step": 1.020961
+          },
+          "poll": {
+            "client_wait": 440,
+            "connected": 7945,
+            "done": 18375,
+            "end": 18933,
+            "entered": 8866,
+            "ready": 8884,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                50200,
+                50189,
+                0,
+                18
+              ],
+              "dispatch": [
+                11163,
+                11346,
+                0,
+                1
+              ],
+              "extras": [
+                84050,
+                84362,
+                0,
+                1
+              ],
+              "finish": [
+                11275,
+                11264,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                10143,
+                10143,
+                0,
+                1
+              ],
+              "mutex": [
+                6944686,
+                9473,
+                2,
+                5
+              ],
+              "open_db": [
+                985800,
+                43793,
+                1,
+                1
+              ],
+              "prepare": [
+                361561,
+                361365,
+                0,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                1020961,
+                88909,
+                1,
+                21
+              ],
+              "view": [
+                11099,
+                11173,
+                0,
+                1
+              ]
+            },
+            "start": 7855,
+            "worker_wait": 3679
+          },
+          "trial": 14
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "admission": {
+        "batch": 5,
+        "mode": "ACP127-Z",
+        "p95_ms": {
+          "begin": 0.004601,
+          "client_wait": 1.251,
+          "commit": 2.512473,
+          "commit_cpu": 0.092247,
+          "dispatch": 0.40597,
+          "elapsed": 4.155,
+          "mutex": 0.007115,
+          "request": 0.947,
+          "response": 1.045,
+          "sql": 0.149772,
+          "worker_wait": 2.355
+        },
+        "sample": {
+          "client_wait": 2950,
+          "connected": 98,
+          "done": 7400,
+          "end": 7498,
+          "entered": 118,
+          "ready": 4060,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              4257,
+              4252,
+              0,
+              1
+            ],
+            "cleanup": [
+              4237,
+              4254,
+              0,
+              4
+            ],
+            "commit": [
+              2817657,
+              88242,
+              3,
+              1
+            ],
+            "dispatch": [
+              415374,
+              106306,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              6720,
+              6782,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              50233,
+              50163,
+              0,
+              4
+            ],
+            "step": [
+              41186,
+              41142,
+              0,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 3612
+        },
+        "trial": 14,
+        "worst_ms": {
+          "begin": 0.004257,
+          "client_wait": 2.95,
+          "commit": 2.817657,
+          "commit_cpu": 0.088242,
+          "dispatch": 0.415374,
+          "elapsed": 7.498,
+          "mutex": 0.00672,
+          "request": 4.06,
+          "response": 0.098,
+          "sql": 0.095656,
+          "worker_wait": 3.612
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 2.469,
+          "handoff": 0.96,
+          "locks": 2.693,
+          "port": 0.017,
+          "receive": 3.141,
+          "rx_wait": 1.729,
+          "visibility": 5.218,
+          "wake_wait": 0.956
+        },
+        "worst_ack_us": {
+          "batch": 3,
+          "chunks": 6,
+          "commit": 38362,
+          "enqueue": 1950,
+          "enter": 35840,
+          "frame_ack": 39463,
+          "inbox": 38172,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "post": 35047,
+          "rx_wait": 745,
+          "seen": 36901,
+          "trial": 9,
+          "wake": 35819,
+          "wake_wait": 765
+        },
+        "worst_handoff_us": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 7415,
+          "enqueue": 813,
+          "enter": 6814,
+          "frame_ack": 8441,
+          "inbox": 7266,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 4066,
+          "rx_wait": 0,
+          "seen": 6973,
+          "trial": 25,
+          "wake": 6800,
+          "wake_wait": 2730
+        }
+      },
+      "observation_us": {
+        "p95": 5158,
+        "p95_by_span": {
+          "admission": 649,
+          "gap": 2126,
+          "handler": 2540,
+          "read": 107,
+          "receiver": 3673,
+          "response": 988
+        },
+        "partition": {
+          "admission": 3017,
+          "gap": 2058,
+          "handler": 700,
+          "read": 51,
+          "receiver": 0,
+          "response": 3173
+        },
+        "trace": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 7824,
+          "enqueue": 2153,
+          "enter": 5877,
+          "frame_ack": 16888,
+          "inbox": 5967,
+          "locks": 1539,
+          "mode": "ACP127-R",
+          "polls": [
+            {
+              "client_wait": 298,
+              "connected": 2250,
+              "done": 5484,
+              "end": 5897,
+              "entered": 2293,
+              "ready": 2307,
+              "side": "receiver",
+              "start": 2156,
+              "worker_wait": 5
+            },
+            {
+              "client_wait": 265,
+              "connected": 6080,
+              "done": 7382,
+              "end": 7719,
+              "entered": 6064,
+              "ready": 6105,
+              "side": "sender",
+              "start": 5971,
+              "worker_wait": 435
+            },
+            {
+              "client_wait": 3818,
+              "connected": 12921,
+              "done": 13650,
+              "end": 16823,
+              "entered": 12899,
+              "ready": 12950,
+              "side": "sender",
+              "start": 9882,
+              "worker_wait": 4
+            }
+          ],
+          "post": 5776,
+          "rx_wait": 608,
+          "seen": 7564,
+          "trial": 18,
+          "wake": 5861,
+          "wake_wait": 80
+        },
+        "worst": 8999
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 6.10615,
+          "arrival_cpu": 0.014461,
+          "arrival_off_cpu": 6.091294,
+          "cleanup": 0.060319,
+          "ddl": 0.0,
+          "handler": 7.395499,
+          "index_check": 0.0,
+          "mutex": 2.918971,
+          "mutex_cpu": 0.009755,
+          "mutex_off_cpu": 2.910848,
+          "open_db": 0.055681,
+          "other": 0.029572,
+          "other_cpu": 0.029683,
+          "other_off_cpu": 0.0,
+          "prepare": 1.217964,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.186329,
+          "response_cpu": 0.186666,
+          "response_off_cpu": 3.2e-05,
+          "schema": 0.0,
+          "sqlite": 1.39359,
+          "sqlite_cpu": 0.651679,
+          "sqlite_off_cpu": 0.83623,
+          "step": 0.144779
+        },
+        "polls": 779,
+        "slow_leaders": {
+          "arrival": 2
+        },
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 3,
+          "commit": 38362,
+          "mode": "ACP127-Z",
+          "ms": {
+            "arrival": 34.842862,
+            "arrival_cpu": 0.016809,
+            "arrival_off_cpu": 34.826053,
+            "cleanup": 0.054471,
+            "ddl": 0.0,
+            "handler": 35.686698,
+            "index_check": 0.0,
+            "mutex": 0.002313,
+            "mutex_cpu": 0.002294,
+            "mutex_off_cpu": 1.9e-05,
+            "open_db": 0.051012,
+            "other": 0.028462,
+            "other_cpu": 0.028851,
+            "other_off_cpu": 0.0,
+            "prepare": 0.449924,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.157246,
+            "response_cpu": 0.157373,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 0.655815,
+            "sqlite_cpu": 0.655433,
+            "sqlite_off_cpu": 0.000382,
+            "step": 0.100408
+          },
+          "poll": {
+            "client_wait": 133,
+            "connected": 2085,
+            "done": 37800,
+            "end": 38049,
+            "entered": 2058,
+            "ready": 2114,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                34842862,
+                16809,
+                3,
+                1
+              ],
+              "cleanup": [
+                54471,
+                54458,
+                0,
+                19
+              ],
+              "dispatch": [
+                10626,
+                10715,
+                0,
+                1
+              ],
+              "extras": [
+                132989,
+                133271,
+                0,
+                1
+              ],
+              "finish": [
+                12727,
+                12573,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                11530,
+                11529,
+                0,
+                1
+              ],
+              "mutex": [
+                2313,
+                2294,
+                0,
+                5
+              ],
+              "open_db": [
+                51012,
+                51000,
+                0,
+                1
+              ],
+              "prepare": [
+                449924,
+                449656,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                100408,
+                100319,
+                0,
+                53
+              ],
+              "view": [
+                17836,
+                18136,
+                0,
+                1
+              ]
+            },
+            "start": 1954,
+            "worker_wait": 270
+          },
+          "trial": 9
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.0475665,
+          "passed": 6,
+          "values": [
+            4.043595,
+            3.975676,
+            3.664593,
+            4.051538,
+            5.419048,
+            4.10439
+          ],
+          "worst": 5.419048
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 15.754043,
+          "passed": 6,
+          "values": [
+            16.133135,
+            13.990366,
+            14.0077,
+            15.531998,
+            18.025588,
+            15.976088
+          ],
+          "worst": 18.025588
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 11.165419499999999,
+          "passed": 6,
+          "values": [
+            11.334653,
+            9.907873,
+            8.993113,
+            10.996186,
+            12.400463,
+            11.524406
+          ],
+          "worst": 12.400463
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.22605050000000002,
+          "passed": 6,
+          "values": [
+            0.224839,
+            0.218467,
+            0.2225945,
+            0.22726200000000002,
+            0.247205,
+            0.234716
+          ],
+          "worst": 0.247205
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.2068585,
+          "passed": 2,
+          "values": [
+            2.083029,
+            2.623953,
+            1.919927,
+            1.920153,
+            2.62551,
+            2.330688
+          ],
+          "worst": 2.62551
+        }
+      },
+      "sender": {
+        "complete": 755,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.074231,
+          "ddl": 0.0,
+          "handler": 4.126285,
+          "index_check": 0.0,
+          "mutex": 2.954194,
+          "mutex_cpu": 0.008747,
+          "mutex_off_cpu": 2.945445,
+          "open_db": 0.047153,
+          "other": 0.024264,
+          "other_cpu": 0.024547,
+          "other_off_cpu": 0.0,
+          "prepare": 1.225771,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.122204,
+          "response_cpu": 0.122715,
+          "response_off_cpu": 0.0,
+          "schema": 0.0,
+          "sqlite": 1.495227,
+          "sqlite_cpu": 0.583832,
+          "sqlite_off_cpu": 0.913037,
+          "step": 0.09858
+        },
+        "polls": 755,
+        "slow_leaders": {},
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 4,
+          "commit": 13203,
+          "mode": "ACP127-Z",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.05264,
+            "ddl": 0.0,
+            "handler": 8.422876,
+            "index_check": 0.0,
+            "mutex": 5.922507,
+            "mutex_cpu": 0.009925,
+            "mutex_off_cpu": 5.912582,
+            "open_db": 0.033319,
+            "other": 0.022423,
+            "other_cpu": 0.022753,
+            "other_off_cpu": 0.0,
+            "prepare": 2.208372,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.102815,
+            "response_cpu": 0.103355,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 2.375131,
+            "sqlite_cpu": 0.552013,
+            "sqlite_off_cpu": 1.823118,
+            "step": 0.0808
+          },
+          "poll": {
+            "client_wait": 46,
+            "connected": 8245,
+            "done": 16693,
+            "end": 16822,
+            "entered": 8229,
+            "ready": 8270,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                52640,
+                52639,
+                0,
+                18
+              ],
+              "dispatch": [
+                10449,
+                10685,
+                0,
+                1
+              ],
+              "extras": [
+                84191,
+                84757,
+                0,
+                1
+              ],
+              "finish": [
+                9796,
+                9773,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                8828,
+                8825,
+                0,
+                1
+              ],
+              "mutex": [
+                5922507,
+                9925,
+                2,
+                5
+              ],
+              "open_db": [
+                33319,
+                33303,
+                0,
+                1
+              ],
+              "prepare": [
+                2208372,
+                385420,
+                2,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                80800,
+                80651,
+                0,
+                21
+              ],
+              "view": [
+                11974,
+                12068,
+                0,
+                1
+              ]
+            },
+            "start": 8080,
+            "worker_wait": 3668
+          },
+          "trial": 15
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "admission": {
+        "batch": 4,
+        "mode": "ACP127-O",
+        "p95_ms": {
+          "begin": 0.004705,
+          "client_wait": 0.301,
+          "commit": 0.509398,
+          "commit_cpu": 0.091313,
+          "dispatch": 0.334196,
+          "elapsed": 1.158,
+          "mutex": 0.007034,
+          "request": 0.187,
+          "response": 0.146,
+          "sql": 0.160703,
+          "worker_wait": 0.248
+        },
+        "sample": {
+          "client_wait": 28,
+          "connected": 75,
+          "done": 2385,
+          "end": 2515,
+          "entered": 82,
+          "ready": 100,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              3790,
+              3782,
+              0,
+              1
+            ],
+            "cleanup": [
+              4086,
+              4120,
+              0,
+              4
+            ],
+            "commit": [
+              2067839,
+              70762,
+              2,
+              1
+            ],
+            "dispatch": [
+              103787,
+              104178,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              5754,
+              6071,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              57061,
+              56920,
+              0,
+              4
+            ],
+            "step": [
+              42806,
+              42480,
+              0,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 19
+        },
+        "trial": 6,
+        "worst_ms": {
+          "begin": 0.00379,
+          "client_wait": 0.028,
+          "commit": 2.067839,
+          "commit_cpu": 0.070762,
+          "dispatch": 0.103787,
+          "elapsed": 2.515,
+          "mutex": 0.005754,
+          "request": 0.1,
+          "response": 0.13,
+          "sql": 0.103953,
+          "worker_wait": 0.019
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 1.018,
+          "handoff": 0.133,
+          "locks": 0.819,
+          "port": 0.028,
+          "receive": 1.189,
+          "rx_wait": 0.597,
+          "visibility": 2.24,
+          "wake_wait": 0.156
+        },
+        "worst_ack_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 19929,
+          "enqueue": 670,
+          "enter": 18890,
+          "frame_ack": 20979,
+          "inbox": 20166,
+          "locks": 182,
+          "mode": "ACP127-R",
+          "post": 18861,
+          "rx_wait": 313,
+          "seen": 19682,
+          "trial": 19,
+          "wake": 18873,
+          "wake_wait": 0
+        },
+        "worst_handoff_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 4286,
+          "enqueue": 1007,
+          "enter": 3439,
+          "frame_ack": 5357,
+          "inbox": 3669,
+          "locks": 190,
+          "mode": "ACP127-Z",
+          "post": 2880,
+          "rx_wait": 1,
+          "seen": 3811,
+          "trial": 3,
+          "wake": 3430,
+          "wake_wait": 546
+        }
+      },
+      "observation_us": {
+        "p95": 2174,
+        "p95_by_span": {
+          "admission": 164,
+          "gap": 241,
+          "handler": 952,
+          "read": 66,
+          "receiver": 899,
+          "response": 159
+        },
+        "partition": {
+          "admission": 110,
+          "gap": 2138,
+          "handler": 820,
+          "read": 42,
+          "receiver": 0,
+          "response": 233
+        },
+        "trace": {
+          "batch": 1,
+          "chunks": 6,
+          "commit": 3586,
+          "enqueue": 703,
+          "enter": 2951,
+          "frame_ack": 6985,
+          "inbox": 2642,
+          "locks": 80,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 83,
+              "connected": 829,
+              "done": 2420,
+              "end": 2554,
+              "entered": 805,
+              "ready": 858,
+              "side": "receiver",
+              "start": 707,
+              "worker_wait": 5
+            },
+            {
+              "client_wait": 44,
+              "connected": 2787,
+              "done": 3872,
+              "end": 4005,
+              "entered": 2759,
+              "ready": 2818,
+              "side": "sender",
+              "start": 2647,
+              "worker_wait": 195
+            },
+            {
+              "client_wait": 589,
+              "connected": 6271,
+              "done": 6829,
+              "end": 6929,
+              "entered": 6253,
+              "ready": 6295,
+              "side": "sender",
+              "start": 6143,
+              "worker_wait": 4
+            }
+          ],
+          "post": 2869,
+          "rx_wait": 48,
+          "seen": 3269,
+          "trial": 20,
+          "wake": 2947,
+          "wake_wait": 74
+        },
+        "worst": 3343
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 2.13409,
+          "arrival_cpu": 0.01338,
+          "arrival_off_cpu": 2.124108,
+          "cleanup": 0.138389,
+          "ddl": 0.0,
+          "handler": 3.001794,
+          "index_check": 0.0,
+          "mutex": 0.002948,
+          "mutex_cpu": 0.003005,
+          "mutex_off_cpu": 5.6e-05,
+          "open_db": 0.115059,
+          "other": 0.044167,
+          "other_cpu": 0.036484,
+          "other_off_cpu": 0.002172,
+          "prepare": 0.920789,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.200443,
+          "response_cpu": 0.187544,
+          "response_off_cpu": 0.031015,
+          "schema": 0.0,
+          "sqlite": 1.254504,
+          "sqlite_cpu": 0.927385,
+          "sqlite_off_cpu": 0.406627,
+          "step": 0.207553
+        },
+        "polls": 600,
+        "slow_leaders": {
+          "mutex": 1
+        },
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 5,
+          "commit": 19929,
+          "mode": "ACP127-R",
+          "ms": {
+            "arrival": 1.371051,
+            "arrival_cpu": 0.009027,
+            "arrival_off_cpu": 1.362024,
+            "cleanup": 0.066416,
+            "ddl": 0.0,
+            "handler": 19.141252,
+            "index_check": 0.0,
+            "mutex": 17.056266,
+            "mutex_cpu": 0.008187,
+            "mutex_off_cpu": 17.048079,
+            "open_db": 0.025083,
+            "other": 0.023351,
+            "other_cpu": 0.024036,
+            "other_off_cpu": 0.0,
+            "prepare": 0.331844,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.15717,
+            "response_cpu": 0.149695,
+            "response_off_cpu": 0.007475,
+            "schema": 0.0,
+            "sqlite": 0.533414,
+            "sqlite_cpu": 0.535654,
+            "sqlite_off_cpu": 0.0,
+            "step": 0.110071
+          },
+          "poll": {
+            "client_wait": 0,
+            "connected": 770,
+            "done": 19971,
+            "end": 20086,
+            "entered": 815,
+            "ready": 829,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                1371051,
+                9027,
+                2,
+                1
+              ],
+              "cleanup": [
+                66416,
+                61201,
+                1,
+                19
+              ],
+              "dispatch": [
+                10328,
+                10633,
+                0,
+                1
+              ],
+              "extras": [
+                140036,
+                132599,
+                0,
+                1
+              ],
+              "finish": [
+                10720,
+                10684,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                6414,
+                6412,
+                0,
+                1
+              ],
+              "mutex": [
+                17056266,
+                8187,
+                2,
+                5
+              ],
+              "open_db": [
+                25083,
+                25059,
+                0,
+                1
+              ],
+              "prepare": [
+                331844,
+                331406,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                110071,
+                117988,
+                0,
+                96
+              ],
+              "view": [
+                13023,
+                13403,
+                0,
+                1
+              ]
+            },
+            "start": 675,
+            "worker_wait": 37
+          },
+          "trial": 19
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.013018,
+          "passed": 6,
+          "values": [
+            1.030307,
+            1.125086,
+            0.990445,
+            0.995729,
+            1.200646,
+            0.908895
+          ],
+          "worst": 1.200646
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 6.018012000000001,
+          "passed": 6,
+          "values": [
+            6.678236,
+            5.554716,
+            6.402774,
+            6.956875,
+            5.63325,
+            4.95455
+          ],
+          "worst": 6.956875
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 4.0944590000000005,
+          "passed": 6,
+          "values": [
+            4.121277,
+            4.067641,
+            3.957329,
+            4.261661,
+            4.222925,
+            3.989958
+          ],
+          "worst": 4.261661
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.213334,
+          "passed": 6,
+          "values": [
+            0.221404,
+            0.22280450000000002,
+            0.205264,
+            0.1951495,
+            0.222492,
+            0.20228249999999998
+          ],
+          "worst": 0.22280450000000002
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.31079749999999995,
+          "passed": 6,
+          "values": [
+            0.339516,
+            0.327408,
+            0.287135,
+            0.294187,
+            0.334503,
+            0.290595
+          ],
+          "worst": 0.339516
+        }
+      },
+      "sender": {
+        "complete": 621,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.090463,
+          "ddl": 0.0,
+          "handler": 1.148503,
+          "index_check": 0.0,
+          "mutex": 0.448967,
+          "mutex_cpu": 0.00736,
+          "mutex_off_cpu": 0.441974,
+          "open_db": 0.077703,
+          "other": 0.031379,
+          "other_cpu": 0.029294,
+          "other_off_cpu": 1.8e-05,
+          "prepare": 0.666045,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.118896,
+          "response_cpu": 0.115953,
+          "response_off_cpu": 0.001773,
+          "schema": 0.0,
+          "sqlite": 0.832854,
+          "sqlite_cpu": 0.694629,
+          "sqlite_off_cpu": 0.201781,
+          "step": 0.097323
+        },
+        "polls": 621,
+        "slow_leaders": {},
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 5,
+          "commit": 5075,
+          "mode": "ACP127-P",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.04772,
+            "ddl": 0.0,
+            "handler": 2.118546,
+            "index_check": 0.0,
+            "mutex": 1.301081,
+            "mutex_cpu": 0.014496,
+            "mutex_off_cpu": 1.286585,
+            "open_db": 0.049406,
+            "other": 0.043239,
+            "other_cpu": 0.042,
+            "other_off_cpu": 0.001239,
+            "prepare": 0.501348,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.103722,
+            "response_cpu": 0.105847,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 0.670504,
+            "sqlite_cpu": 0.625745,
+            "sqlite_off_cpu": 0.044759,
+            "step": 0.07203
+          },
+          "poll": {
+            "client_wait": 47,
+            "connected": 3040,
+            "done": 5247,
+            "end": 5396,
+            "entered": 3111,
+            "ready": 3128,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                47720,
+                47643,
+                0,
+                18
+              ],
+              "dispatch": [
+                11645,
+                12069,
+                0,
+                1
+              ],
+              "extras": [
+                83429,
+                84110,
+                0,
+                1
+              ],
+              "finish": [
+                9775,
+                9749,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                10518,
+                11988,
+                0,
+                1
+              ],
+              "mutex": [
+                1301081,
+                14496,
+                2,
+                5
+              ],
+              "open_db": [
+                49406,
+                38097,
+                1,
+                1
+              ],
+              "prepare": [
+                501348,
+                468047,
+                7,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                72030,
+                71958,
+                0,
+                21
+              ],
+              "view": [
+                31594,
+                29931,
+                0,
+                1
+              ]
+            },
+            "start": 2895,
+            "worker_wait": 12
+          },
+          "trial": 17
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "local": {
+    "batch": {
+      "admission": {
+        "batch": 3,
+        "mode": "ACP127-Z",
+        "p95_ms": {
+          "begin": 0.008092,
+          "client_wait": 1.135,
+          "commit": 3.212022,
+          "commit_cpu": 0.25729,
+          "dispatch": 0.947094,
+          "elapsed": 6.071,
+          "mutex": 0.021251,
+          "request": 0.755,
+          "response": 0.815,
+          "sql": 0.284212,
+          "worker_wait": 1.555
+        },
+        "sample": {
+          "client_wait": 56,
+          "connected": 3229,
+          "done": 28562,
+          "end": 28805,
+          "entered": 3184,
+          "ready": 3387,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              9885,
+              9815,
+              0,
+              1
+            ],
+            "cleanup": [
+              5408,
+              5428,
+              0,
+              4
+            ],
+            "commit": [
+              22155165,
+              292193,
+              3,
+              1
+            ],
+            "dispatch": [
+              2757372,
+              2724235,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              7750,
+              12060,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              142311,
+              142130,
+              0,
+              4
+            ],
+            "step": [
+              97815,
+              97474,
+              0,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 124
+        },
+        "trial": 21,
+        "worst_ms": {
+          "begin": 0.009885,
+          "client_wait": 0.056,
+          "commit": 22.155165,
+          "commit_cpu": 0.292193,
+          "dispatch": 2.757372,
+          "elapsed": 28.805,
+          "mutex": 0.00775,
+          "request": 3.387,
+          "response": 0.243,
+          "sql": 0.245534,
+          "worker_wait": 0.124
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 2.855,
+          "handoff": 1.151,
+          "locks": 2.757,
+          "port": 0.05,
+          "receive": 3.556,
+          "rx_wait": 1.007,
+          "visibility": 7.048,
+          "wake_wait": 1.167
+        },
+        "worst_ack_us": {
+          "batch": 2,
+          "chunks": 6,
+          "commit": 88346,
+          "enqueue": 20174,
+          "enter": 54870,
+          "frame_ack": 89872,
+          "inbox": 41935,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 54761,
+          "rx_wait": 408,
+          "seen": 81555,
+          "trial": 25,
+          "wake": 54853,
+          "wake_wait": 83
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 13168,
+          "enqueue": 3378,
+          "enter": 12264,
+          "frame_ack": 15523,
+          "inbox": 11083,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 8590,
+          "rx_wait": 0,
+          "seen": 12473,
+          "trial": 17,
+          "wake": 12256,
+          "wake_wait": 3645
+        }
+      },
+      "observation_us": {
+        "p95": 6932,
+        "p95_by_span": {
+          "admission": 358,
+          "gap": 2171,
+          "handler": 2872,
+          "read": 185,
+          "receiver": 1651,
+          "response": 551
+        },
+        "partition": {
+          "admission": 533,
+          "gap": 1456,
+          "handler": 1944,
+          "read": 6007,
+          "receiver": 21550,
+          "response": 2193
+        },
+        "trace": {
+          "batch": 2,
+          "chunks": 6,
+          "commit": 15224,
+          "enqueue": 4650,
+          "enter": 13636,
+          "frame_ack": 49044,
+          "inbox": 38088,
+          "locks": 0,
+          "mode": "ACP127-Z",
+          "polls": [
+            {
+              "client_wait": 17445,
+              "connected": 7447,
+              "done": 19740,
+              "end": 36774,
+              "entered": 6178,
+              "ready": 7729,
+              "side": "receiver",
+              "start": 4655,
+              "worker_wait": 2192
+            },
+            {
+              "client_wait": 1952,
+              "connected": 38743,
+              "done": 46714,
+              "end": 48907,
+              "entered": 38763,
+              "ready": 44770,
+              "side": "sender",
+              "start": 38230,
+              "worker_wait": 5919
+            }
+          ],
+          "post": 13599,
+          "rx_wait": 34,
+          "seen": 14205,
+          "trial": 5,
+          "wake": 13609,
+          "wake_wait": 0
+        },
+        "worst": 33683
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 5.002106,
+          "arrival_cpu": 0.045048,
+          "arrival_off_cpu": 4.959663,
+          "cleanup": 0.166998,
+          "ddl": 0.0,
+          "handler": 8.060122,
+          "index_check": 0.0,
+          "mutex": 1.447302,
+          "mutex_cpu": 0.009965,
+          "mutex_off_cpu": 1.434254,
+          "open_db": 0.188581,
+          "other": 0.474692,
+          "other_cpu": 0.065676,
+          "other_off_cpu": 0.418093,
+          "prepare": 1.778416,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.309246,
+          "response_cpu": 0.254966,
+          "response_off_cpu": 0.059235,
+          "schema": 0.0,
+          "sqlite": 2.325033,
+          "sqlite_cpu": 1.446704,
+          "sqlite_off_cpu": 1.02636,
+          "step": 0.350276
+        },
+        "polls": 671,
+        "slow_leaders": {
+          "arrival": 9,
+          "mutex": 1
+        },
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 3,
+          "commit": 24157,
+          "mode": "ACP127-R",
+          "ms": {
+            "arrival": 9.467143,
+            "arrival_cpu": 0.029134,
+            "arrival_off_cpu": 9.438009,
+            "cleanup": 0.069762,
+            "ddl": 0.0,
+            "handler": 14.470427,
+            "index_check": 0.0,
+            "mutex": 3.240212,
+            "mutex_cpu": 0.010197,
+            "mutex_off_cpu": 3.230015,
+            "open_db": 0.129683,
+            "other": 0.399725,
+            "other_cpu": 0.399891,
+            "other_off_cpu": 0.0,
+            "prepare": 0.869623,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.130045,
+            "response_cpu": 0.130765,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 1.233302,
+            "sqlite_cpu": 1.0606,
+            "sqlite_off_cpu": 0.172702,
+            "step": 0.164234
+          },
+          "poll": {
+            "client_wait": 2063,
+            "connected": 4002,
+            "done": 18543,
+            "end": 20695,
+            "entered": 3862,
+            "ready": 4073,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                9467143,
+                29134,
+                2,
+                1
+              ],
+              "cleanup": [
+                69762,
+                69764,
+                0,
+                19
+              ],
+              "dispatch": [
+                16003,
+                16443,
+                0,
+                1
+              ],
+              "extras": [
+                106240,
+                106980,
+                0,
+                1
+              ],
+              "finish": [
+                10245,
+                10225,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                13560,
+                13560,
+                0,
+                1
+              ],
+              "mutex": [
+                3240212,
+                10197,
+                1,
+                5
+              ],
+              "open_db": [
+                129683,
+                129612,
+                0,
+                1
+              ],
+              "prepare": [
+                869623,
+                697272,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                164234,
+                163952,
+                0,
+                27
+              ],
+              "view": [
+                383722,
+                383448,
+                0,
+                1
+              ]
+            },
+            "start": 3663,
+            "worker_wait": 1853
+          },
+          "trial": 2
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 5.583906,
+          "passed": 6,
+          "values": [
+            4.95449,
+            1.985202,
+            6.988594,
+            9.127868,
+            6.213322,
+            2.844349
+          ],
+          "worst": 9.127868
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.541348,
+          "passed": 6,
+          "values": [
+            20.496099,
+            13.092952,
+            17.770247,
+            23.087762,
+            17.312449,
+            14.414065
+          ],
+          "worst": 23.087762
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 12.3164305,
+          "passed": 6,
+          "values": [
+            14.645309,
+            11.91365,
+            10.549947,
+            17.835572,
+            12.719211,
+            10.101688
+          ],
+          "worst": 17.835572
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.2664065,
+          "passed": 6,
+          "values": [
+            0.2966785,
+            0.26063000000000003,
+            0.2287235,
+            0.28285099999999996,
+            0.272183,
+            0.24311850000000002
+          ],
+          "worst": 0.2966785
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.6812965,
+          "passed": 6,
+          "values": [
+            0.688717,
+            0.377908,
+            0.673876,
+            0.790167,
+            0.773475,
+            0.486819
+          ],
+          "worst": 0.790167
+        }
+      },
+      "sender": {
+        "complete": 819,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.12879,
+          "ddl": 0.0,
+          "handler": 4.002951,
+          "index_check": 0.0,
+          "mutex": 2.404125,
+          "mutex_cpu": 0.011917,
+          "mutex_off_cpu": 2.3947,
+          "open_db": 0.111915,
+          "other": 0.075143,
+          "other_cpu": 0.071036,
+          "other_off_cpu": 0.0,
+          "prepare": 0.941489,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.174792,
+          "response_cpu": 0.172149,
+          "response_off_cpu": 0.0,
+          "schema": 0.0,
+          "sqlite": 1.512341,
+          "sqlite_cpu": 1.162922,
+          "sqlite_off_cpu": 0.230603,
+          "step": 0.18828
+        },
+        "polls": 819,
+        "slow_leaders": {
+          "mutex": 1,
+          "sqlite": 2
+        },
+        "slow_sqlite_leaders": {
+          "prepare": 2
+        },
+        "worst": {
+          "attempt": 1,
+          "batch": 3,
+          "commit": 33828,
+          "mode": "ACP127-R",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.083945,
+            "ddl": 0.0,
+            "handler": 18.543822,
+            "index_check": 0.0,
+            "mutex": 6.427672,
+            "mutex_cpu": 0.131947,
+            "mutex_off_cpu": 6.295725,
+            "open_db": 0.066409,
+            "other": 0.046137,
+            "other_cpu": 1.291115,
+            "other_off_cpu": 0.0,
+            "prepare": 11.646261,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.138149,
+            "response_cpu": 0.139138,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 11.931864,
+            "sqlite_cpu": 4.78254,
+            "sqlite_off_cpu": 7.149324,
+            "step": 0.135249
+          },
+          "poll": {
+            "client_wait": 997,
+            "connected": 12636,
+            "done": 31250,
+            "end": 32293,
+            "entered": 12524,
+            "ready": 12706,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                83945,
+                83951,
+                0,
+                18
+              ],
+              "dispatch": [
+                23874,
+                24426,
+                0,
+                1
+              ],
+              "extras": [
+                110988,
+                111938,
+                0,
+                1
+              ],
+              "finish": [
+                14051,
+                14031,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                13110,
+                13169,
+                0,
+                1
+              ],
+              "mutex": [
+                6427672,
+                131947,
+                2,
+                5
+              ],
+              "open_db": [
+                66409,
+                66368,
+                0,
+                1
+              ],
+              "prepare": [
+                11646261,
+                4497229,
+                0,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                135249,
+                134992,
+                0,
+                20
+              ],
+              "view": [
+                22263,
+                1266689,
+                0,
+                1
+              ]
+            },
+            "start": 12388,
+            "worker_wait": 7148
+          },
+          "trial": 21
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "admission": {
+        "batch": 2,
+        "mode": "ACP127-O",
+        "p95_ms": {
+          "begin": 0.007581,
+          "client_wait": 3.866,
+          "commit": 4.448861,
+          "commit_cpu": 0.219767,
+          "dispatch": 1.504885,
+          "elapsed": 7.388,
+          "mutex": 0.007181,
+          "request": 3.117,
+          "response": 1.632,
+          "sql": 0.330321,
+          "worker_wait": 4.768
+        },
+        "sample": {
+          "client_wait": 7422,
+          "connected": 2029,
+          "done": 17321,
+          "end": 18965,
+          "entered": 1078,
+          "ready": 2489,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              5452691,
+              107590,
+              0,
+              1
+            ],
+            "cleanup": [
+              8963,
+              8823,
+              0,
+              4
+            ],
+            "commit": [
+              866963,
+              249269,
+              3,
+              1
+            ],
+            "dispatch": [
+              6864581,
+              2451919,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              13100,
+              18559,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              793005,
+              791623,
+              0,
+              4
+            ],
+            "step": [
+              831920,
+              830771,
+              0,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 9771
+        },
+        "trial": 10,
+        "worst_ms": {
+          "begin": 5.452691,
+          "client_wait": 7.422,
+          "commit": 0.866963,
+          "commit_cpu": 0.249269,
+          "dispatch": 6.864581,
+          "elapsed": 18.965,
+          "mutex": 0.0131,
+          "request": 2.489,
+          "response": 1.644,
+          "sql": 1.633888,
+          "worker_wait": 9.771
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 4.655,
+          "handoff": 1.748,
+          "locks": 5.197,
+          "port": 0.047,
+          "receive": 5.57,
+          "rx_wait": 1.584,
+          "visibility": 7.604,
+          "wake_wait": 1.746
+        },
+        "worst_ack_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 50980,
+          "enqueue": 16561,
+          "enter": 28389,
+          "frame_ack": 62737,
+          "inbox": 50145,
+          "locks": 1301,
+          "mode": "ACP127-R",
+          "post": 28273,
+          "rx_wait": 0,
+          "seen": 30495,
+          "trial": 7,
+          "wake": 28311,
+          "wake_wait": 0
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 19564,
+          "enqueue": 5964,
+          "enter": 18594,
+          "frame_ack": 32502,
+          "inbox": 25752,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "post": 12359,
+          "rx_wait": 0,
+          "seen": 18779,
+          "trial": 13,
+          "wake": 18574,
+          "wake_wait": 5127
+        }
+      },
+      "observation_us": {
+        "p95": 7359,
+        "p95_by_span": {
+          "admission": 373,
+          "gap": 2184,
+          "handler": 3749,
+          "read": 213,
+          "receiver": 2746,
+          "response": 3354
+        },
+        "partition": {
+          "admission": 20397,
+          "gap": 2073,
+          "handler": 2824,
+          "read": 213,
+          "receiver": 10237,
+          "response": 168
+        },
+        "trace": {
+          "batch": 6,
+          "chunks": 6,
+          "commit": 13862,
+          "enqueue": 3324,
+          "enter": 10618,
+          "frame_ack": 50092,
+          "inbox": 25942,
+          "locks": 1,
+          "mode": "ACP127-R",
+          "polls": [
+            {
+              "client_wait": 3157,
+              "connected": 3737,
+              "done": 19014,
+              "end": 24099,
+              "entered": 4386,
+              "ready": 4414,
+              "side": "receiver",
+              "start": 3405,
+              "worker_wait": 7731
+            },
+            {
+              "client_wait": 2572,
+              "connected": 30764,
+              "done": 49606,
+              "end": 49774,
+              "entered": 46569,
+              "ready": 46782,
+              "side": "sender",
+              "start": 26172,
+              "worker_wait": 0
+            }
+          ],
+          "post": 10569,
+          "rx_wait": 59,
+          "seen": 11406,
+          "trial": 24,
+          "wake": 10602,
+          "wake_wait": 0
+        },
+        "worst": 35912
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 6.180772,
+          "arrival_cpu": 0.040279,
+          "arrival_off_cpu": 6.154024,
+          "cleanup": 0.130676,
+          "ddl": 0.0,
+          "handler": 8.999993,
+          "index_check": 0.0,
+          "mutex": 2.155063,
+          "mutex_cpu": 0.009673,
+          "mutex_off_cpu": 2.146068,
+          "open_db": 0.187837,
+          "other": 0.080327,
+          "other_cpu": 0.075419,
+          "other_off_cpu": 0.001593,
+          "prepare": 1.639733,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.235651,
+          "response_cpu": 0.232632,
+          "response_off_cpu": 0.021036,
+          "schema": 0.0,
+          "sqlite": 3.333503,
+          "sqlite_cpu": 1.391722,
+          "sqlite_off_cpu": 2.031017,
+          "step": 0.29083
+        },
+        "polls": 692,
+        "slow_leaders": {
+          "arrival": 9,
+          "mutex": 4,
+          "response": 2,
+          "sqlite": 6
+        },
+        "slow_sqlite_leaders": {
+          "prepare": 4,
+          "step": 2
+        },
+        "worst": {
+          "attempt": 1,
+          "batch": 5,
+          "commit": 52362,
+          "mode": "ACP127-Z",
+          "ms": {
+            "arrival": 6.778044,
+            "arrival_cpu": 0.097305,
+            "arrival_off_cpu": 6.680739,
+            "cleanup": 0.073748,
+            "ddl": 0.0,
+            "handler": 28.639724,
+            "index_check": 0.0,
+            "mutex": 0.005339,
+            "mutex_cpu": 0.005369,
+            "mutex_off_cpu": 0.0,
+            "open_db": 0.157332,
+            "other": 0.308335,
+            "other_cpu": 0.308746,
+            "other_off_cpu": 0.0,
+            "prepare": 2.221949,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 18.598294,
+            "response_cpu": 0.366092,
+            "response_off_cpu": 18.232202,
+            "schema": 0.0,
+            "sqlite": 2.949712,
+            "sqlite_cpu": 1.902881,
+            "sqlite_off_cpu": 1.046831,
+            "step": 0.496683
+          },
+          "poll": {
+            "client_wait": 2672,
+            "connected": 19589,
+            "done": 49469,
+            "end": 50911,
+            "entered": 20699,
+            "ready": 20829,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                6778044,
+                97305,
+                3,
+                1
+              ],
+              "cleanup": [
+                73748,
+                73741,
+                0,
+                19
+              ],
+              "dispatch": [
+                114829,
+                114910,
+                0,
+                1
+              ],
+              "extras": [
+                240076,
+                240907,
+                0,
+                1
+              ],
+              "finish": [
+                18309396,
+                76363,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                48822,
+                48822,
+                0,
+                1
+              ],
+              "mutex": [
+                5339,
+                5369,
+                0,
+                5
+              ],
+              "open_db": [
+                157332,
+                157113,
+                0,
+                1
+              ],
+              "prepare": [
+                2221949,
+                1175183,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                496683,
+                496844,
+                0,
+                85
+              ],
+              "view": [
+                193506,
+                193836,
+                0,
+                1
+              ]
+            },
+            "start": 18776,
+            "worker_wait": 19934
+          },
+          "trial": 17
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 7.3146835,
+          "passed": 5,
+          "values": [
+            7.743957,
+            6.570836,
+            8.985012,
+            6.88541,
+            9.32145,
+            6.178417
+          ],
+          "worst": 9.32145
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 22.6788575,
+          "passed": 5,
+          "values": [
+            27.84961,
+            21.341668,
+            24.016047,
+            30.036162,
+            20.596501,
+            16.993418
+          ],
+          "worst": 30.036162
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 18.1278455,
+          "passed": 5,
+          "values": [
+            20.410883,
+            12.922327,
+            21.308862,
+            19.12233,
+            17.133361,
+            14.074302
+          ],
+          "worst": 21.308862
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.282033,
+          "passed": 6,
+          "values": [
+            0.333127,
+            0.26620900000000003,
+            0.2854575,
+            0.27790099999999995,
+            0.28700349999999997,
+            0.2786085
+          ],
+          "worst": 0.333127
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.5217975,
+          "passed": 2,
+          "values": [
+            3.353948,
+            2.545838,
+            0.709961,
+            2.497757,
+            0.879348,
+            3.222751
+          ],
+          "worst": 3.353948
+        }
+      },
+      "sender": {
+        "complete": 801,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.113989,
+          "ddl": 0.0,
+          "handler": 5.804427,
+          "index_check": 0.0,
+          "mutex": 3.826766,
+          "mutex_cpu": 0.013439,
+          "mutex_off_cpu": 3.80754,
+          "open_db": 0.113818,
+          "other": 0.070063,
+          "other_cpu": 0.061715,
+          "other_off_cpu": 0.0,
+          "prepare": 0.951058,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.150271,
+          "response_cpu": 0.151634,
+          "response_off_cpu": 0.0,
+          "schema": 0.0,
+          "sqlite": 1.775262,
+          "sqlite_cpu": 1.045931,
+          "sqlite_off_cpu": 0.313174,
+          "step": 0.182261
+        },
+        "polls": 801,
+        "slow_leaders": {
+          "mutex": 1
+        },
+        "slow_sqlite_leaders": {},
+        "worst": {
+          "attempt": 1,
+          "batch": 2,
+          "commit": 12422,
+          "mode": "ACP127-Z",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.0754,
+            "ddl": 0.0,
+            "handler": 25.580181,
+            "index_check": 0.0,
+            "mutex": 24.655846,
+            "mutex_cpu": 0.01344,
+            "mutex_off_cpu": 24.642406,
+            "open_db": 0.098345,
+            "other": 0.030014,
+            "other_cpu": 0.030575,
+            "other_off_cpu": 0.0,
+            "prepare": 0.471633,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.12181,
+            "response_cpu": 0.123246,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 0.772511,
+            "sqlite_cpu": 0.770808,
+            "sqlite_off_cpu": 0.001703,
+            "step": 0.127133
+          },
+          "poll": {
+            "client_wait": 848,
+            "connected": 12018,
+            "done": 37709,
+            "end": 38808,
+            "entered": 12111,
+            "ready": 12129,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                75400,
+                75211,
+                0,
+                18
+              ],
+              "dispatch": [
+                15653,
+                15933,
+                0,
+                1
+              ],
+              "extras": [
+                101359,
+                102836,
+                0,
+                1
+              ],
+              "finish": [
+                7011,
+                7010,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                13440,
+                13400,
+                0,
+                1
+              ],
+              "mutex": [
+                24655846,
+                13440,
+                2,
+                5
+              ],
+              "open_db": [
+                98345,
+                98295,
+                0,
+                1
+              ],
+              "prepare": [
+                471633,
+                470846,
+                0,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                127133,
+                126456,
+                0,
+                21
+              ],
+              "view": [
+                14361,
+                14642,
+                0,
+                1
+              ]
+            },
+            "start": 11899,
+            "worker_wait": 5133
+          },
+          "trial": 16
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "admission": {
+        "batch": 5,
+        "mode": "ACP127-P",
+        "p95_ms": {
+          "begin": 0.011387,
+          "client_wait": 0.782,
+          "commit": 2.004654,
+          "commit_cpu": 0.299433,
+          "dispatch": 0.3903,
+          "elapsed": 3.508,
+          "mutex": 0.007061,
+          "request": 0.424,
+          "response": 0.923,
+          "sql": 0.388154,
+          "worker_wait": 0.144
+        },
+        "sample": {
+          "client_wait": 3898,
+          "connected": 992,
+          "done": 14631,
+          "end": 19762,
+          "entered": 1022,
+          "ready": 2069,
+          "stages": {
+            "arrival": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "begin": [
+              5518,
+              5508,
+              0,
+              1
+            ],
+            "cleanup": [
+              4235,
+              4175,
+              0,
+              4
+            ],
+            "commit": [
+              11340617,
+              7778710,
+              3,
+              1
+            ],
+            "dispatch": [
+              849299,
+              849812,
+              0,
+              1
+            ],
+            "extras": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "finish": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "index_check": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "message": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "mutex": [
+              61917,
+              62311,
+              0,
+              13
+            ],
+            "open_db": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "other_exec": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "prepare": [
+              217296,
+              217292,
+              0,
+              4
+            ],
+            "step": [
+              83849,
+              83464,
+              0,
+              10
+            ],
+            "view": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "start": 0,
+          "worker_wait": 385
+        },
+        "trial": 17,
+        "worst_ms": {
+          "begin": 0.005518,
+          "client_wait": 3.898,
+          "commit": 11.340617,
+          "commit_cpu": 7.77871,
+          "dispatch": 0.849299,
+          "elapsed": 19.762,
+          "mutex": 0.061917,
+          "request": 2.069,
+          "response": 5.131,
+          "sql": 0.30538,
+          "worker_wait": 0.385
+        }
+      },
+      "diagnostic": {
+        "p95_ms": {
+          "commit": 2.6,
+          "handoff": 0.282,
+          "locks": 2.546,
+          "port": 0.064,
+          "receive": 3.304,
+          "rx_wait": 1.24,
+          "visibility": 4.186,
+          "wake_wait": 0.266
+        },
+        "worst_ack_us": {
+          "batch": 5,
+          "chunks": 6,
+          "commit": 30680,
+          "enqueue": 23954,
+          "enter": 28493,
+          "frame_ack": 55117,
+          "inbox": 35476,
+          "locks": 0,
+          "mode": "ACP127-P",
+          "post": 28417,
+          "rx_wait": 0,
+          "seen": 28876,
+          "trial": 17,
+          "wake": 28476,
+          "wake_wait": 0
+        },
+        "worst_handoff_us": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 8889,
+          "enqueue": 1615,
+          "enter": 6809,
+          "frame_ack": 11895,
+          "inbox": 10529,
+          "locks": 763,
+          "mode": "ACP127-P",
+          "post": 4373,
+          "rx_wait": 361,
+          "seen": 8017,
+          "trial": 4,
+          "wake": 6775,
+          "wake_wait": 2395
+        }
+      },
+      "observation_us": {
+        "p95": 3883,
+        "p95_by_span": {
+          "admission": 301,
+          "gap": 1622,
+          "handler": 1925,
+          "read": 120,
+          "receiver": 1378,
+          "response": 519
+        },
+        "partition": {
+          "admission": 0,
+          "gap": 0,
+          "handler": 22342,
+          "read": 0,
+          "receiver": 0,
+          "response": 10138
+        },
+        "trace": {
+          "batch": 4,
+          "chunks": 6,
+          "commit": 16356,
+          "enqueue": 3814,
+          "enter": 9842,
+          "frame_ack": 49817,
+          "inbox": 11783,
+          "locks": 0,
+          "mode": "ACP127-O",
+          "polls": [
+            {
+              "client_wait": 50,
+              "connected": 3977,
+              "done": 11412,
+              "end": 11650,
+              "entered": 4170,
+              "ready": 4206,
+              "side": "receiver",
+              "start": 3824,
+              "worker_wait": 929
+            },
+            {
+              "client_wait": 20,
+              "connected": 11916,
+              "done": 38698,
+              "end": 48836,
+              "entered": 12240,
+              "ready": 12266,
+              "side": "sender",
+              "start": 11792,
+              "worker_wait": 1167
+            }
+          ],
+          "post": 9762,
+          "rx_wait": 0,
+          "seen": 10274,
+          "trial": 1,
+          "wake": 9812,
+          "wake_wait": 0
+        },
+        "worst": 32480
+      },
+      "receiver": {
+        "complete": 600,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 4.681623,
+          "arrival_cpu": 0.059768,
+          "arrival_off_cpu": 4.658796,
+          "cleanup": 0.181176,
+          "ddl": 0.0,
+          "handler": 6.579084,
+          "index_check": 0.0,
+          "mutex": 0.061651,
+          "mutex_cpu": 0.005509,
+          "mutex_off_cpu": 0.04716,
+          "open_db": 0.228507,
+          "other": 0.130375,
+          "other_cpu": 0.093508,
+          "other_off_cpu": 0.007229,
+          "prepare": 1.307202,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.315712,
+          "response_cpu": 0.286013,
+          "response_off_cpu": 0.02721,
+          "schema": 0.0,
+          "sqlite": 2.015206,
+          "sqlite_cpu": 1.62635,
+          "sqlite_off_cpu": 0.453849,
+          "step": 0.357937
+        },
+        "polls": 628,
+        "slow_leaders": {
+          "arrival": 4,
+          "sqlite": 1
+        },
+        "slow_sqlite_leaders": {
+          "prepare": 1
+        },
+        "worst": {
+          "attempt": 1,
+          "batch": 3,
+          "commit": 39819,
+          "mode": "ACP127-P",
+          "ms": {
+            "arrival": 21.33577,
+            "arrival_cpu": 3.775532,
+            "arrival_off_cpu": 17.560238,
+            "cleanup": 0.072459,
+            "ddl": 0.0,
+            "handler": 38.195173,
+            "index_check": 0.0,
+            "mutex": 0.002263,
+            "mutex_cpu": 0.002303,
+            "mutex_off_cpu": 0.0,
+            "open_db": 0.093858,
+            "other": 15.735224,
+            "other_cpu": 15.567515,
+            "other_off_cpu": 0.167709,
+            "prepare": 0.618023,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 0.130876,
+            "response_cpu": 0.131674,
+            "response_off_cpu": 0.0,
+            "schema": 0.0,
+            "sqlite": 0.99104,
+            "sqlite_cpu": 0.923228,
+            "sqlite_off_cpu": 0.067812,
+            "step": 0.2067
+          },
+          "poll": {
+            "client_wait": 0,
+            "connected": 2482,
+            "done": 40715,
+            "end": 41830,
+            "entered": 2502,
+            "ready": 2520,
+            "side": "receiver",
+            "stages": {
+              "arrival": [
+                21335770,
+                3775532,
+                3,
+                1
+              ],
+              "cleanup": [
+                72459,
+                72489,
+                0,
+                19
+              ],
+              "dispatch": [
+                12599,
+                12700,
+                0,
+                1
+              ],
+              "extras": [
+                105249,
+                105926,
+                0,
+                1
+              ],
+              "finish": [
+                11056,
+                11016,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                14571,
+                14732,
+                0,
+                1
+              ],
+              "mutex": [
+                2263,
+                2303,
+                0,
+                5
+              ],
+              "open_db": [
+                93858,
+                93829,
+                0,
+                1
+              ],
+              "prepare": [
+                618023,
+                617292,
+                0,
+                18
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                206700,
+                139618,
+                0,
+                31
+              ],
+              "view": [
+                15722625,
+                15554815,
+                0,
+                1
+              ]
+            },
+            "start": 2384,
+            "worker_wait": 3452
+          },
+          "trial": 3
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.188956,
+          "passed": 6,
+          "values": [
+            3.049764,
+            3.170198,
+            5.059684,
+            3.734527,
+            3.207714,
+            1.434007
+          ],
+          "worst": 5.059684
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.440557,
+          "passed": 6,
+          "values": [
+            18.174945,
+            19.887928,
+            14.254716,
+            21.731927,
+            16.706169,
+            10.459037
+          ],
+          "worst": 21.731927
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 13.1424235,
+          "passed": 6,
+          "values": [
+            12.960544,
+            14.276253,
+            13.358913,
+            13.324303,
+            9.772014,
+            7.352255
+          ],
+          "worst": 14.276253
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.28081575000000003,
+          "passed": 6,
+          "values": [
+            0.28447500000000003,
+            0.27715650000000003,
+            0.336237,
+            0.3271365,
+            0.258612,
+            0.2570745
+          ],
+          "worst": 0.336237
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.5519894999999999,
+          "passed": 6,
+          "values": [
+            0.398768,
+            0.47812,
+            1.080306,
+            0.732449,
+            0.61674,
+            0.487239
+          ],
+          "worst": 1.080306
+        }
+      },
+      "sender": {
+        "complete": 642,
+        "first_ddl_ms": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "later_ddl_max_ms": 0.0,
+        "later_ddl_p95_ms": 0.0,
+        "p95_ms": {
+          "arrival": 0.0,
+          "arrival_cpu": 0.0,
+          "arrival_off_cpu": 0.0,
+          "cleanup": 0.16358,
+          "ddl": 0.0,
+          "handler": 2.950187,
+          "index_check": 0.0,
+          "mutex": 1.354543,
+          "mutex_cpu": 0.015724,
+          "mutex_off_cpu": 1.346643,
+          "open_db": 0.161038,
+          "other": 0.098696,
+          "other_cpu": 0.084026,
+          "other_off_cpu": 0.003052,
+          "prepare": 1.18122,
+          "purge": 0.0,
+          "receipts": 0.0,
+          "response": 0.228442,
+          "response_cpu": 0.209164,
+          "response_off_cpu": 0.01996,
+          "schema": 0.0,
+          "sqlite": 1.657551,
+          "sqlite_cpu": 1.489864,
+          "sqlite_off_cpu": 0.262523,
+          "step": 0.24997
+        },
+        "polls": 642,
+        "slow_leaders": {
+          "mutex": 1,
+          "sqlite": 2
+        },
+        "slow_sqlite_leaders": {
+          "prepare": 2
+        },
+        "worst": {
+          "attempt": 1,
+          "batch": 4,
+          "commit": 16356,
+          "mode": "ACP127-O",
+          "ms": {
+            "arrival": 0.0,
+            "arrival_cpu": 0.0,
+            "arrival_off_cpu": 0.0,
+            "cleanup": 0.226665,
+            "ddl": 0.0,
+            "handler": 26.432086,
+            "index_check": 0.0,
+            "mutex": 4.105939,
+            "mutex_cpu": 0.011127,
+            "mutex_off_cpu": 4.094812,
+            "open_db": 0.070124,
+            "other": 0.046719,
+            "other_cpu": 0.047037,
+            "other_off_cpu": 0.0,
+            "prepare": 16.154329,
+            "purge": 0.0,
+            "receipts": 0.0,
+            "response": 5.663505,
+            "response_cpu": 5.625699,
+            "response_off_cpu": 0.037806,
+            "schema": 0.0,
+            "sqlite": 16.615923,
+            "sqlite_cpu": 15.486953,
+            "sqlite_off_cpu": 1.12897,
+            "step": 0.164805
+          },
+          "poll": {
+            "client_wait": 20,
+            "connected": 11916,
+            "done": 38698,
+            "end": 48836,
+            "entered": 12240,
+            "ready": 12266,
+            "side": "sender",
+            "stages": {
+              "arrival": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "cleanup": [
+                226665,
+                226677,
+                0,
+                18
+              ],
+              "dispatch": [
+                26117,
+                26268,
+                0,
+                1
+              ],
+              "extras": [
+                5638378,
+                5600572,
+                0,
+                1
+              ],
+              "finish": [
+                13400,
+                13360,
+                0,
+                1
+              ],
+              "index_check": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "message": [
+                11727,
+                11767,
+                0,
+                1
+              ],
+              "mutex": [
+                4105939,
+                11127,
+                1,
+                5
+              ],
+              "open_db": [
+                70124,
+                70054,
+                0,
+                1
+              ],
+              "prepare": [
+                16154329,
+                15025709,
+                0,
+                17
+              ],
+              "purge": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "receipts": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "schema": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "step": [
+                164805,
+                164513,
+                0,
+                20
+              ],
+              "view": [
+                20602,
+                20769,
+                0,
+                1
+              ]
+            },
+            "start": 11792,
+            "worker_wait": 1167
+          },
+          "trial": 1
+        }
+      },
+      "throttles": 0
+    }
+  }
+}
