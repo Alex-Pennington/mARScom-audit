@@ -70,8 +70,8 @@ def report(e):
     return data
 
 
-def verify(e):
-    data = report(e)
+def verify(e, build_report=report):
+    data = build_report(e)
     require(data==json.loads((e/'summary.json').read_text()),'stale summary')
     native = table(e/'native.csv')
     require(len(native)==73 and sorted(x['test'] for x in native)==
