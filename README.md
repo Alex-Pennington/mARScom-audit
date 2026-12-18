@@ -1,5 +1,7 @@
 # mARScom offline performance baselines
 
+[Phase 8 integrated controller tests](phase8/README.md) · [Fresh comparison](phase8/replay/comparison.csv) · [Repeat](phase8/repeat/comparison.csv)
+
 [Phase 3 modem and link extraction](phase3/README.md) · [Timing comparison](phase3/comparison.csv)
 
 ## Phase 1 reference

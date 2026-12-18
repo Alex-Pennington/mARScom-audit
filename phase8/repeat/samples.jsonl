@@ -1,0 +1,418 @@
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 1, "duration_ms": 0.410137, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 2, "duration_ms": 0.439656, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 3, "duration_ms": 0.446546, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 4, "duration_ms": 0.490682, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 5, "duration_ms": 0.513386, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 6, "duration_ms": 0.567937, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 7, "duration_ms": 0.490893, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 8, "duration_ms": 0.831741, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 9, "duration_ms": 0.731992, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 10, "duration_ms": 0.636064, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 11, "duration_ms": 0.510782, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 12, "duration_ms": 0.545884, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 13, "duration_ms": 0.647276, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 14, "duration_ms": 0.548498, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 15, "duration_ms": 0.598052, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 16, "duration_ms": 0.463922, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 17, "duration_ms": 0.462991, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 18, "duration_ms": 0.480317, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 19, "duration_ms": 0.575378, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 20, "duration_ms": 0.997458, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 21, "duration_ms": 0.635569, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 22, "duration_ms": 0.467668, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 23, "duration_ms": 0.680775, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 24, "duration_ms": 0.520226, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 25, "duration_ms": 0.474168, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 26, "duration_ms": 0.54944, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 27, "duration_ms": 0.461809, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 28, "duration_ms": 0.523922, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 29, "duration_ms": 1.104463, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 30, "duration_ms": 1.338402, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 31, "duration_ms": 0.59692, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 32, "duration_ms": 0.516631, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 33, "duration_ms": 0.557192, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 34, "duration_ms": 0.604002, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 35, "duration_ms": 0.45588, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 36, "duration_ms": 0.601898, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 37, "duration_ms": 0.495159, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 38, "duration_ms": 0.602729, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 39, "duration_ms": 0.598923, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 40, "duration_ms": 1.031519, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 41, "duration_ms": 0.786208, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 42, "duration_ms": 1.195473, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 43, "duration_ms": 0.523221, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 44, "duration_ms": 0.711001, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 45, "duration_ms": 0.749027, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 46, "duration_ms": 0.439906, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 47, "duration_ms": 0.339817, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 48, "duration_ms": 2.152297, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 49, "duration_ms": 0.759944, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 50, "duration_ms": 1.04291, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 51, "duration_ms": 0.582489, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 52, "duration_ms": 0.41215, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 53, "duration_ms": 0.552134, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 54, "duration_ms": 1.056116, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 55, "duration_ms": 0.795456, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 56, "duration_ms": 0.491784, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 57, "duration_ms": 0.430012, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 58, "duration_ms": 0.671371, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 59, "duration_ms": 0.449345, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 60, "duration_ms": 0.692018, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 61, "duration_ms": 0.545654, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 62, "duration_ms": 0.609349, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 63, "duration_ms": 0.459837, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 64, "duration_ms": 0.418154, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 65, "duration_ms": 0.514698, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 66, "duration_ms": 0.567567, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 67, "duration_ms": 0.444823, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 68, "duration_ms": 0.464363, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 69, "duration_ms": 0.379066, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 70, "duration_ms": 0.40846, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 71, "duration_ms": 0.467617, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 72, "duration_ms": 0.463482, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 73, "duration_ms": 0.406196, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 74, "duration_ms": 0.414829, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 75, "duration_ms": 0.38229, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 76, "duration_ms": 0.418414, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 77, "duration_ms": 0.373868, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 78, "duration_ms": 0.47604, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 79, "duration_ms": 0.390362, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 80, "duration_ms": 0.454158, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 81, "duration_ms": 0.485845, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 82, "duration_ms": 0.381709, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 83, "duration_ms": 0.423201, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 84, "duration_ms": 0.411644, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 85, "duration_ms": 0.407788, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 86, "duration_ms": 0.467728, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 87, "duration_ms": 0.354439, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 88, "duration_ms": 0.511263, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 89, "duration_ms": 0.387208, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 90, "duration_ms": 0.384835, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 91, "duration_ms": 0.586145, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 92, "duration_ms": 0.479756, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 93, "duration_ms": 0.408309, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 94, "duration_ms": 0.426175, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 95, "duration_ms": 0.386376, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 96, "duration_ms": 0.471734, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 97, "duration_ms": 0.383602, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 98, "duration_ms": 0.526536, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 99, "duration_ms": 0.414408, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "status", "mode": "loopback", "trial": 100, "duration_ms": 0.649359, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 1, "duration_ms": 9.335631, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 1, "duration_ms": 82.943332, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 1, "duration_ms": 112.779666, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 1, "duration_ms": 2.966376, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 1, "duration_ms": 67.650609, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 1, "duration_ms": 102.159129, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 1, "duration_ms": 3.009801, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 1, "duration_ms": 70.287612, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 1, "duration_ms": 100.839645, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 1, "duration_ms": 3.156174, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 1, "duration_ms": 72.601294, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 1, "duration_ms": 100.547444, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 2, "duration_ms": 2.939271, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 2, "duration_ms": 74.168133, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 2, "duration_ms": 105.55416, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 2, "duration_ms": 3.893184, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 2, "duration_ms": 71.229177, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 2, "duration_ms": 99.446566, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 2, "duration_ms": 2.995575, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 2, "duration_ms": 75.2856, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 2, "duration_ms": 100.170511, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 2, "duration_ms": 3.0891, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 2, "duration_ms": 76.728114, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 2, "duration_ms": 103.076829, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 3, "duration_ms": 3.658279, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 3, "duration_ms": 75.704199, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 3, "duration_ms": 102.214802, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 3, "duration_ms": 4.021325, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 3, "duration_ms": 81.634574, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 3, "duration_ms": 98.665766, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 3, "duration_ms": 3.063891, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 3, "duration_ms": 80.392635, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 3, "duration_ms": 103.148004, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 3, "duration_ms": 3.538175, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 3, "duration_ms": 81.866785, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 3, "duration_ms": 99.995475, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 4, "duration_ms": 3.140456, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 4, "duration_ms": 84.447016, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 4, "duration_ms": 101.595018, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 4, "duration_ms": 2.72112, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 4, "duration_ms": 162.702101, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 4, "duration_ms": 179.012828, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 4, "duration_ms": 66.069674, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 4, "duration_ms": 153.494333, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 4, "duration_ms": 184.610842, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 4, "duration_ms": 29.006271, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 4, "duration_ms": 63.962139, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 4, "duration_ms": 89.661185, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 5, "duration_ms": 3.271811, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 5, "duration_ms": 74.035114, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 5, "duration_ms": 99.028702, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 5, "duration_ms": 4.610414, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 5, "duration_ms": 76.821161, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 5, "duration_ms": 101.340808, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 5, "duration_ms": 3.682846, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 5, "duration_ms": 77.46007, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 5, "duration_ms": 104.265897, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 5, "duration_ms": 3.28419, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 5, "duration_ms": 74.866765, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 5, "duration_ms": 99.383036, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 6, "duration_ms": 3.099435, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 6, "duration_ms": 78.67909, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 6, "duration_ms": 101.53794, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 6, "duration_ms": 3.379963, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 6, "duration_ms": 78.331125, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 6, "duration_ms": 103.082125, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 6, "duration_ms": 3.239235, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 6, "duration_ms": 77.458245, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 6, "duration_ms": 98.951513, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 6, "duration_ms": 2.597206, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 6, "duration_ms": 81.022495, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 6, "duration_ms": 102.889941, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 7, "duration_ms": 3.617053, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 7, "duration_ms": 79.848177, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 7, "duration_ms": 100.731301, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 7, "duration_ms": 3.43927, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 7, "duration_ms": 81.996816, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 7, "duration_ms": 101.567831, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 7, "duration_ms": 2.881236, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 7, "duration_ms": 84.080959, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 7, "duration_ms": 120.660675, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 7, "duration_ms": 3.828711, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 7, "duration_ms": 63.893985, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 7, "duration_ms": 84.109518, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 8, "duration_ms": 3.572662, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 8, "duration_ms": 82.225819, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 8, "duration_ms": 101.274067, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 8, "duration_ms": 6.014164, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 8, "duration_ms": 83.192447, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 8, "duration_ms": 100.99852, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 8, "duration_ms": 3.724617, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 8, "duration_ms": 84.341395, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 8, "duration_ms": 101.662081, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 8, "duration_ms": 2.842524, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 8, "duration_ms": 84.894988, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 8, "duration_ms": 105.313721, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 9, "duration_ms": 3.081692, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 9, "duration_ms": 90.406393, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 9, "duration_ms": 100.149956, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 9, "duration_ms": 3.708684, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 9, "duration_ms": 87.99999, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 9, "duration_ms": 105.6314, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 9, "duration_ms": 4.963623, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 9, "duration_ms": 84.722984, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 9, "duration_ms": 99.226809, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 9, "duration_ms": 3.937537, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 9, "duration_ms": 124.832423, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 9, "duration_ms": 279.493479, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 10, "duration_ms": 41.926393, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 10, "duration_ms": 51.541207, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 10, "duration_ms": 139.427824, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 10, "duration_ms": 3.511758, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 10, "duration_ms": 107.769392, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 10, "duration_ms": 199.151377, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 10, "duration_ms": 3.384274, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 10, "duration_ms": 12.142342, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 10, "duration_ms": 101.193854, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 10, "duration_ms": 2.931355, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 10, "duration_ms": 11.313177, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 10, "duration_ms": 103.271273, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 11, "duration_ms": 3.517856, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 11, "duration_ms": 10.77757, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 11, "duration_ms": 102.304761, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 11, "duration_ms": 5.441809, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 11, "duration_ms": 14.668983, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 11, "duration_ms": 99.546951, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 11, "duration_ms": 3.376258, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 11, "duration_ms": 15.062044, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 11, "duration_ms": 103.214769, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 11, "duration_ms": 4.802915, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 11, "duration_ms": 14.184313, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 11, "duration_ms": 104.540942, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 12, "duration_ms": 3.183618, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 12, "duration_ms": 12.069329, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 12, "duration_ms": 97.379024, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 12, "duration_ms": 3.537265, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 12, "duration_ms": 18.824032, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 12, "duration_ms": 102.759481, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 12, "duration_ms": 2.315291, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 12, "duration_ms": 16.465934, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 12, "duration_ms": 100.920601, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 12, "duration_ms": 3.713395, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 12, "duration_ms": 17.550992, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 12, "duration_ms": 102.399275, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 13, "duration_ms": 2.321218, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 13, "duration_ms": 15.633553, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 13, "duration_ms": 101.690372, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 13, "duration_ms": 2.235592, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 13, "duration_ms": 16.31511, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 13, "duration_ms": 101.082615, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 13, "duration_ms": 2.612945, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 13, "duration_ms": 15.665136, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 13, "duration_ms": 102.580648, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 13, "duration_ms": 1.698439, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 13, "duration_ms": 13.120292, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 13, "duration_ms": 101.804692, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 14, "duration_ms": 3.026721, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 14, "duration_ms": 13.480658, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 14, "duration_ms": 100.610918, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 14, "duration_ms": 2.218828, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 14, "duration_ms": 16.171174, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 14, "duration_ms": 102.423451, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 14, "duration_ms": 2.414677, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 14, "duration_ms": 14.177273, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 14, "duration_ms": 110.078995, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 14, "duration_ms": 8.135292, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 14, "duration_ms": 164.057797, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 14, "duration_ms": 238.130683, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 15, "duration_ms": 44.343694, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 15, "duration_ms": 105.359046, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 15, "duration_ms": 201.355734, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 15, "duration_ms": 2.434646, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 15, "duration_ms": 102.66742, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 15, "duration_ms": 104.553566, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 15, "duration_ms": 2.313933, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 15, "duration_ms": 99.188938, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 15, "duration_ms": 102.96697, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 15, "duration_ms": 2.58879, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 15, "duration_ms": 96.454721, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 15, "duration_ms": 101.189274, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 16, "duration_ms": 3.177074, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 16, "duration_ms": 97.820966, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 16, "duration_ms": 103.124424, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 16, "duration_ms": 3.497815, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 16, "duration_ms": 97.935121, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 16, "duration_ms": 99.222745, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 16, "duration_ms": 3.661291, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 16, "duration_ms": 101.122926, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 16, "duration_ms": 102.355739, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 16, "duration_ms": 2.307638, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 16, "duration_ms": 99.846754, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 16, "duration_ms": 106.002638, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 17, "duration_ms": 2.66267, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 17, "duration_ms": 95.976868, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 17, "duration_ms": 98.72697, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 17, "duration_ms": 2.636802, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 17, "duration_ms": 98.307617, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 17, "duration_ms": 103.815612, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 17, "duration_ms": 2.488084, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 17, "duration_ms": 95.677079, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 17, "duration_ms": 101.331484, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 17, "duration_ms": 2.30252, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 17, "duration_ms": 101.154555, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 17, "duration_ms": 200.232217, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 18, "duration_ms": 2.892856, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 18, "duration_ms": 101.231525, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 18, "duration_ms": 102.508704, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 18, "duration_ms": 2.7622, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 18, "duration_ms": 98.456138, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 18, "duration_ms": 105.030737, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 18, "duration_ms": 2.721618, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 18, "duration_ms": 99.599692, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 18, "duration_ms": 100.888459, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 18, "duration_ms": 3.44754, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 18, "duration_ms": 98.26693, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 18, "duration_ms": 106.227059, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 19, "duration_ms": 3.15546, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 19, "duration_ms": 96.911173, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 19, "duration_ms": 98.761433, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 19, "duration_ms": 2.859311, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 19, "duration_ms": 99.899939, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 19, "duration_ms": 101.584259, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 19, "duration_ms": 1.782258, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 19, "duration_ms": 232.360989, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 19, "duration_ms": 331.127245, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 19, "duration_ms": 30.669641, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 19, "duration_ms": 77.966669, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 19, "duration_ms": 164.910415, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 20, "duration_ms": 3.097374, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 20, "duration_ms": 106.100546, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 20, "duration_ms": 202.840711, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 20, "duration_ms": 2.077231, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 20, "duration_ms": 105.95106, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 20, "duration_ms": 202.816509, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 20, "duration_ms": 3.496833, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 20, "duration_ms": 105.410253, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 20, "duration_ms": 202.033526, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 20, "duration_ms": 2.403621, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 20, "duration_ms": 105.902246, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 20, "duration_ms": 201.277111, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 21, "duration_ms": 2.982385, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 21, "duration_ms": 106.801127, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 21, "duration_ms": 203.378934, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 21, "duration_ms": 2.462122, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 21, "duration_ms": 106.93939, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 21, "duration_ms": 203.533442, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 21, "duration_ms": 2.183406, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 21, "duration_ms": 106.947743, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 21, "duration_ms": 204.051192, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 21, "duration_ms": 4.624372, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 21, "duration_ms": 106.380519, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 21, "duration_ms": 200.987427, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 22, "duration_ms": 3.527931, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 22, "duration_ms": 7.425289, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 22, "duration_ms": 102.364582, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 22, "duration_ms": 2.679614, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 22, "duration_ms": 13.542471, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 22, "duration_ms": 104.473002, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 22, "duration_ms": 2.54884, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 22, "duration_ms": 121.617267, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 22, "duration_ms": 276.492174, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 22, "duration_ms": 6.673589, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 22, "duration_ms": 126.557281, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 22, "duration_ms": 169.299867, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 23, "duration_ms": 10.214859, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 23, "duration_ms": 95.141221, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 23, "duration_ms": 130.962147, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 23, "duration_ms": 2.306407, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 23, "duration_ms": 63.61871, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 23, "duration_ms": 100.719982, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 23, "duration_ms": 2.184337, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 23, "duration_ms": 65.199665, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 23, "duration_ms": 100.930358, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 23, "duration_ms": 2.375018, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 23, "duration_ms": 66.176338, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 23, "duration_ms": 102.438811, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 24, "duration_ms": 2.521415, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 24, "duration_ms": 65.649825, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 24, "duration_ms": 100.338053, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 24, "duration_ms": 2.62619, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 24, "duration_ms": 65.769953, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 24, "duration_ms": 101.340759, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 24, "duration_ms": 2.109817, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 24, "duration_ms": 67.781285, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 24, "duration_ms": 102.272031, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 24, "duration_ms": 2.295896, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 24, "duration_ms": 66.818747, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 24, "duration_ms": 101.434938, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-Z", "trial": 25, "duration_ms": 2.687064, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-Z", "trial": 25, "duration_ms": 68.751803, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-Z", "trial": 25, "duration_ms": 101.34427, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-O", "trial": 25, "duration_ms": 2.130412, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-O", "trial": 25, "duration_ms": 69.667225, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-O", "trial": 25, "duration_ms": 133.565233, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-P", "trial": 25, "duration_ms": 23.703401, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-P", "trial": 25, "duration_ms": 44.340321, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-P", "trial": 25, "duration_ms": 90.023766, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "enqueue", "mode": "ACP127-R", "trial": 25, "duration_ms": 3.272564, "result": "pass"}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "inbox", "mode": "ACP127-R", "trial": 25, "duration_ms": 50.958362, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "frame_ack", "mode": "ACP127-R", "trial": 25, "duration_ms": 101.203326, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 1, "duration_ms": 2184.781995, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 1, "duration_ms": 2990.174289, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 2, "duration_ms": 1647.483847, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 2, "duration_ms": 2537.011988, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 3, "duration_ms": 1652.664702, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 3, "duration_ms": 2555.251267, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 4, "duration_ms": 1630.171558, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 4, "duration_ms": 2538.451037, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 5, "duration_ms": 1630.351634, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 5, "duration_ms": 2522.015789, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_inbox", "mode": "ACP127-R", "trial": 6, "duration_ms": 1655.681439, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "sis_ack", "mode": "ACP127-R", "trial": 6, "duration_ms": 2541.751173, "result": "pass", "bytes": 202}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-0", "trial": 1, "duration_ms": 4772.589028, "result": "pass", "bytes": 768, "seed": 1, "lost": 0, "retransmits": 0}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-0", "trial": 2, "duration_ms": 4121.653771, "result": "pass", "bytes": 768, "seed": 1, "lost": 0, "retransmits": 0}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-0", "trial": 3, "duration_ms": 4121.959468, "result": "pass", "bytes": 768, "seed": 1, "lost": 0, "retransmits": 0}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-10", "trial": 1, "duration_ms": 5235.906793, "result": "pass", "bytes": 768, "seed": 10, "lost": 1, "retransmits": 1}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-10", "trial": 2, "duration_ms": 5235.664135, "result": "pass", "bytes": 768, "seed": 10, "lost": 1, "retransmits": 1}
+{"version": 1, "run_id": "4f58797f4f0c4e0391aa780488acd280", "scenario": "arq", "mode": "loss-10", "trial": 3, "duration_ms": 5235.517241, "result": "pass", "bytes": 768, "seed": 10, "lost": 1, "retransmits": 1}
