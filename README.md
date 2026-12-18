@@ -1,5 +1,7 @@
 # mARScom offline performance baselines
 
+[Phase 10 automated audits](phase10/README.md) · [Decisions](phase10/report/measurements.csv) · [Inventory coverage](phase10/report/coverage.csv) · [Layer totals](phase10/report/layers.csv)
+
 [Phase 9 loopback investigation](phase9/README.md) · [Replay](phase9/replay/comparison.csv) · [Repeat](phase9/repeat/comparison.csv) · [Controller tests](phase9/runs/browser.json)
 
 [Phase 8 integrated controller tests](phase8/README.md) · [Fresh comparison](phase8/replay/comparison.csv) · [Repeat](phase8/repeat/comparison.csv)

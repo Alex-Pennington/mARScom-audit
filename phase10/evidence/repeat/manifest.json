@@ -1,0 +1,67 @@
+{
+  "run_id": "816aef7985824b5e87de59c5d25b59e1",
+  "started": "2026-12-18T14:06:43.684891+00:00",
+  "revisions": {
+    "G": "9e790b613d5d88330b50681082e6b70f83ca57d8",
+    "P": "f1e2d4024907cf46389875acc77d6846b5e70cc2",
+    "contracts": "effe483367bea0bcb7e43208eca92d50540f915d"
+  },
+  "environment": "offline-linux",
+  "machine": "x86_64",
+  "processor": "AMD EPYC 9V74 80-Core Processor",
+  "quota": "400000 100000",
+  "python": "3.12.14",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "cmake": "cmake version 4.5.1",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "jsonschema": "4.26.0"
+  },
+  "binaries": {
+    "bG/bench_channel": "f69697f9dc2acfcd7ebe6400ccd66c4cb1d387e32741ab243d4e522f83321aea",
+    "bG/ale-rx": "d1a415ae3e39b96ae13ff2b8b3bea97fb63265cd83568fe0615ee3bf6146982b",
+    "bG/make_ale_wav": "5c156ec4062835c32df7330bab6f3a5d758f1c524a4960def33996b75a13b4fe",
+    "bG/appc_tx": "7e1d32499e3e3957b98be19745b0d8ca509854a161cd943ccd9dbe2a8633c6a7",
+    "bG/appc_rx": "e4d2e6217cfb6e1386680e7a18a01fed27cea1c3456fb0ebba484875d8fe004c",
+    "bM/bin/modem_tx_wav": "60ff67027a3efa9184d216d86594b19652407ffd0003a0588ef9d6e8734039da",
+    "bM/bin/m110a_rx": "711617bf6686131899fa6b800e67034560eb8ddb8ea88786f28bf74d95d92e73",
+    "bM/bin/m110d_tx": "38fa6e99cd6a97878aa7a09b606757b10abf3abe54a82ae3669371fbc8060e85",
+    "bM/bin/m110d_rx": "dd390f133b5d2bb9e5ee2b4e8ad2edf09dc5524e2dede85ad2de1eb5a4e05aa4",
+    "bG/s5066-channel": "1f2953039c76ce0d6e15ed94899548b33d05ce5c7e5281bf901a2220e1c32750",
+    "bG/s5066-node": "a518932008a4f7e55d9f88dafddb23a1234efe328e009ca27b8f9b12d76080c4",
+    "bP/appliance-core": "e7a1e83795a38a08365e747f270f0a11af930c0144ed22c856f541c3b2b41a13"
+  },
+  "runner": {
+    "run.py": "e93d21fc49089ac0c75d483c5dbea77902e9f973033f278863cc38709d2fc828",
+    "pairs.py": "e91ac783fdcffce5077770be34302c3ad2368307466fc2893480fedf070e2556",
+    "waves.py": "222c2bd5f0e292f30ea30377e6dc0086f1e7b86295940f82dc3b29f488e4d64e",
+    "profile.json": "e85e27d7b7a108f2094b2186ae11eee3e932d603320063aa7442ecdbacd23085",
+    "build.sh": "06fb4209ca66999a106d05b267f35dc98ff7fbb8fedd451f856de31f61b42254"
+  },
+  "service_fixture": "d5e1e3a612e837299acc1cc344ffc871aac22f7c445054af4f85921a305eb462",
+  "payload": "8b34d663123158291e6eb0ae3a15db7b999fb55d866e7f743ff8792644785a45",
+  "request_template": "fb3ffb85005f81d71eab66946f9e9166b1f4cd6bcccea1e91f71bed4fdc2d9bc",
+  "exclusions": [
+    "physical station and antennas",
+    "OTA",
+    "operator QSL",
+    "external voice reference",
+    "controller timing",
+    "browser latency",
+    "private recordings"
+  ],
+  "timed_cpus": [
+    0,
+    1
+  ],
+  "ale_cpus": [
+    2,
+    3
+  ],
+  "ended": "2026-12-18T14:15:24.767858+00:00",
+  "results": {
+    "samples.jsonl": "fad1751d32fc764f521abf8aa9968c9612573297e71ccedc9176bc1c0d088757",
+    "ale.json": "0e4b27f150a49909b75feaa9918c5e22e29c810c458b8065f3992c815fde440f"
+  }
+}

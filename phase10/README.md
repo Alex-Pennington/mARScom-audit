@@ -1,0 +1,24 @@
+# Phase 10 performance audits
+
+[Reproduce from the index](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE10.md) · [Summary](report/summary.json) · [Timings](report/measurements.csv) · [Quality](report/quality.csv) · [Coverage](report/coverage.csv) · [Layers](report/layers.csv) · [Groups](report/groups.csv)
+
+## Reading the results
+
+Start with the [timing decisions](report/measurements.csv). Filter by layer, group, scenario and mode, then check the reference and metric. Each row is a comparison. The same loopback observation is checked against both Phase 1 and the slower Phase 9 run. Layer totals count decisions and never add together overlapping durations.
+
+* **fail** blocks verification. A loopback inbox or frame ACK median or p95 exceeded the tighter Phase 1 and Phase 8 repeat ceiling for its precedence. Missing, damaged or inconsistent evidence, changed outcomes and failed tests also stop verification, sometimes before a report can be produced.
+* **review** means elapsed time exceeded 125% of the reference plus 1 ms. This provisional rule highlights both short and long operations. Strict mode makes reviews blocking. Where one sample or three decoder runs are available, repeat under comparable load before drawing conclusions.
+* **resolution** means a suite or browser timer reported zero. No speed comparison is possible. **pass** means the applicable thresholds held.
+* **gap** means no timing was mapped. [Coverage](report/coverage.csv) lists every inventory group, module scope, directional mode and policy. Group context is a way to locate related probes. It cannot identify which file caused a slowdown or prove the policy's entire audit question. A shared local decoder, codec or suite timing is not a measurement of either directional path. [Quality counters](report/quality.csv) are checked separately, including all four ALE noise levels and the seeded loss model.
+
+## Evidence and comparability
+
+The unchanged [Phase 1 runner](../run.py) uses the original clean fixtures. The [manifest](evidence/repeat/manifest.json) identifies those fixtures separately from executable hashes. The [index](https://github.com/Alex-Pennington/mARScom/blob/main/verify-phase10.sh) selects the child sources. The historical service table, payload, request, observation schema, trial order, ALE words and link outcomes are verified before interpreting durations. The [15 supplemental transfers](evidence/link-result/transfers.csv) retain their own far-indication and node-confirmation endpoints.
+
+* [Native suite times](evidence/native.csv) cover 73 Apps host checks against Phase 9 and [36 extraction checks](suites.csv) against retained Phase 3 and 4 CTest timings. The payload test uses its original CTest cost entry. Suite times include harness startup and any built-in waits. The 44-case RLSU suite uses the 1.416 s Phase 3 run. The 51 radio head cases use the 85.546 s Phase 4 fake hardware run. The scanner compares each synthetic input with the same-run reference and requires the three Phase 4 input hashes and decoded words.
+* [App trials](evidence/apps.csv) measure file delivery through peer readback and sender ACK for four sizes, plus form listing, BBS status and session counters. Framed chat requires exact peer content and sender ACK. Bundle generation checks length and fingerprint presence. All nine operations have 25 trials. File content, counters and fixture state must match. [Codec2 trials](evidence/voice.csv) use five 20-second synthetic clips per mode with a fixed seed. Each encode and decode includes process startup. The checks cover frame counts and nonempty audio, not intelligibility. [App](app-reference.csv) and [voice](voice-reference.csv) reference runs were collected separately on this release. No Phase 1 thresholds existed for these probes.
+* [Browser timings](evidence/runs/browser.json) include complete controller workflows and [20 two-way walk steps](evidence/runs/pair/summary.json). Missing-controller refusal, grant revocation, three-station routing, ALE and protected traffic must pass. The live command additionally runs a direct browser walk, four queue checks, and the Apps workflow comparison. The controller uses local audio, fixture identities and process groups. No RF, physical PTT, external MELPe or systemd isolation is certified.
+
+## Run conditions
+
+The published run reused the pinned extraction builds. Browser and native work overlapped the receiver sweep under a four-CPU quota. The first station suite shared a CPU with appliance tests. Scanner lag reached its existing 25 s subprocess timeout. The complete station suite was run again without that CPU restriction after the CPU-intensive sweep. The recorded station rows come from that rerun. The automation runs the suites in sequence and stops on test failures. It never retries a failed test automatically or overwrites reference values.

@@ -1,0 +1,16 @@
+{
+  "decisions": {
+    "fail": 0,
+    "pass": 211,
+    "resolution": 9,
+    "review": 92
+  },
+  "inventory_gaps": {
+    "groups": 6,
+    "modes": 38,
+    "modules": 16,
+    "profiles": 0
+  },
+  "run_id": "816aef7985824b5e87de59c5d25b59e1",
+  "strict": false
+}

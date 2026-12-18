@@ -1,0 +1,313 @@
+layer,group,scenario,mode,metric,trials,reference,baseline_ms,current_ms,delta_pct,review_above_ms,fail_above_ms,decision
+L2C,ARQ,arq,loss-0,median_ms,3,phase1,4122.6572,4124.4186,0.04,5154.3215,,pass
+L2C,ARQ,arq,loss-10,median_ms,3,phase1,5235.5822,5236.198,0.01,6545.47775,,pass
+L1A,DSP,channel,8MSps,median_ms,10,phase1,220.0,242.5,10.23,276.0,,pass
+L1B,110A,decode,1200L,median_ms,3,phase1,5141.8856,9986.4547,94.22,6428.357,,review
+L1B,110A,decode,1200S,median_ms,3,phase1,1108.3711,2113.4279,90.68,1386.463875,,review
+L1B,110A,decode,150L,median_ms,3,phase1,4720.4847,5719.256,21.16,5901.605875,,pass
+L1B,110A,decode,150S,median_ms,3,phase1,3061.8342,6056.5985,97.81,3828.29275,,review
+L1B,110A,decode,2400L,median_ms,3,phase1,5074.1555,10107.7167,99.2,6343.694375,,review
+L1B,110A,decode,2400S,median_ms,3,phase1,1043.2639,2272.2743,117.8,1305.079875,,review
+L1B,110A,decode,300L,median_ms,3,phase1,4995.2078,6562.8424,31.38,6245.00975,,review
+L1B,110A,decode,300S,median_ms,3,phase1,1709.7958,2105.4761,23.14,2138.24475,,pass
+L1B,110A,decode,4800S,median_ms,3,phase1,841.8026,1258.4177,49.49,1053.25325,,review
+L1B,110A,decode,600L,median_ms,3,phase1,4638.5929,10974.7246,136.6,5799.241125,,review
+L1B,110A,decode,600S,median_ms,3,phase1,1339.5566,3866.0636,188.61,1675.44575,,review
+L1B,110A,decode,75L,median_ms,3,phase1,7231.8611,13454.9323,86.05,9040.826375,,review
+L1B,110A,decode,75S,median_ms,3,phase1,4035.113,5656.0029,40.17,5044.89125,,review
+L1B,APPC,decode,C12800US,median_ms,3,phase1,94.2817,163.6634,73.59,118.852125,,review
+L1B,APPC,decode,C3200L,median_ms,3,phase1,470.1442,717.9197,52.7,588.68025,,review
+L1B,APPC,decode,C3200M,median_ms,3,phase1,287.8731,286.8458,-0.36,360.841375,,pass
+L1B,APPC,decode,C3200S,median_ms,3,phase1,161.3698,223.5518,38.53,202.71225,,review
+L1B,APPC,decode,C3200US,median_ms,3,phase1,101.5938,117.3752,15.53,127.99225,,pass
+L1B,APPC,decode,C3200VL,median_ms,3,phase1,928.9736,1295.8853,39.5,1162.217,,review
+L1B,APPC,decode,C3200VS,median_ms,3,phase1,138.8813,184.1871,32.62,174.601625,,review
+L1B,APPC,decode,C4800L,median_ms,3,phase1,492.2516,748.5665,52.07,616.3145,,review
+L1B,APPC,decode,C4800M,median_ms,3,phase1,237.4483,332.4645,40.02,297.810375,,review
+L1B,APPC,decode,C4800S,median_ms,3,phase1,203.5561,179.945,-11.6,255.445125,,pass
+L1B,APPC,decode,C4800US,median_ms,3,phase1,68.7056,180.4629,162.66,86.882,,review
+L1B,APPC,decode,C4800VL,median_ms,3,phase1,950.9499,1556.9769,63.73,1189.687375,,review
+L1B,APPC,decode,C4800VS,median_ms,3,phase1,86.255,99.0457,14.83,108.81875,,pass
+L1B,APPC,decode,C6400L,median_ms,3,phase1,487.2759,804.8966,65.18,610.094875,,review
+L1B,APPC,decode,C6400M,median_ms,3,phase1,252.6709,407.0414,61.1,316.838625,,review
+L1B,APPC,decode,C6400S,median_ms,3,phase1,150.0292,274.5879,83.02,188.5365,,review
+L1B,APPC,decode,C6400US,median_ms,3,phase1,61.6025,124.294,101.77,78.003125,,review
+L1B,APPC,decode,C6400VL,median_ms,3,phase1,898.8586,2728.1936,203.52,1124.57325,,review
+L1B,APPC,decode,C6400VS,median_ms,3,phase1,81.409,193.849,138.12,102.76125,,review
+L1B,APPC,decode,C8000L,median_ms,3,phase1,562.6226,996.7858,77.17,704.27825,,review
+L1B,APPC,decode,C8000M,median_ms,3,phase1,290.4405,467.4479,60.94,364.050625,,review
+L1B,APPC,decode,C8000S,median_ms,3,phase1,214.4503,218.8092,2.03,269.062875,,pass
+L1B,APPC,decode,C8000US,median_ms,3,phase1,93.8185,224.9578,139.78,118.273125,,review
+L1B,APPC,decode,C8000VL,median_ms,3,phase1,1003.4455,1157.747,15.38,1255.306875,,pass
+L1B,APPC,decode,C8000VS,median_ms,3,phase1,93.1353,327.4665,251.6,117.419125,,review
+L1B,APPC,decode,C9600L,median_ms,3,phase1,583.6205,724.6222,24.16,730.525625,,pass
+L1B,APPC,decode,C9600M,median_ms,3,phase1,320.2759,568.8332,77.61,401.344875,,review
+L1B,APPC,decode,C9600S,median_ms,3,phase1,245.2772,292.8221,19.38,307.5965,,pass
+L1B,APPC,decode,C9600US,median_ms,3,phase1,67.0574,76.173,13.59,84.82175,,pass
+L1B,APPC,decode,C9600VL,median_ms,3,phase1,1276.4664,1630.3153,27.72,1596.583,,review
+L1B,APPC,decode,C9600VS,median_ms,3,phase1,100.1346,153.6857,53.48,126.16825,,review
+L1B,110D,decode,D0L,median_ms,3,phase1,1517.1683,2215.2263,46.01,1897.460375,,review
+L1B,110D,decode,D0M,median_ms,3,phase1,1471.4265,2014.3335,36.9,1840.283125,,review
+L1B,110D,decode,D0S,median_ms,3,phase1,1319.0709,1713.4098,29.9,1649.838625,,review
+L1B,110D,decode,D10L,median_ms,3,phase1,1393.038,1478.6458,6.15,1742.2975,,pass
+L1B,110D,decode,D10M,median_ms,3,phase1,416.3571,416.1835,-0.04,521.446375,,pass
+L1B,110D,decode,D10S,median_ms,3,phase1,159.935,167.1498,4.51,200.91875,,pass
+L1B,110D,decode,D10U,median_ms,3,phase1,114.2221,106.8788,-6.43,143.777625,,pass
+L1B,110D,decode,D11L,median_ms,3,phase1,2105.978,1766.7172,-16.11,2633.4725,,pass
+L1B,110D,decode,D11M,median_ms,3,phase1,594.983,577.6393,-2.91,744.72875,,pass
+L1B,110D,decode,D11S,median_ms,3,phase1,274.9666,211.6294,-23.03,344.70825,,pass
+L1B,110D,decode,D11U,median_ms,3,phase1,167.9748,154.9328,-7.76,210.9685,,pass
+L1B,110D,decode,D12L,median_ms,3,phase1,1810.7616,1905.8332,5.25,2264.452,,pass
+L1B,110D,decode,D12M,median_ms,3,phase1,695.3497,576.4486,-17.1,870.187125,,pass
+L1B,110D,decode,D12S,median_ms,3,phase1,260.6069,209.708,-19.53,326.758625,,pass
+L1B,110D,decode,D12U,median_ms,3,phase1,180.4469,143.3402,-20.56,226.558625,,pass
+L1B,110D,decode,D13L,median_ms,3,phase1,1294.213,1318.7761,1.9,1618.76625,,pass
+L1B,110D,decode,D13M,median_ms,3,phase1,388.1843,398.3606,2.62,486.230375,,pass
+L1B,110D,decode,D13S,median_ms,3,phase1,158.9063,181.1973,14.03,199.632875,,pass
+L1B,110D,decode,D13U,median_ms,3,phase1,136.8497,163.4568,19.44,172.062125,,pass
+L1B,110D,decode,D1L,median_ms,3,phase1,1875.1466,4230.1872,125.59,2344.93325,,review
+L1B,110D,decode,D1M,median_ms,3,phase1,880.558,1646.8471,87.02,1101.6975,,review
+L1B,110D,decode,D1S,median_ms,3,phase1,628.8985,1073.0639,70.63,787.123125,,review
+L1B,110D,decode,D1U,median_ms,3,phase1,686.4985,976.0127,42.17,859.123125,,review
+L1B,110D,decode,D2L,median_ms,3,phase1,1647.7437,2523.5301,53.15,2060.679625,,review
+L1B,110D,decode,D2M,median_ms,3,phase1,471.9005,774.6338,64.15,590.875625,,review
+L1B,110D,decode,D2S,median_ms,3,phase1,458.48,699.2688,52.52,574.1,,review
+L1B,110D,decode,D2U,median_ms,3,phase1,442.786,810.3355,83.01,554.4825,,review
+L1B,110D,decode,D3L,median_ms,3,phase1,1288.4321,1622.6561,25.94,1611.540125,,review
+L1B,110D,decode,D3M,median_ms,3,phase1,404.4865,598.8353,48.05,506.608125,,review
+L1B,110D,decode,D3S,median_ms,3,phase1,340.959,323.5047,-5.12,427.19875,,pass
+L1B,110D,decode,D3U,median_ms,3,phase1,245.735,289.7261,17.9,308.16875,,pass
+L1B,110D,decode,D4L,median_ms,3,phase1,1230.7778,1714.5672,39.31,1539.47225,,review
+L1B,110D,decode,D4M,median_ms,3,phase1,357.3801,475.7734,33.13,447.725125,,review
+L1B,110D,decode,D4S,median_ms,3,phase1,276.6825,412.1719,48.97,346.853125,,review
+L1B,110D,decode,D4U,median_ms,3,phase1,180.1395,224.1251,24.42,226.174375,,pass
+L1B,110D,decode,D5L,median_ms,3,phase1,1519.2391,1466.5367,-3.47,1900.048875,,pass
+L1B,110D,decode,D5M,median_ms,3,phase1,483.4637,513.0801,6.13,605.329625,,pass
+L1B,110D,decode,D5S,median_ms,3,phase1,215.5405,188.8666,-12.38,270.425625,,pass
+L1B,110D,decode,D5U,median_ms,3,phase1,151.653,168.1526,10.88,190.56625,,pass
+L1B,110D,decode,D6L,median_ms,3,phase1,1401.185,1818.7733,29.8,1752.48125,,review
+L1B,110D,decode,D6M,median_ms,3,phase1,431.7344,550.0341,27.4,540.668,,review
+L1B,110D,decode,D6S,median_ms,3,phase1,237.6034,214.933,-9.54,298.00425,,pass
+L1B,110D,decode,D6U,median_ms,3,phase1,187.9965,189.8171,0.97,235.995625,,pass
+L1B,110D,decode,D7L,median_ms,3,phase1,1458.621,1600.1986,9.71,1824.27625,,pass
+L1B,110D,decode,D7M,median_ms,3,phase1,393.1054,481.9414,22.6,492.38175,,pass
+L1B,110D,decode,D7S,median_ms,3,phase1,214.8261,243.084,13.15,269.532625,,pass
+L1B,110D,decode,D7U,median_ms,3,phase1,161.5473,128.412,-20.51,202.934125,,pass
+L1B,110D,decode,D8L,median_ms,3,phase1,1563.7122,1567.703,0.26,1955.64025,,pass
+L1B,110D,decode,D8M,median_ms,3,phase1,526.159,584.6593,11.12,658.69875,,pass
+L1B,110D,decode,D8S,median_ms,3,phase1,227.203,213.3563,-6.09,285.00375,,pass
+L1B,110D,decode,D8U,median_ms,3,phase1,119.4771,194.7444,63.0,150.346375,,review
+L1B,110D,decode,D9L,median_ms,3,phase1,1427.4076,1386.3014,-2.88,1785.2595,,pass
+L1B,110D,decode,D9M,median_ms,3,phase1,507.656,390.6522,-23.05,635.57,,pass
+L1B,110D,decode,D9S,median_ms,3,phase1,185.1481,193.3838,4.45,232.435125,,pass
+L1B,110D,decode,D9U,median_ms,3,phase1,146.832,133.7403,-8.92,184.54,,pass
+L3-L7,QUEUE,enqueue,ACP127-O,median_ms,25,phase1,3.2023,2.9863,-6.75,5.002875,,pass
+L3-L7,QUEUE,enqueue,ACP127-O,p95_ms,25,phase1,6.647555,6.530306,-1.76,9.309444,,pass
+L3-L7,QUEUE,enqueue,ACP127-P,median_ms,25,phase1,2.9493,2.808,-4.79,4.686625,,pass
+L3-L7,QUEUE,enqueue,ACP127-P,p95_ms,25,phase1,8.634742,5.327696,-38.3,11.793427,,pass
+L3-L7,QUEUE,enqueue,ACP127-R,median_ms,25,phase1,3.3923,2.6955,-20.54,5.240375,,pass
+L3-L7,QUEUE,enqueue,ACP127-R,p95_ms,25,phase1,7.184535,4.617477,-35.73,9.980669,,pass
+L3-L7,QUEUE,enqueue,ACP127-Z,median_ms,25,phase1,4.1054,2.6525,-35.39,6.13175,,pass
+L3-L7,QUEUE,enqueue,ACP127-Z,p95_ms,25,phase1,16.423974,9.069706,-44.78,21.529968,,pass
+L4,QUEUE,frame_ack,ACP127-O,median_ms,25,phase9 slower run,12.2402,10.7734,-11.98,16.30025,102.4235,pass
+L4,QUEUE,frame_ack,ACP127-O,median_ms,25,phase1,102.4355,10.7734,-89.48,129.044375,102.4235,pass
+L4,QUEUE,frame_ack,ACP127-O,p95_ms,25,phase9 slower run,21.480928,29.205234,35.96,27.85116,110.996483,review
+L4,QUEUE,frame_ack,ACP127-O,p95_ms,25,phase1,110.996483,29.205234,-73.69,139.745604,110.996483,pass
+L4,QUEUE,frame_ack,ACP127-P,median_ms,25,phase9 slower run,13.6575,10.2904,-24.65,18.071875,101.8854,pass
+L4,QUEUE,frame_ack,ACP127-P,median_ms,25,phase1,101.8854,10.2904,-89.9,128.35675,101.8854,pass
+L4,QUEUE,frame_ack,ACP127-P,p95_ms,25,phase9 slower run,49.14894,16.406803,-66.62,62.436175,116.245951,pass
+L4,QUEUE,frame_ack,ACP127-P,p95_ms,25,phase1,116.245951,16.406803,-85.89,146.307439,116.245951,pass
+L4,QUEUE,frame_ack,ACP127-R,median_ms,25,phase9 slower run,12.7255,11.1634,-12.28,16.906875,102.0402,pass
+L4,QUEUE,frame_ack,ACP127-R,median_ms,25,phase1,102.0402,11.1634,-89.06,128.55025,102.0402,pass
+L4,QUEUE,frame_ack,ACP127-R,p95_ms,25,phase9 slower run,37.649509,18.630667,-50.52,48.061886,108.61751,pass
+L4,QUEUE,frame_ack,ACP127-R,p95_ms,25,phase1,108.61751,18.630667,-82.85,136.771887,108.61751,pass
+L4,QUEUE,frame_ack,ACP127-Z,median_ms,25,phase9 slower run,13.8894,9.6153,-30.77,18.36175,101.5193,pass
+L4,QUEUE,frame_ack,ACP127-Z,median_ms,25,phase1,101.5193,9.6153,-90.53,127.899125,101.5193,pass
+L4,QUEUE,frame_ack,ACP127-Z,p95_ms,25,phase9 slower run,36.018624,27.290382,-24.23,46.02328,113.519429,pass
+L4,QUEUE,frame_ack,ACP127-Z,p95_ms,25,phase1,113.519429,27.290382,-75.96,142.899286,113.519429,pass
+L3-L7,MSG,inbox,ACP127-O,median_ms,25,phase9 slower run,9.4715,8.2714,-12.67,12.839375,62.1183,pass
+L3-L7,MSG,inbox,ACP127-O,median_ms,25,phase1,62.1183,8.2714,-86.68,78.647875,62.1183,pass
+L3-L7,MSG,inbox,ACP127-O,p95_ms,25,phase9 slower run,15.855649,19.366463,22.14,20.819561,86.756298,pass
+L3-L7,MSG,inbox,ACP127-O,p95_ms,25,phase1,86.756298,19.366463,-77.68,109.445373,86.756298,pass
+L3-L7,MSG,inbox,ACP127-P,median_ms,25,phase9 slower run,10.052,8.0619,-19.8,13.565,60.8499,pass
+L3-L7,MSG,inbox,ACP127-P,median_ms,25,phase1,60.8499,8.0619,-86.75,77.062375,60.8499,pass
+L3-L7,MSG,inbox,ACP127-P,p95_ms,25,phase9 slower run,43.21782,13.341298,-69.13,55.022275,92.637553,pass
+L3-L7,MSG,inbox,ACP127-P,p95_ms,25,phase1,92.637553,13.341298,-85.6,116.796941,92.637553,pass
+L3-L7,MSG,inbox,ACP127-R,median_ms,25,phase9 slower run,10.4514,8.9937,-13.95,14.06425,63.9245,pass
+L3-L7,MSG,inbox,ACP127-R,median_ms,25,phase1,63.9245,8.9937,-85.93,80.905625,63.9245,pass
+L3-L7,MSG,inbox,ACP127-R,p95_ms,25,phase9 slower run,27.065376,12.569098,-53.56,34.83172,94.832108,pass
+L3-L7,MSG,inbox,ACP127-R,p95_ms,25,phase1,94.832108,12.569098,-86.75,119.540135,94.832108,pass
+L3-L7,MSG,inbox,ACP127-Z,median_ms,25,phase9 slower run,10.4667,7.6609,-26.81,14.083375,63.1751,pass
+L3-L7,MSG,inbox,ACP127-Z,median_ms,25,phase1,63.1751,7.6609,-87.87,79.968875,63.1751,pass
+L3-L7,MSG,inbox,ACP127-Z,p95_ms,25,phase9 slower run,32.397222,19.644143,-39.36,41.496527,95.37324,pass
+L3-L7,MSG,inbox,ACP127-Z,p95_ms,25,phase1,95.37324,19.644143,-79.4,120.21655,95.37324,pass
+L2C-L7,SIS,sis_ack,ACP127-R,median_ms,6,phase1,2538.5299,2540.9918,0.1,3174.162375,,pass
+L2C-L7,ADAPTER,sis_inbox,ACP127-R,median_ms,6,phase1,1639.8158,1638.6844,-0.07,2050.76975,,pass
+API,API,status,loopback,median_ms,100,phase1,0.5148,0.4432,-13.91,1.6435,,pass
+API,API,status,loopback,p95_ms,100,phase1,0.756831,0.711701,-5.96,1.946039,,pass
+L2C,ARQ,transfer,non-arq,indication_ms,5,phase1,1325.421,681.369,-48.59,1657.77625,,pass
+L2C,ARQ,transfer,first-arq,indication_ms,5,phase1,2166.867,1521.757,-29.77,2709.58375,,pass
+L2C,ARQ,transfer,first-arq,node_confirm_ms,5,phase1,2457.064,1810.532,-26.31,3072.33,,pass
+L2C,ARQ,transfer,repeat-arq,indication_ms,5,phase1,837.045,835.984,-0.13,1047.30625,,pass
+L2C,ARQ,transfer,repeat-arq,node_confirm_ms,5,phase1,1127.277,1126.125,-0.1,1410.09625,,pass
+L2A,SCAN,scanner,13,elapsed_ms,1,same-run reference,5913.614,6559.632,10.92,7393.0175,,pass
+L2A,SCAN,scanner,21,elapsed_ms,1,same-run reference,5938.162,4750.597,-20.0,7423.7025,,pass
+L2A,SCAN,scanner,34,elapsed_ms,1,same-run reference,4501.559,5060.215,12.41,5627.94875,,pass
+Cross-layer,HARNESS,ctest,native/layer_dependencies,suite_ms,1,phase9,70.0,205.074,192.96,88.5,,review
+L2B,LINK,ctest,native/test_ale_only,suite_ms,1,phase9,430.0,432.915,0.68,538.5,,pass
+L4,QUEUE,ctest,native/test_frame,suite_ms,1,phase9,0.0,22.58,,1.0,,resolution
+L4,QUEUE,ctest,native/test_core,suite_ms,1,phase9,11760.0,11185.7,-4.88,14701.0,,pass
+L2C/L3,ADAPTER,ctest,native/test_greybeard,suite_ms,1,phase9,6580.0,5860.9400000000005,-10.93,8226.0,,pass
+L6,FORMAT,ctest,native/test_acp127,suite_ms,1,phase9,1180.0,1093.0,-7.37,1476.0,,pass
+L7,MSG,ctest,native/test_received,suite_ms,1,phase9,610.0,778.0310000000001,27.55,763.5,,review
+L7,MSG,ctest,native/test_templates,suite_ms,1,phase9,10.0,32.4287,224.29,13.5,,review
+L7,MSG,ctest,native/test_compose,suite_ms,1,phase9,130.0,111.33,-14.36,163.5,,pass
+L2B,LINK,ctest,native/test_link,suite_ms,1,phase9,3140.0,2874.93,-8.44,3926.0,,pass
+L7,LOG,ctest,native/test_ops,suite_ms,1,phase9,1100.0,393.37,-64.24,1376.0,,pass
+L3,NET,ctest,native/test_sched,suite_ms,1,phase9,840.0,752.904,-10.37,1051.0,,pass
+Management,RUNTIME,ctest,native/test_config,suite_ms,1,phase9,10.0,10.62,6.2,13.5,,pass
+L6,SEC,ctest,native/test_crypto,suite_ms,1,phase9,20.0,28.5696,42.85,26.0,,review
+L6,SEC,ctest,native/test_codress,suite_ms,1,phase9,1540.0,1093.2,-29.01,1926.0,,pass
+L6,SEC,ctest,native/test_station,suite_ms,1,phase9,4010.0,3349.59,-16.47,5013.5,,pass
+L4,QUEUE,ctest,native/test_badday,suite_ms,1,phase9,3530.0,2774.2200000000003,-21.41,4413.5,,pass
+L3,NET,ctest,native/test_import,suite_ms,1,phase9,150.0,90.3418,-39.77,188.5,,pass
+L2C/L3,SIS,ctest,native/test_s5066,suite_ms,1,phase9,10460.0,11097.6,6.1,13076.0,,pass
+L1B/L2C,APPA,ctest,native/test_appa,suite_ms,1,phase9,6370.0,5362.66,-15.81,7963.5,,pass
+L1B/L2C,APPA,ctest,native/test_appa_m110,suite_ms,1,phase9,10.0,25.0844,150.84,13.5,,review
+L6,SEC,ctest,native/test_cipher_slot,suite_ms,1,phase9,430.0,302.86400000000003,-29.57,538.5,,pass
+L2C/L3,ADAPTER,ctest,native/test_cp_link,suite_ms,1,phase9,30450.0,30167.0,-0.93,38063.5,,pass
+L6,FORMAT,ctest,native/test_acp127_ops,suite_ms,1,phase9,2820.0,2535.81,-10.08,3526.0,,pass
+Cross-layer,HARNESS,ctest,native/test_groundzero,suite_ms,1,phase9,4910.0,2831.81,-42.33,6138.5,,pass
+Management,RUNTIME,ctest,native/test_firststart,suite_ms,1,phase9,3230.0,2015.2,-37.61,4038.5,,pass
+L7,FORMS,ctest,native/test_forms,suite_ms,1,phase9,2300.0,1805.8000000000002,-21.49,2876.0,,pass
+L4,PARTS,ctest,native/test_parts,suite_ms,1,phase9,38820.0,51931.8,33.78,48526.0,,review
+L7,GUIDE,ctest,native/test_guide,suite_ms,1,phase9,7630.0,8323.04,9.08,9538.5,,pass
+L7,BBS,ctest,native/test_bbs,suite_ms,1,phase9,8550.0,9218.109999999999,7.81,10688.5,,pass
+L7,MSG,ctest,native/test_inbox,suite_ms,1,phase9,1920.0,1917.1100000000001,-0.15,2401.0,,pass
+API/L7,API,ctest,native/test_web,suite_ms,1,phase9,740.0,769.08,3.93,926.0,,pass
+L0,TUNER,ctest,native/test_tuner,suite_ms,1,phase9,230.0,242.384,5.38,288.5,,pass
+L7,GUIDE,ctest,native/test_training,suite_ms,1,phase9,14210.0,17107.3,20.39,17763.5,,pass
+Management,RUNTIME,ctest,native/test_station_view,suite_ms,1,phase9,100.0,140.099,40.1,126.0,,review
+Management,RUNTIME,ctest,native/test_settings,suite_ms,1,phase9,20.0,46.3057,131.53,26.0,,review
+Shared storage,DB,ctest,native/test_worlds,suite_ms,1,phase9,8250.0,8817.34,6.88,10313.5,,pass
+L3,NET,ctest,native/test_route_next,suite_ms,1,phase9,5070.0,5828.02,14.95,6338.5,,pass
+L7,BBS,ctest,native/test_bbs_worlds,suite_ms,1,phase9,1990.0,1646.59,-17.26,2488.5,,pass
+L2A,CONTROL,ctest,native/test_gale_key,suite_ms,1,phase9,30110.0,35905.8,19.25,37638.5,,pass
+Shared storage,DB,ctest,native/test_records,suite_ms,1,phase9,1150.0,1244.85,8.25,1438.5,,pass
+L7,BBS,ctest,native/test_bbs_migrate,suite_ms,1,phase9,1450.0,1348.64,-6.99,1813.5,,pass
+L2C/L3,SIS,ctest,native/test_sis_controller,suite_ms,1,phase9,35520.0,36770.200000000004,3.52,44401.0,,pass
+Management,RUNTIME,ctest,native/test_setup_status,suite_ms,1,phase9,3460.0,3571.25,3.22,4326.0,,pass
+L2A,CONTROL,ctest,native/test_scanner_trim,suite_ms,1,phase9,30.0,67.6066,125.36,38.5,,review
+L0,RADIO,ctest,native/test_audio_levels,suite_ms,1,phase9,20.0,58.6469,193.23,26.0,,review
+L1A/L2A,CAP,ctest,native/test_capture_audio,suite_ms,1,phase9,140.0,197.702,41.22,176.0,,review
+L1A/L2A,CAP,ctest,native/test_flac,suite_ms,1,phase9,70.0,167.9,139.86,88.5,,review
+L1A/L2A,CAP,ctest,native/test_recordings,suite_ms,1,phase9,60.0,97.38579999999999,62.31,76.0,,review
+L1A/L2A,CAP,ctest,native/test_rx_log,suite_ms,1,phase9,30.0,78.264,160.88,38.5,,review
+L2A,CONTROL,ctest,native/test_receivers_status,suite_ms,1,phase9,50.0,50.7455,1.49,63.5,,pass
+L6,SEC,ctest,native/test_station_shapes,suite_ms,1,phase9,100.0,98.4456,-1.55,126.0,,pass
+L1A/L2A,CAP,ctest,native/test_recordings_map,suite_ms,1,phase9,40.0,78.3495,95.87,51.0,,review
+L3,NET,ctest,native/test_services_s2,suite_ms,1,phase9,140.0,176.403,26.0,176.0,,review
+L3,NET,ctest,native/test_channels_record,suite_ms,1,phase9,3580.0,3721.1,3.94,4476.0,,pass
+L2A,CONTROL,ctest,native/test_steps,suite_ms,1,phase9,6690.0,7532.110000000001,12.59,8363.5,,pass
+L2B,LINK,ctest,native/test_ale_call,suite_ms,1,phase9,4720.0,4471.35,-5.27,5901.0,,pass
+Cross-layer,HARNESS,ctest,native/test_roundtrip,suite_ms,1,phase9,5780.0,5526.51,-4.39,7226.0,,pass
+L3,NET,ctest,native/test_no_service_names,suite_ms,1,phase9,480.0,319.084,-33.52,601.0,,pass
+L1A/L2A,CAP,ctest,native/test_all_captures,suite_ms,1,phase9,2009.9999999999998,1843.87,-8.27,2513.5,,pass
+L4,QUEUE,ctest,native/test_qsl_any,suite_ms,1,phase9,990.0,1073.43,8.43,1238.5,,pass
+L4,QUEUE,ctest,native/test_receipt_back,suite_ms,1,phase9,16370.000000000002,18473.9,12.85,20463.5,,pass
+L4,QUEUE,ctest,native/test_receipt_address,suite_ms,1,phase9,2260.0,1853.9099999999999,-17.97,2826.0,,pass
+API/L7,API,ctest,native/test_core_api,suite_ms,1,phase9,2250.0,1576.92,-29.91,2813.5,,pass
+L2B,LINK,ctest,native/test_rx_service_link,suite_ms,1,phase9,1020.0,453.457,-55.54,1276.0,,pass
+L2A,CONTROL,ctest,native/test_standing_busy,suite_ms,1,phase9,16980.0,16993.7,0.08,21226.0,,pass
+L6,SEC,ctest,native/test_key_cnsa,suite_ms,1,phase9,1730.0,762.2,-55.94,2163.5,,pass
+L4,QUEUE,ctest,native/test_send_payload_mode,suite_ms,1,phase9,130.0,151.586,16.6,163.5,,pass
+L7,GUIDE,ctest,native/test_help_ask,suite_ms,1,phase9,3050.0,3059.5,0.31,3813.5,,pass
+L3,NET,ctest,native/test_check_service_tables,suite_ms,1,phase9,30.0,78.9722,163.24,38.5,,review
+L3,NET,ctest,native/test_check_test_service_tables,suite_ms,1,phase9,20.0,62.2293,211.15,26.0,,review
+L2A,CONTROL,ctest,native/test_steps_long_tmpdir_setup,suite_ms,1,phase9,10.0,13.4405,34.4,13.5,,pass
+L2A,CONTROL,ctest,native/test_steps_long_tmpdir,suite_ms,1,phase9,6920.0,7186.35,3.85,8651.0,,pass
+L1B/L2C,APPA,ctest,dsp/appa,suite_ms,1,phase3,0.0,6.55421,,1.0,,resolution
+L1A,DSP,ctest,dsp/channel,suite_ms,1,phase3,50.0,120.759,141.52,63.5,,review
+L1B,APPC,ctest,dsp/appc_quick,suite_ms,1,phase3,29120.0,47691.4,63.78,36401.0,,review
+L1B/L2C,APPA,ctest,dsp/appa_tx,suite_ms,1,phase3,4260.0,4942.650000000001,16.02,5326.0,,pass
+L1B,110A,ctest,dsp/m110a_check,suite_ms,1,phase3,2350.0,9859.28,319.54,2938.5,,review
+L1B,110A,ctest,dsp/payload,suite_ms,1,phase3,78.9097,108.878,37.98,99.637125,,review
+L1B,110D,ctest,bM/test_appd_preamble,suite_ms,1,phase3,0.0,2.81693,,1.0,,resolution
+L1B,110A,ctest,bM/test_modem_tx,suite_ms,1,phase3,2590.0,4906.780000000001,89.45,3238.5,,review
+L1B/L2C,APPA,ctest,bM/test_appa_proto,suite_ms,1,phase3,0.0,5.939439999999999,,1.0,,resolution
+L1B,ALEPHY,ctest,bG/ale_stage1,suite_ms,1,phase3,450.0,709.7710000000001,57.73,563.5,,review
+L2B,LINK,ctest,bG/ale_aqc_address,suite_ms,1,phase3,0.0,4.3006,,1.0,,resolution
+L1B,ALEPHY,ctest,bG/ale_aqc_audio,suite_ms,1,phase3,1530.0,2576.01,68.37,1913.5,,review
+L2B,LINK,ctest,bG/ale_aqc_handshake,suite_ms,1,phase3,19840.0,35215.4,77.5,24801.0,,review
+L2B,LQA,ctest,bG/ale_lqa_poll,suite_ms,1,phase3,4090.0,7804.22,90.81,5113.5,,review
+L2B,LINK,ctest,bG/ale_collective,suite_ms,1,phase3,8650.0,17606.0,103.54,10813.5,,review
+L2B,LQA,ctest,bG/ale_signal_sinad_whole-signal,suite_ms,1,phase3,150.0,440.416,193.61,188.5,,review
+L2B,LQA,ctest,bG/ale_signal_sinad_lower-clamp,suite_ms,1,phase3,0.0,6.94588,,1.0,,resolution
+L2B,LQA,ctest,bG/ale_signal_sinad_upper-clamp,suite_ms,1,phase3,160.0,295.506,84.69,201.0,,review
+L2B,LQA,ctest,bG/ale_signal_sinad_invalid,suite_ms,1,phase3,150.0,347.38599999999997,131.59,188.5,,review
+L2B,LQA,ctest,bG/ale_signal_sinad_scanning-sound,suite_ms,1,phase3,150.0,411.46500000000003,174.31,188.5,,review
+L2C/L3,SIS,ctest,bG/sis,suite_ms,1,phase3,0.0,6.19884,,1.0,,resolution
+L2C,ARQ,ctest,bG/dts,suite_ms,1,phase3,10.0,42.0875,320.88,13.5,,review
+L1B,3G,ctest,bG/ale3g_pipe,suite_ms,1,phase3,580.0,1140.75,96.68,726.0,,review
+L2C/L3,SIS,ctest,bG/python_sis,suite_ms,1,phase3,20270.0,22074.0,8.9,25338.5,,pass
+L2B,LQA,ctest,bG/python_lqa_days,suite_ms,1,phase3,550.0,1733.33,215.15,688.5,,review
+L2C,ARQ,ctest,bG/python_s5066_node,suite_ms,1,phase3,3500.0,3427.92,-2.06,4376.0,,pass
+L0,RADIO,ctest,build/rtl_sim,suite_ms,1,phase4,5290.0,4425.3099999999995,-16.35,6613.5,,pass
+L1A/L2A,CAP,ctest,build/recorder,suite_ms,1,phase4,10.0,6.10646,-38.94,13.5,,pass
+L0,RADIO,ctest,build/cat_sideband,suite_ms,1,phase4,210.0,133.346,-36.5,263.5,,pass
+L0/L1A,CLOCK,ctest,build/cat_clock,suite_ms,1,phase4,0.0,2.72515,,1.0,,resolution
+L2A,CONTROL,ctest,build/control_socket,suite_ms,1,phase4,5440.0,5424.71,-0.28,6801.0,,pass
+L1A/L2A,ENGINE,ctest,build/decode_route,suite_ms,1,phase4,10900.0,11696.5,7.31,13626.0,,pass
+L2A,SCAN,ctest,build/retune_recovery,suite_ms,1,phase4,8670.0,8565.609999999999,-1.2,10838.5,,pass
+L2A,SCAN,ctest,build/ale_scan_source,suite_ms,1,phase4,710.0,770.798,8.56,888.5,,pass
+L2A,SCAN,ctest,build/scanner_lag,suite_ms,1,phase4,25720.0,25347.0,-1.45,32151.0,,pass
+L2A,CONTROL,ctest,build/schedule,suite_ms,1,phase4,110.0,101.38600000000001,-7.83,138.5,,pass
+L2A,CONTROL,browser,no controller blocks a protected send before confirmation or queue mutation,elapsed_ms,1,phase9,2012,870,-56.76,2516.0,,pass
+UI/L7,UI,browser,"T1: the round trip both ways, both stations driven by Playwright",elapsed_ms,1,phase9,66981,68180,1.79,83727.25,,pass
+L0/L2A,KEY,browser,T1: a kiosk standing grant names its service until EMCON revokes it,elapsed_ms,1,phase9,9281,7878,-15.12,11602.25,,pass
+L3,NET,browser,T1: standing routing delivers a message from B through A to C over the simulated air,elapsed_ms,1,phase9,106965,128910,20.52,133707.25,,pass
+L4,PARTS,browser,protected traffic on simulated radios,elapsed_ms,1,phase9,84756,95882,13.13,105946.0,,pass
+UI/L7,UI,walk,leg 1: both stations up,elapsed_ms,1,phase9,866,558,-35.57,1083.5,,pass
+UI/L7,UI,walk,leg 1: each station in the other's book,elapsed_ms,1,phase9,13,12,-7.69,17.25,,pass
+UI/L7,UI,walk,leg 1: A sends to B,elapsed_ms,1,phase9,2503,2349,-6.15,3129.75,,pass
+UI/L7,UI,walk,leg 1: A's outbox follows the core,elapsed_ms,1,phase9,11171,11738,5.08,13964.75,,pass
+UI/L7,UI,walk,leg 1: B's inbox shows it,elapsed_ms,1,phase9,161,694,331.06,202.25,,review
+UI/L7,UI,walk,leg 1: B opens it (MSG-VIEW),elapsed_ms,1,phase9,248,206,-16.94,311.0,,pass
+UI/L7,UI,walk,"leg 1: MSG-VIEW shows how it was heard, as get gives it",elapsed_ms,1,phase9,149,254,70.47,187.25,,review
+UI/L7,UI,walk,leg 1: B sends the receipt,elapsed_ms,1,phase9,6004,5848,-2.6,7506.0,,pass
+UI/L7,UI,walk,leg 1: B's core has the receipt out,elapsed_ms,1,phase9,7547,7780,3.09,9434.75,,pass
+UI/L7,UI,walk,leg 1: A's outbox shows the receipt,elapsed_ms,1,phase9,615,413,-32.85,769.75,,pass
+UI/L7,UI,walk,leg 2: both stations up,elapsed_ms,1,phase9,233,77,-66.95,292.25,,pass
+UI/L7,UI,walk,leg 2: each station in the other's book,elapsed_ms,1,phase9,0,0,,1.0,,resolution
+UI/L7,UI,walk,leg 2: A sends to B,elapsed_ms,1,phase9,3950,3916,-0.86,4938.5,,pass
+UI/L7,UI,walk,leg 2: A's outbox follows the core,elapsed_ms,1,phase9,15940,15370,-3.58,19926.0,,pass
+UI/L7,UI,walk,leg 2: B's inbox shows it,elapsed_ms,1,phase9,264,418,58.33,331.0,,review
+UI/L7,UI,walk,leg 2: B opens it (MSG-VIEW),elapsed_ms,1,phase9,227,178,-21.59,284.75,,pass
+UI/L7,UI,walk,"leg 2: MSG-VIEW shows how it was heard, as get gives it",elapsed_ms,1,phase9,399,246,-38.35,499.75,,pass
+UI/L7,UI,walk,leg 2: B sends the receipt,elapsed_ms,1,phase9,5506,6174,12.13,6883.5,,pass
+UI/L7,UI,walk,leg 2: B's core has the receipt out,elapsed_ms,1,phase9,7695,8517,10.68,9619.75,,pass
+UI/L7,UI,walk,leg 2: A's outbox shows the receipt,elapsed_ms,1,phase9,316,710,124.68,396.0,,review
+L2B,RLSU,suite,rlsu,suite_ms,1,phase3,1416,1354.0,-4.38,1771.0,,pass
+L6/L7,VOICE,codec,codec2-700c,encode_ms,5,phase10,53.21543,57.567558,8.18,67.519287,,pass
+L6/L7,VOICE,codec,codec2-700c,decode_ms,5,phase10,19.089763,22.919276,20.06,24.862204,,pass
+L6/L7,VOICE,codec,codec2-1200,encode_ms,5,phase10,45.898871,45.365229,-1.16,58.373589,,pass
+L6/L7,VOICE,codec,codec2-1200,decode_ms,5,phase10,29.127343,27.43948,-5.79,37.409179,,pass
+L0/L2A,HEAD,suite,radio_head,suite_ms,1,phase4,85546,84818.0,-0.85,106933.5,,pass
+L7,CHAT,app,chat,median_ms,25,phase10,8.970953,7.027949,-21.66,12.213691,,pass
+L7,CHAT,app,chat,p95_ms,25,phase10,15.985486,11.733062,-26.6,20.981858,,pass
+L6/L7,BUNDLE,app,bundle_make,median_ms,25,phase10,2.08212,1.84865,-11.21,3.60265,,pass
+L6/L7,BUNDLE,app,bundle_make,p95_ms,25,phase10,4.052178,2.468826,-39.07,6.065222,,pass
+L7,FORMS,app,form_list,median_ms,25,phase10,0.965295,0.882984,-8.53,2.206619,,pass
+L7,FORMS,app,form_list,p95_ms,25,phase10,1.642415,1.357575,-17.34,3.053019,,pass
+L7,BBS,app,bbs_get,median_ms,25,phase10,0.41304,0.362295,-12.29,1.5163,,pass
+L7,BBS,app,bbs_get,p95_ms,25,phase10,0.792821,0.68714,-13.33,1.991026,,pass
+L5,SESSION,app,activity_counters,median_ms,25,phase10,0.838729,0.789336,-5.89,2.048411,,pass
+L5,SESSION,app,activity_counters,p95_ms,25,phase10,1.145722,1.346509,17.52,2.432152,,pass
+L7,FILE,app,file-1,median_ms,25,phase10,9.144314,8.272066,-9.54,12.430392,,pass
+L7,FILE,app,file-1,p95_ms,25,phase10,17.820181,13.944838,-21.75,23.275226,,pass
+L7,FILE,app,file-64,median_ms,25,phase10,9.371715,8.437941,-9.96,12.714644,,pass
+L7,FILE,app,file-64,p95_ms,25,phase10,19.412027,11.603025,-40.23,25.265034,,pass
+L7,FILE,app,file-512,median_ms,25,phase10,10.751622,9.052113,-15.81,14.439527,,pass
+L7,FILE,app,file-512,p95_ms,25,phase10,16.83772,15.471448,-8.11,22.04715,,pass
+L7,FILE,app,file-1024,median_ms,25,phase10,13.794321,9.295607,-32.61,18.242901,,pass
+L7,FILE,app,file-1024,p95_ms,25,phase10,19.897068,13.642366,-31.44,25.871335,,pass

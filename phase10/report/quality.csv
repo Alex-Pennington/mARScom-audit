@@ -1,0 +1,7 @@
+layer,group,mode,trials,observed,metric,errors,error_metric
+L1B,ALEPHY,-4 dB,480,478,found words,0,false words
+L1B,ALEPHY,-6 dB,480,462,found words,0,false words
+L1B,ALEPHY,-7 dB,480,331,found words,0,false words
+L1B,ALEPHY,-8 dB,480,100,found words,0,false words
+L1B/L2C,SIM,loss-0,3,0,retransmits,0,lost frames
+L1B/L2C,SIM,loss-10,3,3,retransmits,3,lost frames

@@ -1,0 +1,411 @@
+table,entry,group,layer,evidence,checks,fail,review,resolution,scenarios,question
+groups,RADIO,RADIO,L0,group context,3,0,1,0,ctest,"CAT round trip, readback mismatch and lost input by driver"
+groups,HEAD,HEAD,L0/L2A,group context,1,0,0,0,suite,Head command to audio delay and interlock outcomes
+groups,KEY,KEY,L0/L2A,group context,1,0,0,0,browser,"Grant, key, audio onset and release intervals including refusals"
+groups,TUNER,TUNER,L0,group context,1,0,0,0,ctest,"Tune completion, bypass rate and timeout per hardware profile"
+groups,CLOCK,CLOCK,L0/L1A,group context,1,0,0,1,ctest,"Offset, drift, uncertainty and unavailable clock fraction"
+groups,DSP,DSP,L1A,group context,2,0,1,0,channel ctest,"CPU per audio second, sample loss and group delay per stream"
+groups,CAP,CAP,L1A/L2A,group context,7,0,5,0,ctest,"Missing samples, backlog, persistence and decode lag"
+groups,ENGINE,ENGINE,L1A/L2A,group context,1,0,0,0,ctest,"Front end lag, resume losses and backfill duration"
+groups,ALEPHY,ALEPHY,L1B,group context,2,0,2,0,ctest,Word detection and false alarms per noise hour
+groups,3G,3G,L1B,group context,1,0,1,0,ctest,"Detection, typing, CRC and latency per burst type"
+groups,110A,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+groups,APPC,APPC,L1B,group context,32,0,23,0,ctest decode,False acceptance and exact frames by rate and held-out set
+groups,110D,110D,L1B,group context,56,0,19,1,ctest decode,Clean and impaired frame error rates by WID and interleave
+groups,VOICE,VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+groups,SCAN,SCAN,L2A,group context,6,0,0,0,ctest scanner,"Dwell, retune delay, missed calls and scan load"
+groups,CONTROL,CONTROL,L2A,group context,10,0,1,0,browser ctest,"Claim queue, contention, rejection and release by service"
+groups,LINK,LINK,L2B,group context,7,0,2,1,ctest,"Setup time, success per attempted call and holding time"
+groups,RLSU,RLSU,L2B,group context,1,0,0,0,suite,Fixed-channel RLSU setup time and retry reasons
+groups,LQA,LQA,L2B,group context,7,0,6,1,ctest,Quality estimate age and calibration against subsequent outcomes
+groups,ARQ,ARQ,L2C,group context,9,0,1,0,arq ctest transfer,"CAS setup, useful bytes per second, retransmits and expiry"
+groups,APPA,APPA,L1B/L2C,group context,5,0,1,2,ctest,"Data socket delay, resets and block errors"
+groups,SIS,SIS,L2C/L3,group context,5,0,0,1,ctest sis_ack,"Bind, request, local send, remote confirm, rejection and unknown totals"
+groups,SIM,SIM,L1B/L2C,gap,0,0,0,0,,"Seed and realized loss, fade and turnaround versus requested"
+groups,ADAPTER,ADAPTER,L2C/L3,group context,3,0,0,0,ctest sis_inbox,"Driver dispatch, completion and timeout by backend"
+groups,NET,NET,L3,group context,9,0,3,0,browser ctest,"Route lookup, no-route rate, service rejection and fallback"
+groups,PROP,PROP,L3,gap,0,0,0,0,,Prediction error against time-matched observations
+groups,QUEUE,QUEUE,L4,group context,31,0,1,1,ctest enqueue frame_ack,"Queue age by precedence, attempts, duplicates and receipt delay"
+groups,PARTS,PARTS,L4,group context,2,0,1,0,browser ctest,Completion per original object and repeated part bytes
+groups,SESSION,SESSION,L5,group context,2,0,0,0,app,"Session duration, interruption and recovery by workflow"
+groups,SEC,SEC,L6,group context,6,0,1,0,ctest,Transform duration and refusal classes without keys or content
+groups,FORMAT,FORMAT,L6,group context,2,0,0,0,ctest,"Parse errors, byte expansion and CPU per format"
+groups,MSG,MSG,L7,group context,20,0,2,0,ctest inbox,"Compose to durable inbox, invalid and duplicate deliveries"
+groups,FILE,FILE,L7,group context,8,0,0,0,app,Verified bytes per second and successful reassemblies
+groups,CHAT,CHAT,L7,group context,2,0,0,0,app,Line delivery and receipt time by conversation
+groups,BBS,BBS,L7,group context,5,0,0,0,app ctest,"Accepted, forwarded and expired items per route"
+groups,FORMS,FORMS,L7,group context,3,0,0,0,app ctest,Validation and submission time by template family
+groups,GUIDE,GUIDE,L7,group context,3,0,0,0,ctest,Lookup time and isolation of training from real traffic
+groups,LOG,LOG,L7,group context,1,0,0,0,ctest,Report time by history size and missing records
+groups,CP,CP,L7,gap,0,0,0,0,,Legacy interoperability and message turnaround separately
+groups,MAP,MAP,L7,gap,0,0,0,0,,Roster sync and rendering time separately
+groups,DB,DB,Shared storage,group context,2,0,0,0,ctest,"Transaction wait, commit time and contention"
+groups,API,API,API/L7,group context,4,0,0,0,ctest status,"Command latency, errors and reply contract coverage"
+groups,UI,UI,UI/L7,group context,21,0,4,1,browser walk,"Input to rendered result, reconnects and stale state"
+groups,RUNTIME,RUNTIME,Management,group context,5,0,2,0,ctest,"Cold start, configuration rejection and recovery"
+groups,OPS,OPS,Management,gap,0,0,0,0,,"Deploy time, version consistency and rollback"
+groups,HARNESS,HARNESS,Cross-layer,group context,3,0,1,0,ctest,"Skip reasons, fixture identity and repeatability"
+groups,AUDIT,AUDIT,Cross-layer,gap,0,0,0,0,,"Overhead, completeness, dropped events and clock alignment"
+groups,BUNDLE,BUNDLE,L6/L7,group context,2,0,0,0,app,"Startup data import, validation and refusal rates"
+modules,G / 110A / import,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modules,G / 110A / station,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modules,G / 110D / import,110D,L1B,group context,56,0,19,1,ctest decode,Clean and impaired frame error rates by WID and interleave
+modules,G / 110D / station,110D,L1B,group context,56,0,19,1,ctest decode,Clean and impaired frame error rates by WID and interleave
+modules,G / 3G / station,3G,L1B,group context,1,0,1,0,ctest,"Detection, typing, CRC and latency per burst type"
+modules,G / ALEPHY / import,ALEPHY,L1B,group context,2,0,2,0,ctest,Word detection and false alarms per noise hour
+modules,G / ALEPHY / station,ALEPHY,L1B,group context,2,0,2,0,ctest,Word detection and false alarms per noise hour
+modules,G / APPA / import,APPA,L1B/L2C,group context,3,0,0,2,ctest,"Data socket delay, resets and block errors"
+modules,G / APPA / station,APPA,L1B/L2C,group context,3,0,0,2,ctest,"Data socket delay, resets and block errors"
+modules,G / APPC / import,APPC,L1B,group context,32,0,23,0,ctest decode,False acceptance and exact frames by rate and held-out set
+modules,G / ARQ / station,ARQ,L2C,group context,9,0,1,0,arq ctest transfer,"CAS setup, useful bytes per second, retransmits and expiry"
+modules,G / AUDIT / station,AUDIT,Cross-layer,gap,0,0,0,0,,"Overhead, completeness, dropped events and clock alignment"
+modules,G / CAP / station,CAP,L1A/L2A,group context,1,0,0,0,ctest,"Missing samples, backlog, persistence and decode lag"
+modules,G / CLOCK / station,CLOCK,L0/L1A,group context,1,0,0,1,ctest,"Offset, drift, uncertainty and unavailable clock fraction"
+modules,G / CONTROL / station,CONTROL,L2A,group context,3,0,0,0,browser ctest,"Claim queue, contention, rejection and release by service"
+modules,G / DSP / import,DSP,L1A,group context,2,0,1,0,channel ctest,"CPU per audio second, sample loss and group delay per stream"
+modules,G / DSP / station,DSP,L1A,group context,2,0,1,0,channel ctest,"CPU per audio second, sample loss and group delay per stream"
+modules,G / ENGINE / station,ENGINE,L1A/L2A,group context,1,0,0,0,ctest,"Front end lag, resume losses and backfill duration"
+modules,G / HARNESS / import,HARNESS,Cross-layer,gap,0,0,0,0,,"Skip reasons, fixture identity and repeatability"
+modules,G / HARNESS / station,HARNESS,Cross-layer,gap,0,0,0,0,,"Skip reasons, fixture identity and repeatability"
+modules,G / HARNESS / upstream,HARNESS,Cross-layer,gap,0,0,0,0,,"Skip reasons, fixture identity and repeatability"
+modules,G / HEAD / station,HEAD,L0/L2A,group context,1,0,0,0,suite,Head command to audio delay and interlock outcomes
+modules,G / KEY / station,KEY,L0/L2A,group context,1,0,0,0,browser,"Grant, key, audio onset and release intervals including refusals"
+modules,G / LINK / station,LINK,L2B,group context,3,0,2,1,ctest,"Setup time, success per attempted call and holding time"
+modules,G / LQA / import,LQA,L2B,group context,7,0,6,1,ctest,Quality estimate age and calibration against subsequent outcomes
+modules,G / LQA / station,LQA,L2B,group context,7,0,6,1,ctest,Quality estimate age and calibration against subsequent outcomes
+modules,G / OPS / station,OPS,Management,gap,0,0,0,0,,"Deploy time, version consistency and rollback"
+modules,G / RADIO / station,RADIO,L0,group context,2,0,0,0,ctest,"CAT round trip, readback mismatch and lost input by driver"
+modules,G / RLSU / station,RLSU,L2B,group context,1,0,0,0,suite,Fixed-channel RLSU setup time and retry reasons
+modules,G / SCAN / station,SCAN,L2A,group context,6,0,0,0,ctest scanner,"Dwell, retune delay, missed calls and scan load"
+modules,G / SIM / import,SIM,L1B/L2C,gap,0,0,0,0,,"Seed and realized loss, fade and turnaround versus requested"
+modules,G / SIM / station,SIM,L1B/L2C,gap,0,0,0,0,,"Seed and realized loss, fade and turnaround versus requested"
+modules,G / SIS / station,SIS,L2C/L3,group context,2,0,0,1,ctest,"Bind, request, local send, remote confirm, rejection and unknown totals"
+modules,G / TUNER / station,TUNER,L0,gap,0,0,0,0,,"Tune completion, bypass rate and timeout per hardware profile"
+modules,G / UI / station,UI,UI/L7,group context,21,0,4,1,browser walk,"Input to rendered result, reconnects and stale state"
+modules,G / VOICE / import,VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modules,G / VOICE / station,VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modules,G / VOICE / upstream,VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modules,P / ADAPTER / legacy,ADAPTER,L2C/L3,gap,0,0,0,0,,"Driver dispatch, completion and timeout by backend"
+modules,P / ADAPTER / station,ADAPTER,L2C/L3,group context,3,0,0,0,ctest sis_inbox,"Driver dispatch, completion and timeout by backend"
+modules,P / API / station,API,API/L7,group context,4,0,0,0,ctest status,"Command latency, errors and reply contract coverage"
+modules,P / APPA / station,APPA,L1B/L2C,group context,2,0,1,0,ctest,"Data socket delay, resets and block errors"
+modules,P / BBS / station,BBS,L7,group context,5,0,0,0,app ctest,"Accepted, forwarded and expired items per route"
+modules,P / BUNDLE / station,BUNDLE,L6/L7,group context,2,0,0,0,app,"Startup data import, validation and refusal rates"
+modules,P / CAP / station,CAP,L1A/L2A,group context,6,0,5,0,ctest,"Missing samples, backlog, persistence and decode lag"
+modules,P / CONTROL / station,CONTROL,L2A,group context,7,0,1,0,ctest,"Claim queue, contention, rejection and release by service"
+modules,P / CP / legacy,CP,L7,gap,0,0,0,0,,Legacy interoperability and message turnaround separately
+modules,P / DB / station,DB,Shared storage,group context,2,0,0,0,ctest,"Transaction wait, commit time and contention"
+modules,P / FILE / station,FILE,L7,group context,8,0,0,0,app,Verified bytes per second and successful reassemblies
+modules,P / FORMAT / legacy,FORMAT,L6,gap,0,0,0,0,,"Parse errors, byte expansion and CPU per format"
+modules,P / FORMAT / station,FORMAT,L6,group context,2,0,0,0,ctest,"Parse errors, byte expansion and CPU per format"
+modules,P / FORMS / station,FORMS,L7,group context,3,0,0,0,app ctest,Validation and submission time by template family
+modules,P / GUIDE / station,GUIDE,L7,group context,3,0,0,0,ctest,Lookup time and isolation of training from real traffic
+modules,P / HARNESS / station,HARNESS,Cross-layer,group context,3,0,1,0,ctest,"Skip reasons, fixture identity and repeatability"
+modules,P / HEAD / station,HEAD,L0/L2A,gap,0,0,0,0,,Head command to audio delay and interlock outcomes
+modules,P / LINK / station,LINK,L2B,group context,4,0,0,0,ctest,"Setup time, success per attempted call and holding time"
+modules,P / LOG / station,LOG,L7,group context,1,0,0,0,ctest,Report time by history size and missing records
+modules,P / MAP / legacy,MAP,L7,gap,0,0,0,0,,Roster sync and rendering time separately
+modules,P / MSG / station,MSG,L7,group context,20,0,2,0,ctest inbox,"Compose to durable inbox, invalid and duplicate deliveries"
+modules,P / NET / station,NET,L3,group context,8,0,3,0,ctest,"Route lookup, no-route rate, service rejection and fallback"
+modules,P / OPS / station,OPS,Management,gap,0,0,0,0,,"Deploy time, version consistency and rollback"
+modules,P / PARTS / station,PARTS,L4,group context,1,0,1,0,ctest,Completion per original object and repeated part bytes
+modules,P / PROP / legacy,PROP,L3,gap,0,0,0,0,,Prediction error against time-matched observations
+modules,P / QUEUE / legacy,QUEUE,L4,gap,0,0,0,0,,"Queue age by precedence, attempts, duplicates and receipt delay"
+modules,P / QUEUE / station,QUEUE,L4,group context,31,0,1,1,ctest enqueue frame_ack,"Queue age by precedence, attempts, duplicates and receipt delay"
+modules,P / RADIO / station,RADIO,L0,group context,1,0,1,0,ctest,"CAT round trip, readback mismatch and lost input by driver"
+modules,P / RUNTIME / station,RUNTIME,Management,group context,5,0,2,0,ctest,"Cold start, configuration rejection and recovery"
+modules,P / SEC / station,SEC,L6,group context,6,0,1,0,ctest,Transform duration and refusal classes without keys or content
+modules,P / SIS / station,SIS,L2C/L3,group context,3,0,0,0,ctest sis_ack,"Bind, request, local send, remote confirm, rejection and unknown totals"
+modules,P / TUNER / station,TUNER,L0,group context,1,0,0,0,ctest,"Tune completion, bypass rate and timeout per hardware profile"
+modes,110D >3 kHz / A>B,110D,L1B,gap,0,0,0,0,,Clean and impaired frame error rates by WID and interleave
+modes,110D >3 kHz / B>A,110D,L1B,gap,0,0,0,0,,Clean and impaired frame error rates by WID and interleave
+modes,1200L / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,1200L / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,1200L / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,1200S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,1200S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,1200S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150L / A>B,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150L / B>A,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150L / self,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,150S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400L / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400L / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400L / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,2400S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300L / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300L / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300L / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300S / A>B,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300S / B>A,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,300S / self,110A,L1B,offline decoder only,1,0,0,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,4800S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,4800S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,4800S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600L / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600L / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600L / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,600S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75L / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75L / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75L / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75S / A>B,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75S / B>A,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,75S / self,110A,L1B,offline decoder only,1,0,1,0,decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+modes,ARQ 1200L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 1200L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 1200S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 1200S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 150L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 150L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 150S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 150S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 2400L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 2400L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 2400S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 2400S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 300L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 300L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 300S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 300S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 600L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 600L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 600S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 600S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 75L / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 75L / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 75S / A>B,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,ARQ 75S / B>A,ARQ,L2C,gap,0,0,0,0,,"CAS setup, useful bytes per second, retransmits and expiry"
+modes,C12800US / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C12800US / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200L / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200L / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200M / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200M / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200S / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200S / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200US / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200US / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200VL / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200VL / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200VS / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C3200VS / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800L / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800L / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800M / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800M / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800S / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800S / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800US / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800US / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800VL / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800VL / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800VS / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C4800VS / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400L / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400L / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400M / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400M / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400S / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400S / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400US / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400US / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400VL / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400VL / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400VS / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C6400VS / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000L / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000L / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000M / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000M / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000S / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000S / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000US / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000US / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000VL / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000VL / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000VS / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C8000VS / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600L / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600L / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600M / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600M / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600S / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600S / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600US / A>B,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600US / B>A,APPC,L1B,offline decoder only,1,0,0,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600VL / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600VL / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600VS / A>B,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,C9600VS / B>A,APPC,L1B,offline decoder only,1,0,1,0,decode,False acceptance and exact frames by rate and held-out set
+modes,D0L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0L BW3kHz / self,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D0S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D10U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D11U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D12U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D13U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D1U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D2U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D3U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D4U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D5U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D6U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D7U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D8U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,1,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9L BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9L BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9M BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9M BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9S BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9S BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9U BW3kHz / A>B,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,D9U BW3kHz / B>A,110D,L1B,offline decoder only,1,0,0,0,decode,Clean and impaired frame error rates by WID and interleave
+modes,ale / A>B,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,ale / B>A,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,ale_follow_on / A>B,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,ale_follow_on / B>A,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,aqc-ale / A>B,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,aqc-ale / B>A,LINK,L2B,gap,0,0,0,0,,"Setup time, success per attempted call and holding time"
+modes,codec2-1200 / A>B,VOICE,L6/L7,local codec only,2,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modes,codec2-1200 / B>A,VOICE,L6/L7,local codec only,2,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modes,codec2-700c / A>B,VOICE,L6/L7,local codec only,2,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modes,codec2-700c / B>A,VOICE,L6/L7,local codec only,2,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-1200 / A>B,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-1200 / B>A,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-2400 / A>B,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-2400 / B>A,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-600 / A>B,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,melpe-600 / B>A,VOICE,L6/L7,gap,0,0,0,0,,"Codec delay, lost frames and speech continuity by profile"
+modes,rlsu / A>B,RLSU,L2B,offline suite only,1,0,0,0,suite,Fixed-channel RLSU setup time and retry reasons
+modes,rlsu / B>A,RLSU,L2B,offline suite only,1,0,0,0,suite,Fixed-channel RLSU setup time and retry reasons
+profiles,"SDRplay, RTL-SDR, CAT audio, replay",RADIO,L0,group context,3,0,1,0,ctest,"CAT round trip, readback mismatch and lost input by driver"
+profiles,Local or split scan and decode,ENGINE,L1A/L2A,group context,1,0,0,0,ctest,"Front end lag, resume losses and backfill duration"
+profiles,"Scan, hold, record, trim",SCAN,L2A,group context,6,0,0,0,ctest scanner,"Dwell, retune delay, missed calls and scan load"
+profiles,2G hard and soft decision,ALEPHY,L1B,group context,2,0,2,0,ctest,Word detection and false alarms per noise hour
+profiles,"Individual, collective, AQC, LQA poll and follow-on",LINK,L2B,group context,7,0,2,1,ctest,"Setup time, success per attempted call and holding time"
+profiles,"3G detect, decode and generate",3G,L1B,group context,1,0,1,0,ctest,"Detection, typing, CRC and latency per burst type"
+profiles,3G fixed-channel RLSU,RLSU,L2B,group context,1,0,0,0,suite,Fixed-channel RLSU setup time and retry reasons
+profiles,Standard 110A,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+profiles,STANAG 4415 conditions,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+profiles,600H and 1200H,110A,L1B,group context,16,0,14,0,ctest decode,"Bit and frame errors, acquisition time and CPU by rate and interleave"
+profiles,"600V, 1200V and 2400V",VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+profiles,110B Appendix C,APPC,L1B,group context,32,0,23,0,ctest decode,False acceptance and exact frames by rate and held-out set
+profiles,110D Appendix D,110D,L1B,group context,56,0,19,1,ctest decode,Clean and impaired frame error rates by WID and interleave
+profiles,Codec2 700C and 1200,VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+profiles,"MELPe 600, 1200, 2400",VOICE,L6/L7,group context,4,0,0,0,codec,"Codec delay, lost frames and speech continuity by profile"
+profiles,Operator and automatic,CONTROL,L2A,group context,10,0,1,0,browser ctest,"Claim queue, contention, rejection and release by service"
+profiles,"EMCON, manual approval, standing grants",KEY,L0/L2A,group context,1,0,0,0,browser,"Grant, key, audio onset and release intervals including refusals"
+profiles,Selective repeat or non-ARQ,ARQ,L2C,group context,9,0,1,0,arq ctest transfer,"CAS setup, useful bytes per second, retransmits and expiry"
+profiles,Standalone 5066,SIS,L2C/L3,group context,5,0,0,1,ctest sis_ack,"Bind, request, local send, remote confirm, rejection and unknown totals"
+profiles,Controller SIS,SIS,L2C/L3,group context,5,0,0,1,ctest sis_ack,"Bind, request, local send, remote confirm, rejection and unknown totals"
+profiles,Direct Appendix A,APPA,L1B/L2C,group context,5,0,1,2,ctest,"Data socket delay, resets and block errors"
+profiles,File and loopback,ADAPTER,L2C/L3,group context,3,0,0,0,ctest sis_inbox,"Driver dispatch, completion and timeout by backend"
+profiles,"Unicast, broadcast, relay and service routing",NET,L3,group context,9,0,3,0,browser ctest,"Route lookup, no-route rate, service rejection and fallback"
+profiles,"Z, O, P and R",QUEUE,L4,group context,31,0,1,1,ctest enqueue frame_ack,"Queue age by precedence, attempts, duplicates and receipt delay"
+profiles,"ACK, QSL, retry and requeue",QUEUE,L4,group context,31,0,1,1,ctest enqueue frame_ack,"Queue age by precedence, attempts, duplicates and receipt delay"
+profiles,Numbered parts and requests,PARTS,L4,group context,2,0,1,0,browser ctest,Completion per original object and repeated part bytes
+profiles,Nets and check-ins,SESSION,L5,group context,2,0,0,0,app,"Session duration, interruption and recovery by workflow"
+profiles,"ACP 126, ACP 127, ACP 201",FORMAT,L6,group context,2,0,0,0,ctest,"Parse errors, byte expansion and CPU per format"
+profiles,"Plain, codress, signatures and cipher slot",SEC,L6,group context,6,0,1,0,ctest,Transform duration and refusal classes without keys or content
+profiles,"Compose, receive and inbox",MSG,L7,group context,20,0,2,0,ctest inbox,"Compose to durable inbox, invalid and duplicate deliveries"
+profiles,Plain and framed chat,CHAT,L7,group context,2,0,0,0,app,Line delivery and receipt time by conversation
+profiles,File transfer,FILE,L7,group context,8,0,0,0,app,Verified bytes per second and successful reassemblies
+profiles,BBS and forwarding,BBS,L7,group context,5,0,0,0,app ctest,"Accepted, forwarded and expired items per route"
+profiles,Templates and submissions,FORMS,L7,group context,3,0,0,0,app ctest,Validation and submission time by template family
+profiles,Real and training,GUIDE,L7,group context,3,0,0,0,ctest,Lookup time and isolation of training from real traffic
+profiles,"Stub, real core and roundtrip",UI,UI/L7,group context,21,0,4,1,browser walk,"Input to rendered result, reconnects and stale state"
