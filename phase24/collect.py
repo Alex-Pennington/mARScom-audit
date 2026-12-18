@@ -58,11 +58,18 @@ def batch(root, number):
             pairs.phoenix(root,None,False,record,25)
         log.seek(0)
         for line in log:
-            if line.startswith('API24 '):
-                port,entered,ready,done,delay = map(int,line.split()[1:])
+            if line.startswith(('API24 ','API25 ')):
+                port,entered,ready,done,delay,*spans = map(int,line.split()[1:])
                 local,event = pending.pop(0)
                 if local!=port:
                     raise ValueError('client and worker mismatch')
+                if line.startswith('API25 '):
+                    from phase25.stages import STAGES
+                    if len(spans)!=4*len(STAGES) or sum(spans[::4])!=done-ready:
+                        raise ValueError('handler accounting')
+                    event['stages']={key:spans[i*4:i*4+4] for i,key in enumerate(STAGES)}
+                elif spans:
+                    raise ValueError('unexpected counters')
                 event.update(entered=entered,ready=ready,done=done,worker_wait=delay)
                 continue
             if not line.startswith(('MODEM23 ','COMMIT23 ')):
@@ -81,7 +88,7 @@ def batch(root, number):
                     row[field] = round((int(value)-base)/1000)
     for row in rows.values():
         for poll in row['polls']:
-            for k in poll.keys()-{'side'}:
+            for k in poll.keys()-{'side','stages'}:
                 poll[k]=round((poll[k]-(0 if k.endswith('_wait') else row['start']))/1000)
         del row['start'],row['port']
     if pending:
