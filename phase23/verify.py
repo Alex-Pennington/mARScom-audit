@@ -51,7 +51,7 @@ def diagnostic(samples):
                 worst_ack_us=max(samples,key=lambda x:x['frame_ack']))
 
 
-def compare(rows, order=None):
+def compare(rows, order=None, summarize=diagnostic):
     order = order or ['shared' if x=='prior' else 'split' for x in ORDER]*3
     require([r['variant'] for r in rows]==order,'crossover order')
     ids = rows[0]['binaries']
@@ -79,7 +79,7 @@ def compare(rows, order=None):
         for label,func in [('median_ms',statistics.median),('p95_ms',p95)]:
             release['status_'+label]=gate([func(r['status']) for r in group],thresholds[label])
         result[variant] = dict(release=release,throttles=sum(r['throttles'] for r in group),
-                               diagnostic=diagnostic([x for r in group for x in r['samples']]))
+                               diagnostic=summarize([x for r in group for x in r['samples']]))
     return result
 
 
