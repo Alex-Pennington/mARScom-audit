@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -83,7 +83,9 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                     background.insert(-3, slice_tool)
                     if lowest:
                         background[-4:-4]=["nice","-n","19"]
-                p=subprocess.Popen([*background,'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
+                cpu = writer_cpus[i] if writer_cpus is not None else {
+                    "idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1)
+                p=subprocess.Popen([*background,'writer',path,str(cpu)])
                 stack.callback(stop,p)
                 jobs.append(p)
             for _ in range(200):

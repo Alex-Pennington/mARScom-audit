@@ -12,6 +12,7 @@ import pairs
 from phase32.collect import run
 
 order = [None, 2, 2, None] * 8
+follow = [2, 1, 1, 2] * 8
 
 
 def probe(root):
@@ -40,7 +41,7 @@ def probe(root):
     return dict(cpus=sorted(os.sched_getaffinity(0)), calls=calls)
 
 
-def collect(root, apps, launcher, tool):
+def collect(root, apps, launcher, tool, sequence=order):
     def diagnose(prefix, paths, name):
         before = [p.stat().st_size for p in paths]
         result = json.loads(subprocess.check_output([*prefix, __file__, 'probe', root]))
@@ -49,13 +50,17 @@ def collect(root, apps, launcher, tool):
             raise RuntimeError('stalled writer')
         return result
 
-    for cpu in order:
+    for cpu in sequence:
         run(root, apps, launcher, sequence=['idle'], slice_tool=tool, batch_idle=True,
-            lowest=True, foreground_cpu=cpu, diagnose=diagnose)
+            lowest=True, foreground_cpu=cpu, diagnose=diagnose,
+            writer_cpus=(0,0) if cpu==1 else None)
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'probe':
         print(json.dumps(probe(Path(sys.argv[2]))))
     else:
-        collect(*(Path(x).resolve() for x in sys.argv[1:]))
+        sequence = follow if sys.argv[-1]=='--follow' else order
+        if sequence is follow:
+            sys.argv.pop()
+        collect(*(Path(x).resolve() for x in sys.argv[1:]), sequence=sequence)
