@@ -1,0 +1,49 @@
+[
+  {
+    "title": "no controller blocks a protected send before confirmation or queue mutation",
+    "status": "passed",
+    "ms": 1626,
+    "steps": []
+  },
+  {
+    "title": "T1: the round trip both ways, both stations driven by Playwright",
+    "status": "passed",
+    "ms": 57619,
+    "steps": []
+  },
+  {
+    "title": "T1: a kiosk standing grant names its service until EMCON revokes it",
+    "status": "passed",
+    "ms": 7230,
+    "steps": []
+  },
+  {
+    "title": "T1: standing routing delivers a message from B through A to C over the simulated air",
+    "status": "passed",
+    "ms": 123573,
+    "steps": []
+  },
+  {
+    "title": "protected traffic on simulated radios",
+    "status": "passed",
+    "ms": 88919,
+    "steps": [
+      {
+        "title": "Release held tape part",
+        "duration": 11364
+      },
+      {
+        "title": "Request the part and resend by request ID",
+        "duration": 34020
+      },
+      {
+        "title": "Send again from inbox",
+        "duration": 17242
+      },
+      {
+        "title": "Submit CARD_SEND",
+        "duration": 21498
+      }
+    ]
+  }
+]
