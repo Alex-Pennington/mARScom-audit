@@ -1,0 +1,9 @@
+[
+  {
+    "limit": 20.819561,
+    "metric": "p95_ms",
+    "mode": "ACP127-O",
+    "scenario": "inbox",
+    "value": 21.232701
+  }
+]

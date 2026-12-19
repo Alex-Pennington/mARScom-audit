@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import sys
+from statistics import median
 here=Path(__file__).resolve().parent
 sys.path.insert(0,str(here.parent))
 from phase46.verify import (hosts, lines, release, require, replay_report, analyze,
@@ -18,11 +19,34 @@ def history():
     return failures
 
 
+def crossover(e,digest):
+    prior=here.parent/'phase46/evidence/replay/manifest.json'
+    hashes={'prior':json.loads(prior.read_text())['binaries']['bP/appliance-core'],'candidate':digest}
+    require(len(set(hashes.values()))==2,'same build')
+    rows=lines(e/'paired.jsonl')
+    require(len(rows)==64,'paired size')
+    for i in range(32):
+        builds=['prior','candidate'] if (i+i//4)%2==0 else ['candidate','prior']
+        for row,build in zip(rows[2*i:2*i+2],builds):
+            require(row['probe']['build']==build and row['binary']==hashes[build],'paired order')
+    ab=lines(e/'ab.jsonl')
+    require(len(ab)==8 and all(r[k]['count']==30 and 0<r[k]['median']<=r[k]['p95']<=r[k]['peak']
+                               for r in ab for k in ('small','history')),'lookup benchmark')
+    result={}
+    for build,letter in zip(hashes,'AB'):
+        a,l=release('local',[r for r in rows if r['probe']['build']==build])
+        timings={k:median(r[k]['median'] for r,t in zip(ab,'ABBABAAB') if t==letter)
+                 for k in ('small','history')}
+        result[build]=dict(summary=a,delivery=l,median_ns=timings)
+    return result
+
+
 def main():
     e=here/'evidence'
     digest=json.loads((e/'replay/manifest.json').read_text())['binaries']['bP/appliance-core']
     reports=replay_report(e/'replay',digest,[0,1])
     prior=history()
+    comparison=crossover(e,digest)
     data,detail,ledger,profiles={},{},[],{}
     for h in hosts:
         rows=lines(e/(h+'.jsonl'))
@@ -30,7 +54,7 @@ def main():
         profiles[h]=summary(rows)
         ledger.extend(entries)
         require(h!='local' or rows[0]['binary']==digest,'local release')
-    for name,obj in [("profile",profiles),("prior",prior),('delivery',ledger),('replays',reports),('summary',data),('calls',detail)]:
+    for name,obj in [("comparison",comparison),("profile",profiles),("prior",prior),('delivery',ledger),('replays',reports),('summary',data),('calls',detail)]:
         path=e/(name+'.json')
         payload=json.dumps(obj,indent=2,sort_keys=True,allow_nan=False)+'\n'
         if '--write' in sys.argv:
@@ -46,6 +70,14 @@ def main():
         single=sum(d[k]['slow_calls'] for d in data.values())
         print(k,'batch misses',batch,'status calls above',limit,single)
         failures[k]=batch+single
+    for build,r in comparison.items():
+        a=r['summary']
+        for k in ('control','direct'):
+            batch=misses(a)[k]
+            single=a[k]['slow_calls']
+            print('Paired',build,k,'batch misses',batch,'individual status misses',single)
+            if build=='candidate':
+                failures[k]+=batch+single
     print('Replay reviews',reports)
     failed=bool(reports or failures['direct'])
     print('Individual qualification','FAIL' if failed else 'PASS')
