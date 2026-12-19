@@ -1,0 +1,14 @@
+{
+  "run_id": "8cffe14ea87e471f9e195d29868266e1",
+  "binaries": {
+    "bG/s5066-channel": "1f2953039c76ce0d6e15ed94899548b33d05ce5c7e5281bf901a2220e1c32750",
+    "bG/s5066-node": "365fc0ccbcf53d9a83237ccf221e0d2dbe12c8fc14df2b4b56d7d86fd32358a8",
+    "bP/appliance-core": "d6d19a0675ae2e53ade9ac8cb16b5ac4e56dae00412009fa91d5e609e84924ae"
+  },
+  "cpus": [
+    0,
+    1
+  ],
+  "machine": "x86_64",
+  "samples": "5bbdd64480b8e0ba08e595308abcb469de8d93bf7adbc9092bb54036be08748b"
+}

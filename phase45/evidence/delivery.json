@@ -1,0 +1,26 @@
+[
+  {
+    "batch": 3,
+    "client": "control",
+    "gate": "inbox",
+    "host": "local",
+    "limit_ms": 20.819561,
+    "p95_ms": 21.766233,
+    "peak_writer_ms": 3.16178,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 20
+  },
+  {
+    "batch": 1,
+    "client": "direct",
+    "gate": "priority_P_enqueue",
+    "host": "local",
+    "limit_ms": 11.793427,
+    "p95_ms": 16.208007,
+    "peak_writer_ms": 26.641529,
+    "precedence": "P",
+    "throttles": 0,
+    "trial": 19
+  }
+]
