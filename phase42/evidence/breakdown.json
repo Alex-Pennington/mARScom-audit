@@ -1,0 +1,224 @@
+{
+  "hosted": {
+    "cold": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 64,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 0
+    },
+    "first": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 32,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 0
+    },
+    "later": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 3168,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 0
+    }
+  },
+  "local": {
+    "cold": {
+      "client_wait_over_ms": 1,
+      "column_majority": 0,
+      "count": 64,
+      "handler_largest": 13,
+      "handler_preempted": 6,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 1,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 10,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 3,
+        "unacked": 2
+      },
+      "majority_steps_in_handler": 4,
+      "reset_majority": 0,
+      "slow": 15
+    },
+    "first": {
+      "client_wait_over_ms": 1,
+      "column_majority": 0,
+      "count": 32,
+      "handler_largest": 2,
+      "handler_preempted": 1,
+      "handler_wait_over_ms": 1,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 1,
+        "net": 0,
+        "parts": 0,
+        "receipts": 1,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 1,
+      "reset_majority": 0,
+      "slow": 2
+    },
+    "later": {
+      "client_wait_over_ms": 20,
+      "column_majority": 1,
+      "count": 3168,
+      "handler_largest": 15,
+      "handler_preempted": 19,
+      "handler_wait_over_ms": 2,
+      "lock_majority": 1,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 3,
+        "receipts": 12,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 1,
+        "states": 23,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 4,
+      "reset_majority": 0,
+      "slow": 39
+    }
+  },
+  "repeat": {
+    "cold": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 64,
+      "handler_largest": 1,
+      "handler_preempted": 1,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 1,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 1,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 1
+    },
+    "first": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 32,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 0
+    },
+    "later": {
+      "client_wait_over_ms": 0,
+      "column_majority": 0,
+      "count": 3168,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "lock_majority": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "reset_majority": 0,
+      "slow": 0
+    }
+  }
+}
