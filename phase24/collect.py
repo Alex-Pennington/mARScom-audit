@@ -165,8 +165,8 @@ def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None,launcher
         if name=='compact':
             command = [sys.executable,plan,'--foreground','0','--background','1']
         writer = [*command[:-1],'0,1','--'+name] if name in ('batch','idle') else command
-        if name=='reserve':
-            command=writer=['bash',launcher,plan.parent.parent,'reserve']
+        if name in ('reserve','compact-idle'):
+            command=writer=['bash',launcher,plan.parent.parent,name]
         jobs = []
         with tempfile.TemporaryDirectory() as tmp:
             try:
@@ -199,13 +199,13 @@ def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None,launcher
 if __name__=='__main__':
     if sys.argv[1]=='writer':
         name = sys.argv[2]
-        if os.sched_getaffinity(0) != ({2,3} if name=='split' else {1} if name in ('compact','reserve') else {0,1}):
+        if os.sched_getaffinity(0) != ({2,3} if name=='split' else {1} if name in ('compact','reserve','compact-idle') else {0,1}):
             raise ValueError('writer moved')
-        if name=='idle' and os.sched_getscheduler(0)!=os.SCHED_IDLE:
+        if name in ('idle','compact-idle') and os.sched_getscheduler(0)!=os.SCHED_IDLE:
             raise ValueError('missing idle scheduling')
         if name in ('reserve','batch') and (os.sched_getscheduler(0)!=os.SCHED_BATCH or os.nice(0)<10):
             raise ValueError('missing batch scheduling')
-        cpu = 1 if name in ('compact','reserve') else sorted(os.sched_getaffinity(0))[int(sys.argv[3])]
+        cpu = 1 if name in ('compact','reserve','compact-idle') else sorted(os.sched_getaffinity(0))[int(sys.argv[3])]
         class Counter:
             count = 0
             @property

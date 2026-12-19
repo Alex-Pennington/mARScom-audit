@@ -11,6 +11,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from phase28.collect import pairs,release,run,collect,wait
 
 order=[v for group in permutations(('idle','compact','reserve')) for v in group]
+followup=[v for group in permutations(('idle','compact','compact-idle')) for v in group]
 
 
 def diagnostic(root,number):
@@ -43,5 +44,7 @@ if __name__=='__main__':
         result['progress'].append(progress())
         print(json.dumps(result))
     else:
+        second=sys.argv[-1]=="--followup"
+        if second: sys.argv.pop()
         plan,root,probe,launcher=map(lambda x:Path(x).resolve(),sys.argv[1:])
-        run(plan,root,probe,trial_script=__file__,layouts=order,launcher=launcher)
+        run(plan,root,probe,trial_script=__file__,layouts=followup if second else order,launcher=launcher)
