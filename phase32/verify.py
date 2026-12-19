@@ -31,7 +31,7 @@ def original():
     return cases
 
 
-def validate(b):
+def validate(b, *, batch_idle=False):
     mode=b['variant']
     require(b['cpus']==([0] if mode.startswith('compact') or mode=='split3' else [0,1]),'foreground')
     require(type(b['throttles']) is int and b['throttles']>=0,'throttles')
@@ -46,8 +46,8 @@ def validate(b):
             all(len(x)==2 for x in b['progress']),'writer coverage')
     for i,w in enumerate(b['writers']):
         require(w['cpu']=={'idle':i,'split3':i+1,'split':i+2,'dual3':2,'dual3-idle':2}.get(mode,1) and
-                w['policy']=={'split':0,'split3':0,'compact':0,'reserve':3,'idle':5,'compact-idle':5,'dual3':0,'dual3-idle':5}[mode],'policy')
-        require(mode!='reserve' or w['nice']>=10,'priority')
+                w['policy']=={'split':0,'split3':0,'compact':0,'reserve':3,'idle':3 if batch_idle else 5,'compact-idle':5,'dual3':0,'dual3-idle':5}[mode],'policy')
+        require(w['policy']!=3 or w['nice']>=10,'priority')
         a,m,z=[p[i] for p in b['progress']]
         require(0<a<m<z,'stalled writer')
         prev=0
