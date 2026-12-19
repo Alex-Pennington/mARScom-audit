@@ -1,0 +1,21 @@
+# Phase 32 · Foreground timing and competing work
+
+[Hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50428366196) use the [pinned workflow](https://github.com/Alex-Pennington/mARScom/blob/d85f9aa/.github/workflows/throughput.yml). Reproduce on Linux with logical CPUs 0 and 1 available. Two hosted builds and a local run use the Phase 31 release sources. No radio, live station, message content or credentials are required.
+
+Run `python3 -B phase32/test_results.py` and `python3 -B phase32/verify.py` in Audit. The verifier rebuilds all 21 prior p95 reviews from the Phase 31 observations, checks crossover order, release identity, placement, writer progress, counts and chronology, then recomputes the release gates and rate tables. Use `--write` to regenerate the tables and `--strict` to fail on any review in any tested layout or baseline replay. Release replay also has a separate verifier in the index.
+
+## Design
+
+The [four placements](../phase31/) run in eight blocks per host. A repeated Williams square balances each placement by position and by immediate predecessor inside a block. Each batch uses two independent writers, a fresh release pair, 100 status calls and 25 Z/O/P/R rounds. All four layouts score status median and p95 plus priority O enqueue, inbox and frame ACK p95 against the original limits. There are eight decisions per metric and placement on each host.
+
+A writer performs CPU work on a 64 KiB buffer for about 20 ms of wall time, overwrites the same 64 KiB in its own temporary file and calls fdatasync. Each log entry holds completion time, the number of completed buffer iterations in this cycle and write-plus-sync duration. Times are monotonic nanoseconds relative to the start of a writer-only interval of at least one second. The steady loop includes the cost of writing a short line to a separate buffered event log. Counts of block iterations are useful because a preempted writer may do less CPU work per wall-clock cycle.
+
+The active interval starts immediately before starting the release fixture and ends after it stops. It includes startup, readiness, client calls and teardown. Progress is also sampled between status and delivery. Count each cycle at its completion in (start, end], including its iterations. This bounds boundary error to one partial cycle per writer at each end. Quiet and active intervals exclude the intervening launcher gap. A writer must advance during both traffic segments. Counts alone cannot compare batches of different lengths.
+
+For each host and policy divide pooled completed cycles and processed MiB by the sum of measured seconds. CPU MiB/s counts input bytes processed by the workload. Syncs/s measures durable overwrite completions, not a sequential disk benchmark. Delta percent uses (compact-idle rate / comparator rate − 1) × 100. Negative values are costs. Compare within a host. Virtual hardware, storage, time slicing and host activity can vary. No station throughput or hard latency guarantee follows from these samples.
+
+## Wider comparison and operator selection
+
+The [second run](https://github.com/Alex-Pennington/mARScom/actions/runs/50428809823) uses [this workflow](https://github.com/Alex-Pennington/mARScom/blob/8f9d9af/.github/workflows/throughput.yml). The collector accepts `--wider` to retain idle and compact-idle while substituting split3 and split for reserve and compact. Split3 uses foreground CPU 0 and one normal writer each on 1 and 2. Split uses foreground 0,1 and one normal writer each on 2 and 3. Writer processes pin themselves within the allowed mask. A fresh runner can have different hardware. Compare alternatives inside the same file. In all runs the first measurement follows writer warmup. File names starting with wide- identify the second comparison.
+
+To evaluate a complete crossover file, run `python3 -B phase32/qualify.py phase32/evidence/wide-local.jsonl`. Supply `--min-syncs` and/or `--min-cpu-mib` with the rates required by your own workload. No minimum background rate is assumed. This tool lists every placement and returns failure when none qualifies. It never changes a process or applies a policy. The strict verifier separately includes *every* release timing review across both experiments. The exception list covers failed p95 batches. The summary also scores medians.

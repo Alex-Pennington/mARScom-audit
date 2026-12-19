@@ -95,9 +95,9 @@ def verify(e, build_report=report):
     for host,groups in data.items():
         for name,r in groups.items():
             for metric,g in r['release'].items():
-                print(host,name,metric,g['passed'],'/6',g['median'],g['worst'])
+                print(host,name,metric,g['passed'],'/'+str(len(g['values'])),g['median'],g['worst'])
                 if host!='before' and name!='shared':
-                    misses += 6-g['passed']
+                    misses += len(g['values'])-g['passed']
     print('Replay and non-control timing reviews',misses)
     return misses
 
