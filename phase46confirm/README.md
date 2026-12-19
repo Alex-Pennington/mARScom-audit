@@ -17,3 +17,5 @@ python3 -B phase46confirm/verify.py --strict
 ```
 
 The first two commands check consistency. Strict mode exits 1 if any archived run failed. For a fresh session use the launcher in the index with a new directory on durable storage. It preserves measurements.jsonl and decisions.txt on that host. To rescore locally supply --run measurements.jsonl --binary bP/appliance-core. Live scoring always enforces the gates. A fresh session never replaces this archive.
+
+The fresh session was a separate end-to-end launcher test on the same shared local VM. It used the same assembled source and system SQLite library. A custom CMake library search path added a RUNPATH entry, so this executable is scored against its own hash. Its results stay separate from the local release binary matched to the replay manifest.

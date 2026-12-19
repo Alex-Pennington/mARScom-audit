@@ -55,7 +55,9 @@ def archive():
     digest=manifest['binaries']['bP/appliance-core']
     data={host:score(host,lines(evidence/(host+'.jsonl')),digest if host=='local' else None)
           for host in hosts}
-    require(len({d['session'] for d in data.values()})==3,'repeated session')
+    fresh=lines(evidence/'fresh.jsonl')
+    data['fresh']=score('local',fresh,'a23fa77b34bcf1e5266ecc6c055fbdab569c51de1cf3a0f5291f88de201ec021')
+    require(len({d['session'] for d in data.values()})==4,'repeated session')
     return data
 
 
