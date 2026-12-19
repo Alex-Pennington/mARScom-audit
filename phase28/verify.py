@@ -105,7 +105,7 @@ def overlap(row):
     return max(0,min(row['inbox'],ack['end'])-ack['begin'])/1e6
 
 
-def analyze(e):
+def analyze(e, transform=None):
     data={}
     lines=[]
     priority=[]
@@ -115,6 +115,8 @@ def analyze(e):
         if host=='local':
             require(raw[0]['binaries'][0]==json.loads((e/'replay/manifest.json').read_text())
                     ['binaries']['bP/appliance-core'],'release identity')
+        if transform is not None:
+            raw=transform(host,raw)
         data[host]=compare(raw,order,summarize)
         for batch in raw:
             for trial,r in enumerate(batch['samples'][1::4],1):

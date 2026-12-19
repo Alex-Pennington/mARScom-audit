@@ -1,0 +1,164 @@
+{
+  "enqueue": {
+    "above": {
+      "count": 4,
+      "median": {
+        "client_wait": 3.1941870000000003,
+        "commit": 3.547439,
+        "commit_wait": 2.6559055000000003,
+        "gap": 4.340993,
+        "mutex": 0.00015000000000000001,
+        "observation": 4.45612,
+        "total": 14.176419,
+        "wal": 3.238293,
+        "wal_wait": 2.61486,
+        "work": 0.11505499999999999,
+        "worker_wait": 2.6559055000000003
+      },
+      "wait_half": 1,
+      "wal_half": 0
+    },
+    "matched": {
+      "count": 4,
+      "median_delta": {
+        "client_wait": 2.9551255000000003,
+        "commit": 2.78054525,
+        "commit_wait": 2.53747,
+        "gap": 3.9462055,
+        "mutex": 5e-05,
+        "observation": 3.8499402499999995,
+        "total": 12.297388999999999,
+        "wal": 2.5182455,
+        "wal_wait": 2.5665205,
+        "work": 0.011008749999999998,
+        "worker_wait": 2.53747
+      }
+    },
+    "within": {
+      "count": 896,
+      "median": {
+        "client_wait": 0.2856585,
+        "commit": 0.5847085000000001,
+        "commit_wait": 0.014301,
+        "gap": 0.34255199999999997,
+        "mutex": 0.00013,
+        "observation": 0.19617099999999998,
+        "total": 1.4906579999999998,
+        "wal": 0.502733,
+        "wal_wait": 0.013865,
+        "work": 0.107124,
+        "worker_wait": 0.0151425
+      },
+      "wait_half": 169,
+      "wal_half": 237
+    }
+  },
+  "frame_ack": {
+    "above": {
+      "count": 4,
+      "median": {
+        "client_wait": 0.9012605,
+        "commit": 10.994373,
+        "commit_wait": 0.9615454999999999,
+        "gap": 22.652775,
+        "mutex": 0.00015050000000000003,
+        "observation": 1.2485285,
+        "total": 33.830151,
+        "wal": 10.2160185,
+        "wal_wait": 0.9615454999999999,
+        "work": 0.8028310000000001,
+        "worker_wait": 0.9927815
+      },
+      "wait_half": 0,
+      "wal_half": 0
+    },
+    "matched": {
+      "count": 4,
+      "median_delta": {
+        "client_wait": 0.8723075,
+        "commit": 8.27459825,
+        "commit_wait": 0.50800825,
+        "gap": 18.0672845,
+        "mutex": -4.500000000000001e-06,
+        "observation": -0.727204,
+        "total": 23.284363999999997,
+        "wal": 7.803291,
+        "wal_wait": 0.50800825,
+        "work": 0.2513165,
+        "worker_wait": 0.53052375
+      }
+    },
+    "within": {
+      "count": 896,
+      "median": {
+        "client_wait": 0.9674925,
+        "commit": 2.2845945,
+        "commit_wait": 0.4427975,
+        "gap": 4.6344025,
+        "mutex": 0.00020999999999999998,
+        "observation": 1.8447415,
+        "total": 10.548862499999998,
+        "wal": 2.0269505,
+        "wal_wait": 0.4318945,
+        "work": 0.622118,
+        "worker_wait": 0.683228
+      },
+      "wait_half": 4,
+      "wal_half": 17
+    }
+  },
+  "inbox": {
+    "above": {
+      "count": 5,
+      "median": {
+        "client_wait": 1.654471,
+        "commit": 7.975939,
+        "commit_wait": 1.2236630000000002,
+        "gap": 14.190794,
+        "mutex": 0.00012100000000000001,
+        "observation": 2.95876,
+        "total": 23.969616,
+        "wal": 6.654647,
+        "wal_wait": 1.2236630000000002,
+        "work": 0.432159,
+        "worker_wait": 1.2520250000000002
+      },
+      "wait_half": 0,
+      "wal_half": 1
+    },
+    "matched": {
+      "count": 5,
+      "median_delta": {
+        "client_wait": 1.654471,
+        "commit": 6.5510155,
+        "commit_wait": 0.609685,
+        "gap": 12.198559,
+        "mutex": 0.0,
+        "observation": 0.9143189999999999,
+        "total": 15.213257999999998,
+        "wal": 5.4651415,
+        "wal_wait": 0.609685,
+        "work": 0.12796600000000002,
+        "worker_wait": 0.609685
+      }
+    },
+    "within": {
+      "count": 895,
+      "median": {
+        "client_wait": 0.578688,
+        "commit": 1.4208889999999998,
+        "commit_wait": 0.04855,
+        "gap": 2.259502,
+        "mutex": 0.000161,
+        "observation": 2.250475,
+        "total": 7.10881,
+        "wal": 1.2381790000000001,
+        "wal_wait": 0.046357999999999996,
+        "work": 0.339292,
+        "worker_wait": 0.05335
+      },
+      "wait_half": 15,
+      "wal_half": 21
+    }
+  }
+}
