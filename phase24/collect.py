@@ -154,7 +154,7 @@ def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None):
     from itertools import permutations
     hashes = [hashlib.sha256((r/'bP/appliance-core').read_bytes()).hexdigest() for r in (root,probe)]
     counts = dict(shared=0,split=0,batch=0)
-    if not {0,1,2,3} <= os.sched_getaffinity(0):
+    if not ({0,1} if layouts and 'split' not in layouts else {0,1,2,3}) <= os.sched_getaffinity(0):
         raise ValueError('requires logical CPUs 0..3')
     sequence=layouts or [v for group in permutations(counts) for v in group]
     for name in sequence:
@@ -162,6 +162,8 @@ def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None):
         role = 'foreground' if name=='shared' else 'background'
         counts[name]+=1
         command = [sys.executable,plan,'--foreground','0,1','--background','2,3']
+        if name=='compact':
+            command = [sys.executable,plan,'--foreground','0','--background','1']
         writer = [*command[:-1],'0,1','--'+name] if name in ('batch','idle') else command
         jobs = []
         with tempfile.TemporaryDirectory() as tmp:
@@ -195,13 +197,13 @@ def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None):
 if __name__=='__main__':
     if sys.argv[1]=='writer':
         name = sys.argv[2]
-        if os.sched_getaffinity(0) != ({2,3} if name=='split' else {0,1}):
+        if os.sched_getaffinity(0) != ({2,3} if name=='split' else {1} if name=='compact' else {0,1}):
             raise ValueError('writer moved')
         if name=='idle' and os.sched_getscheduler(0)!=os.SCHED_IDLE:
             raise ValueError('missing idle scheduling')
         if name=='batch' and (os.sched_getscheduler(0)!=os.SCHED_BATCH or os.nice(0)<10):
             raise ValueError('missing batch scheduling')
-        cpu = sorted(os.sched_getaffinity(0))[int(sys.argv[3])]
+        cpu = 1 if name=='compact' else sorted(os.sched_getaffinity(0))[int(sys.argv[3])]
         class Counter:
             count = 0
             @property
