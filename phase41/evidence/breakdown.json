@@ -1,0 +1,197 @@
+{
+  "hosted": {
+    "cold": {
+      "client_wait_over_ms": 0,
+      "count": 64,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    },
+    "first": {
+      "client_wait_over_ms": 0,
+      "count": 32,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    },
+    "later": {
+      "client_wait_over_ms": 0,
+      "count": 3168,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    }
+  },
+  "local": {
+    "cold": {
+      "client_wait_over_ms": 1,
+      "count": 64,
+      "handler_largest": 21,
+      "handler_preempted": 11,
+      "handler_wait_over_ms": 2,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 16,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 8,
+        "unacked": 2
+      },
+      "majority_steps_in_handler": 5,
+      "slow": 26
+    },
+    "first": {
+      "client_wait_over_ms": 1,
+      "count": 32,
+      "handler_largest": 1,
+      "handler_preempted": 2,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 2,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 1,
+      "slow": 2
+    },
+    "later": {
+      "client_wait_over_ms": 11,
+      "count": 3168,
+      "handler_largest": 9,
+      "handler_preempted": 9,
+      "handler_wait_over_ms": 1,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 2,
+        "receipts": 7,
+        "schedule": 1,
+        "settings_done": 0,
+        "settings_row": 1,
+        "states": 15,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 3,
+      "slow": 26
+    }
+  },
+  "repeat": {
+    "cold": {
+      "client_wait_over_ms": 0,
+      "count": 64,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    },
+    "first": {
+      "client_wait_over_ms": 0,
+      "count": 32,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    },
+    "later": {
+      "client_wait_over_ms": 0,
+      "count": 3168,
+      "handler_largest": 0,
+      "handler_preempted": 0,
+      "handler_wait_over_ms": 0,
+      "longest_step": {
+        "auto": 0,
+        "duty": 0,
+        "net": 0,
+        "parts": 0,
+        "receipts": 0,
+        "schedule": 0,
+        "settings_done": 0,
+        "settings_row": 0,
+        "states": 0,
+        "unacked": 0
+      },
+      "majority_steps_in_handler": 0,
+      "slow": 0
+    }
+  }
+}
