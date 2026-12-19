@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -67,7 +67,7 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             if name=='idle':
                 if front:
                     return ['taskset','-c','0,1',sys.executable,'-B',__file__]
-                flags=['--background','0,1','--idle']
+                flags=['--background','0,1','--batch' if batch_idle else '--idle']
                 command=[sys.executable,apps/'packaging/cpu-plan.py','--foreground','0,1',*flags,role]
             else:
                 command=['bash',launcher,apps,name,role]
@@ -79,7 +79,7 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                 background=cmd('background')
                 if writer_script is not None:
                     background[-1:]=[writer_script,apps]
-                if slice_tool and name == 'reserve':
+                if slice_tool and (name == 'reserve' or batch_idle):
                     background.insert(-3, slice_tool)
                 p=subprocess.Popen([*background,'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
                 stack.callback(stop,p)

@@ -9,7 +9,8 @@ from phase35.collect import arms, order
 
 def collect(root, apps, launcher, tool):
     for layout, short in order:
-        run(root, apps, launcher, sequence=[layout], slice_tool=tool if short else None)
+        run(root, apps, launcher, sequence=[layout], slice_tool=tool if short else None,
+            batch_idle=short and layout == 'idle')
 
 
 if __name__ == '__main__':
