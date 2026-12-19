@@ -27,10 +27,10 @@ def join(samples, events):
             raise ValueError('missing or ambiguous status trace')
         event = matches[0]
         events.remove(event)
-        accepted, handler, ready, done = event[2:]
+        accepted, handler, ready, done = event[2:6]
         if not accepted <= handler <= ready <= received or done < ready:
             raise ValueError('impossible server interval')
-        result.append([x-start for x in (connected,sent,received,end,accepted,handler,ready,done)]+[delay])
+        result.append([x-start for x in (connected,sent,received,end,accepted,handler,ready,done)]+[delay]+event[6:])
     if events:
         raise ValueError('extra status traces')
     return result
@@ -77,7 +77,7 @@ def probe(root, mode):
     return dict(mode=mode,cpus=sorted(os.sched_getaffinity(0)),calls=calls)
 
 
-def collect(root, apps, launcher, tool, replica):
+def collect(root, apps, launcher, tool, replica, widen=False):
     def diagnose(prefix, paths, name):
         before = [p.stat().st_size for p in paths]
         result = json.loads(subprocess.check_output([*prefix,__file__,'probe',replica,mode]))
@@ -86,9 +86,11 @@ def collect(root, apps, launcher, tool, replica):
             raise RuntimeError('stalled writer')
         return result
 
-    for mode in order:
+    for arm in order:
+        mode = 'direct' if widen else arm
+        cpus = '2,3,4' if widen and arm=='direct' else '2,3'
         run(root,apps,launcher,sequence=['idle'],slice_tool=tool,batch_idle=True,
-            lowest=True,foreground_cpu='2,3',diagnose=diagnose,
+            lowest=True,foreground_cpu=cpus,diagnose=diagnose,
             trial_script=here/'direct.py' if mode=='direct' else None)
 
 
@@ -96,4 +98,6 @@ if __name__=='__main__':
     if sys.argv[1]=='probe':
         print(json.dumps(probe(Path(sys.argv[2]).resolve(),sys.argv[3])))
     else:
-        collect(*(Path(x).resolve() for x in sys.argv[1:]))
+        wide = sys.argv[-1]=='--wide'
+        if wide: sys.argv.pop()
+        collect(*(Path(x).resolve() for x in sys.argv[1:]), widen=wide)

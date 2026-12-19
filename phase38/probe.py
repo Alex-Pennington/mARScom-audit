@@ -3,6 +3,8 @@ import os
 import subprocess
 import sys
 
+cpu = sys.argv[-1]=='--cpu'
+if cpu: sys.argv.pop()
 root,out=(Path(x).resolve() for x in sys.argv[1:])
 out.mkdir()
 (out/'bP').mkdir()
@@ -47,6 +49,28 @@ replace(r'if (!send_all(fd, handler_(line) + "\n")) {', r'''
                         accepted, start, ready, done);
             }
             if (!sent) {''')
+if cpu:
+    replace('#include <ctime>', r"""
+#include <ctime>
+#include <fcntl.h>
+#include <unistd.h>
+static long long worker_wait() {
+    thread_local int fd = open("/proc/thread-self/schedstat", O_RDONLY|O_CLOEXEC);
+    char buf[128]{};
+    long long used, wait;
+    if (pread(fd,buf,sizeof(buf)-1,0)<=0 || sscanf(buf,"%lld %lld",&used,&wait)!=2) return -1;
+    return wait;
+}
+static long long worker_cpu() {
+    timespec t{};
+    clock_gettime(CLOCK_THREAD_CPUTIME_ID, &t);
+    return t.tv_sec * 1000000000LL + t.tv_nsec;
+}
+""")
+    replace('auto start = stamp();', 'auto w = worker_wait(), c = worker_cpu(), start = stamp();')
+    replace('auto ready = stamp();', 'auto ready = stamp(), cost = worker_cpu()-c, after = worker_wait();')
+    replace(r'%lld %lld %lld %lld\n', r'%lld %lld %lld %lld %lld %lld\n')
+    replace('accepted, start, ready, done);','accepted, start, ready, done, cost, w<0 ? -1LL : after-w);')
 (out/'line.cpp').write_text(code)
 subprocess.run(['c++','-std=c++17','-O3','-DNDEBUG','-fPIC','-I',src,out/'line.cpp',
                 'CMakeFiles/appliance-core.dir/src/main.cpp.o','CMakeFiles/pna_core_startup.dir/src/core_startup.cpp.o',

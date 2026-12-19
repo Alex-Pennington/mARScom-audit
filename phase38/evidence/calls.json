@@ -1,0 +1,700 @@
+{
+  "follow": {
+    "dual": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 110453.0,
+        "median_ns": 252743.5,
+        "slow": [
+          {
+            "batch": 3,
+            "client_wait_ns": 3021386,
+            "connect_ns": 55892,
+            "handler_cpu_ns": 2984762,
+            "handler_wait_ns": 13840,
+            "longest": "handler_response",
+            "send_ns": 3005623,
+            "server_send_ns": 368433,
+            "spans_ns": {
+              "accept_to_handler": 38837,
+              "before_accept": 30605,
+              "decode_close": 42602,
+              "handler_response": 2983710,
+              "ready_to_receive": 83163
+            },
+            "total_ns": 3178917,
+            "trial": 15
+          },
+          {
+            "batch": 3,
+            "client_wait_ns": 54511,
+            "connect_ns": 36154,
+            "handler_cpu_ns": 161850,
+            "handler_wait_ns": 0,
+            "longest": "ready_to_receive",
+            "send_ns": 5267,
+            "server_send_ns": 26399,
+            "spans_ns": {
+              "accept_to_handler": 13039,
+              "before_accept": 54230,
+              "decode_close": 54310,
+              "handler_response": 160967,
+              "ready_to_receive": 2817266
+            },
+            "total_ns": 3099812,
+            "trial": 24
+          },
+          {
+            "batch": 10,
+            "client_wait_ns": 984918,
+            "connect_ns": 121109,
+            "handler_cpu_ns": 912582,
+            "handler_wait_ns": 1774469,
+            "longest": "handler_response",
+            "send_ns": 891627,
+            "server_send_ns": 23014,
+            "spans_ns": {
+              "accept_to_handler": 136151,
+              "before_accept": 64225,
+              "decode_close": 51456,
+              "handler_response": 2685797,
+              "ready_to_receive": 55272
+            },
+            "total_ns": 2992901,
+            "trial": 2
+          },
+          {
+            "batch": 15,
+            "client_wait_ns": 806905,
+            "connect_ns": 1179242,
+            "handler_cpu_ns": 1799646,
+            "handler_wait_ns": 0,
+            "longest": "handler_response",
+            "send_ns": 92817,
+            "server_send_ns": 1677568,
+            "spans_ns": {
+              "accept_to_handler": 1688304,
+              "before_accept": 388354,
+              "decode_close": 126266,
+              "handler_response": 1798276,
+              "ready_to_receive": 439860
+            },
+            "total_ns": 4441060,
+            "trial": 1
+          },
+          {
+            "batch": 15,
+            "client_wait_ns": 363188,
+            "connect_ns": 400291,
+            "handler_cpu_ns": 2063567,
+            "handler_wait_ns": 73839,
+            "longest": "handler_response",
+            "send_ns": 9585,
+            "server_send_ns": 179415,
+            "spans_ns": {
+              "accept_to_handler": 477395,
+              "before_accept": 57565,
+              "decode_close": 35362,
+              "handler_response": 2136497,
+              "ready_to_receive": 32758
+            },
+            "total_ns": 2739577,
+            "trial": 5
+          },
+          {
+            "batch": 16,
+            "client_wait_ns": 236751,
+            "connect_ns": 3162782,
+            "handler_cpu_ns": 188489,
+            "handler_wait_ns": 10365,
+            "longest": "before_accept",
+            "send_ns": 214577,
+            "server_send_ns": 267826,
+            "spans_ns": {
+              "accept_to_handler": 36784,
+              "before_accept": 3147580,
+              "decode_close": 47149,
+              "handler_response": 187797,
+              "ready_to_receive": 36174
+            },
+            "total_ns": 3455484,
+            "trial": 74
+          },
+          {
+            "batch": 16,
+            "client_wait_ns": 2579396,
+            "connect_ns": 2692191,
+            "handler_cpu_ns": 329739,
+            "handler_wait_ns": 0,
+            "longest": "accept_to_handler",
+            "send_ns": 14642,
+            "server_send_ns": 366842,
+            "spans_ns": {
+              "accept_to_handler": 2708916,
+              "before_accept": 25878,
+              "decode_close": 63063,
+              "handler_response": 555090,
+              "ready_to_receive": 39008
+            },
+            "total_ns": 3391955,
+            "trial": 84
+          }
+        ]
+      },
+      "release": [
+        {
+          "batch": 3,
+          "ms": 3.090468,
+          "throttles": 0,
+          "trial": 3,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 2.013082,
+          "throttles": 0,
+          "trial": 10,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 1.972813,
+          "throttles": 0,
+          "trial": 13,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 2.142613,
+          "throttles": 0,
+          "trial": 16,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 2.350278,
+          "throttles": 0,
+          "trial": 25,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 2.361374,
+          "throttles": 0,
+          "trial": 42,
+          "window_max_sync_ms": 1.079789
+        },
+        {
+          "batch": 3,
+          "ms": 2.300095,
+          "throttles": 0,
+          "trial": 48,
+          "window_max_sync_ms": 1.079789
+        }
+      ]
+    },
+    "wide": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 118940.5,
+        "median_ns": 275957.5,
+        "slow": [
+          {
+            "batch": 5,
+            "client_wait_ns": 2257645,
+            "connect_ns": 52578,
+            "handler_cpu_ns": 144193,
+            "handler_wait_ns": 6750,
+            "longest": "ready_to_receive",
+            "send_ns": 160497,
+            "server_send_ns": 2367147,
+            "spans_ns": {
+              "accept_to_handler": 37576,
+              "before_accept": 27701,
+              "decode_close": 43775,
+              "handler_response": 143461,
+              "ready_to_receive": 2114794
+            },
+            "total_ns": 2367307,
+            "trial": 19
+          },
+          {
+            "batch": 8,
+            "client_wait_ns": 0,
+            "connect_ns": 65597,
+            "handler_cpu_ns": 272184,
+            "handler_wait_ns": 0,
+            "longest": "before_accept",
+            "send_ns": 7080,
+            "server_send_ns": 39959,
+            "spans_ns": {
+              "accept_to_handler": 404116,
+              "before_accept": 1159050,
+              "decode_close": 85867,
+              "handler_response": 271420,
+              "ready_to_receive": 103022
+            },
+            "total_ns": 2023475,
+            "trial": 1
+          },
+          {
+            "batch": 11,
+            "client_wait_ns": 52508,
+            "connect_ns": 55152,
+            "handler_cpu_ns": 173197,
+            "handler_wait_ns": 0,
+            "longest": "accept_to_handler",
+            "send_ns": 9083,
+            "server_send_ns": 17336,
+            "spans_ns": {
+              "accept_to_handler": 2508004,
+              "before_accept": 32208,
+              "decode_close": 52067,
+              "handler_response": 172294,
+              "ready_to_receive": 38617
+            },
+            "total_ns": 2803190,
+            "trial": 18
+          }
+        ]
+      },
+      "release": [
+        {
+          "batch": 2,
+          "ms": 2.931219,
+          "throttles": 0,
+          "trial": 3,
+          "window_max_sync_ms": 3.547912
+        }
+      ]
+    }
+  },
+  "hosted": {
+    "control": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 56970.5,
+        "median_ns": 132310.5,
+        "slow": []
+      },
+      "release": []
+    },
+    "direct": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 56184.5,
+        "median_ns": 116808.0,
+        "slow": []
+      },
+      "release": []
+    }
+  },
+  "local": {
+    "control": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 114949.5,
+        "median_ns": 279838.5,
+        "slow": [
+          {
+            "batch": 2,
+            "client_wait_ns": 3627424,
+            "connect_ns": 156871,
+            "longest": "handler_response",
+            "send_ns": 4039652,
+            "server_send_ns": 3222598,
+            "spans_ns": {
+              "accept_to_handler": 79817,
+              "before_accept": 144343,
+              "decode_close": 920516,
+              "handler_response": 8982766,
+              "ready_to_receive": 655195
+            },
+            "total_ns": 10782637,
+            "trial": 21
+          },
+          {
+            "batch": 2,
+            "client_wait_ns": 1151256,
+            "connect_ns": 933045,
+            "longest": "handler_response",
+            "send_ns": 1210102,
+            "server_send_ns": 12459,
+            "spans_ns": {
+              "accept_to_handler": 225112,
+              "before_accept": 861549,
+              "decode_close": 54050,
+              "handler_response": 1027273,
+              "ready_to_receive": 93388
+            },
+            "total_ns": 2261372,
+            "trial": 22
+          },
+          {
+            "batch": 7,
+            "client_wait_ns": 0,
+            "connect_ns": 37676,
+            "longest": "handler_response",
+            "send_ns": 11897,
+            "server_send_ns": 351919,
+            "spans_ns": {
+              "accept_to_handler": 1233600,
+              "before_accept": 65427,
+              "decode_close": 50644,
+              "handler_response": 2963593,
+              "ready_to_receive": 42092
+            },
+            "total_ns": 4355356,
+            "trial": 3
+          },
+          {
+            "batch": 11,
+            "client_wait_ns": 45218,
+            "connect_ns": 193297,
+            "longest": "before_accept",
+            "send_ns": 21852,
+            "server_send_ns": 34942,
+            "spans_ns": {
+              "accept_to_handler": 10675,
+              "before_accept": 1689976,
+              "decode_close": 41441,
+              "handler_response": 148911,
+              "ready_to_receive": 55753
+            },
+            "total_ns": 1946756,
+            "trial": 45
+          },
+          {
+            "batch": 14,
+            "client_wait_ns": 2945875,
+            "connect_ns": 49383,
+            "longest": "handler_response",
+            "send_ns": 2950078,
+            "server_send_ns": 12919,
+            "spans_ns": {
+              "accept_to_handler": 24596,
+              "before_accept": 40400,
+              "decode_close": 32838,
+              "handler_response": 2905753,
+              "ready_to_receive": 50955
+            },
+            "total_ns": 3054542,
+            "trial": 27
+          }
+        ]
+      },
+      "release": [
+        {
+          "batch": 1,
+          "ms": 6.605752,
+          "throttles": 0,
+          "trial": 4,
+          "window_max_sync_ms": 1.838925
+        },
+        {
+          "batch": 2,
+          "ms": 2.032855,
+          "throttles": 0,
+          "trial": 4,
+          "window_max_sync_ms": 2.066485
+        },
+        {
+          "batch": 8,
+          "ms": 1.99201,
+          "throttles": 0,
+          "trial": 69,
+          "window_max_sync_ms": 2.589395
+        },
+        {
+          "batch": 10,
+          "ms": 4.241288,
+          "throttles": 0,
+          "trial": 2,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 3.141498,
+          "throttles": 0,
+          "trial": 3,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 3.052215,
+          "throttles": 0,
+          "trial": 6,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 6.939489,
+          "throttles": 0,
+          "trial": 43,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 2.160884,
+          "throttles": 0,
+          "trial": 52,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 3.050363,
+          "throttles": 0,
+          "trial": 54,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 2.19869,
+          "throttles": 0,
+          "trial": 59,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 2.910751,
+          "throttles": 0,
+          "trial": 60,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 2.786481,
+          "throttles": 0,
+          "trial": 63,
+          "window_max_sync_ms": 6.327131
+        },
+        {
+          "batch": 10,
+          "ms": 2.2594,
+          "throttles": 0,
+          "trial": 72,
+          "window_max_sync_ms": 6.327131
+        }
+      ]
+    },
+    "direct": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 112370.5,
+        "median_ns": 250059.0,
+        "slow": [
+          {
+            "batch": 7,
+            "client_wait_ns": 2226788,
+            "connect_ns": 39749,
+            "longest": "handler_response",
+            "send_ns": 2225691,
+            "server_send_ns": 16274,
+            "spans_ns": {
+              "accept_to_handler": 16975,
+              "before_accept": 31096,
+              "decode_close": 44857,
+              "handler_response": 2181687,
+              "ready_to_receive": 48521
+            },
+            "total_ns": 2323136,
+            "trial": 71
+          },
+          {
+            "batch": 7,
+            "client_wait_ns": 221999,
+            "connect_ns": 5141413,
+            "longest": "before_accept",
+            "send_ns": 214688,
+            "server_send_ns": 10195,
+            "spans_ns": {
+              "accept_to_handler": 27370,
+              "before_accept": 5127393,
+              "decode_close": 46298,
+              "handler_response": 174538,
+              "ready_to_receive": 38968
+            },
+            "total_ns": 5414567,
+            "trial": 78
+          },
+          {
+            "batch": 8,
+            "client_wait_ns": 792184,
+            "connect_ns": 52187,
+            "longest": "handler_response",
+            "send_ns": 7010,
+            "server_send_ns": 2526118,
+            "spans_ns": {
+              "accept_to_handler": 35533,
+              "before_accept": 76983,
+              "decode_close": 1794679,
+              "handler_response": 7275257,
+              "ready_to_receive": 2992927
+            },
+            "total_ns": 12175379,
+            "trial": 1
+          },
+          {
+            "batch": 8,
+            "client_wait_ns": 455054,
+            "connect_ns": 754594,
+            "longest": "handler_response",
+            "send_ns": 158644,
+            "server_send_ns": 452458,
+            "spans_ns": {
+              "accept_to_handler": 885036,
+              "before_accept": 267515,
+              "decode_close": 149590,
+              "handler_response": 1806606,
+              "ready_to_receive": 76794
+            },
+            "total_ns": 3185541,
+            "trial": 2
+          },
+          {
+            "batch": 8,
+            "client_wait_ns": 1086640,
+            "connect_ns": 376356,
+            "longest": "handler_response",
+            "send_ns": 6800,
+            "server_send_ns": 4227890,
+            "spans_ns": {
+              "accept_to_handler": 439228,
+              "before_accept": 55593,
+              "decode_close": 2745001,
+              "handler_response": 5091084,
+              "ready_to_receive": 3170529
+            },
+            "total_ns": 11501435,
+            "trial": 4
+          },
+          {
+            "batch": 8,
+            "client_wait_ns": 602092,
+            "connect_ns": 1012424,
+            "longest": "handler_response",
+            "send_ns": 153196,
+            "server_send_ns": 797427,
+            "spans_ns": {
+              "accept_to_handler": 1000687,
+              "before_accept": 388934,
+              "decode_close": 100729,
+              "handler_response": 1618548,
+              "ready_to_receive": 132756
+            },
+            "total_ns": 3241654,
+            "trial": 5
+          },
+          {
+            "batch": 12,
+            "client_wait_ns": 50525,
+            "connect_ns": 129102,
+            "longest": "handler_response",
+            "send_ns": 91785,
+            "server_send_ns": 47210,
+            "spans_ns": {
+              "accept_to_handler": 70714,
+              "before_accept": 149607,
+              "decode_close": 54150,
+              "handler_response": 1868508,
+              "ready_to_receive": 65006
+            },
+            "total_ns": 2207985,
+            "trial": 67
+          },
+          {
+            "batch": 12,
+            "client_wait_ns": 0,
+            "connect_ns": 1539065,
+            "longest": "before_accept",
+            "send_ns": 7280,
+            "server_send_ns": 2100280,
+            "spans_ns": {
+              "accept_to_handler": 8262,
+              "before_accept": 1558073,
+              "decode_close": 68381,
+              "handler_response": 775709,
+              "ready_to_receive": 1285544
+            },
+            "total_ns": 3695969,
+            "trial": 76
+          },
+          {
+            "batch": 12,
+            "client_wait_ns": 0,
+            "connect_ns": 33399,
+            "longest": "handler_response",
+            "send_ns": 6991,
+            "server_send_ns": 1848338,
+            "spans_ns": {
+              "accept_to_handler": 5058,
+              "before_accept": 50224,
+              "decode_close": 213136,
+              "handler_response": 2126759,
+              "ready_to_receive": 18648
+            },
+            "total_ns": 2413825,
+            "trial": 81
+          }
+        ]
+      },
+      "release": [
+        {
+          "batch": 3,
+          "ms": 3.620827,
+          "throttles": 0,
+          "trial": 19,
+          "window_max_sync_ms": 2.2791
+        },
+        {
+          "batch": 3,
+          "ms": 4.920933,
+          "throttles": 0,
+          "trial": 22,
+          "window_max_sync_ms": 2.2791
+        },
+        {
+          "batch": 3,
+          "ms": 25.764739,
+          "throttles": 0,
+          "trial": 42,
+          "window_max_sync_ms": 2.2791
+        },
+        {
+          "batch": 3,
+          "ms": 2.480636,
+          "throttles": 0,
+          "trial": 43,
+          "window_max_sync_ms": 2.2791
+        },
+        {
+          "batch": 6,
+          "ms": 2.321555,
+          "throttles": 0,
+          "trial": 28,
+          "window_max_sync_ms": 1.095547
+        }
+      ]
+    }
+  },
+  "repeat": {
+    "control": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 120202.0,
+        "median_ns": 298292.0,
+        "slow": []
+      },
+      "release": []
+    },
+    "direct": {
+      "diagnostic": {
+        "count": 1600,
+        "handler_median_ns": 111036.5,
+        "median_ns": 268746.0,
+        "slow": []
+      },
+      "release": []
+    }
+  }
+}
