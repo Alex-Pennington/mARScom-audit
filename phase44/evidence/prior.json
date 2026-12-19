@@ -1,0 +1,113 @@
+{
+  "completed_cycles": [
+    17,
+    17
+  ],
+  "first_ten_ms": [
+    3.692988,
+    23.551531,
+    11.654075,
+    57.033911,
+    5.942263,
+    0.839563,
+    0.980812,
+    0.507101,
+    0.471729,
+    0.232995
+  ],
+  "measured_calls_ms": 135.985717,
+  "peak": {
+    "batch": 4,
+    "ms": 57.033911,
+    "throttles": 0,
+    "trial": 4,
+    "window_max_sync_ms": 8.119662
+  },
+  "slow": [
+    {
+      "batch": 2,
+      "ms": 2.292069,
+      "throttles": 0,
+      "trial": 14,
+      "window_max_sync_ms": 1.008853
+    },
+    {
+      "batch": 3,
+      "ms": 4.393091,
+      "throttles": 0,
+      "trial": 72,
+      "window_max_sync_ms": 7.297558
+    },
+    {
+      "batch": 3,
+      "ms": 3.932257,
+      "throttles": 0,
+      "trial": 81,
+      "window_max_sync_ms": 7.297558
+    },
+    {
+      "batch": 4,
+      "ms": 3.692988,
+      "throttles": 0,
+      "trial": 1,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 23.551531,
+      "throttles": 0,
+      "trial": 2,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 11.654075,
+      "throttles": 0,
+      "trial": 3,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 57.033911,
+      "throttles": 0,
+      "trial": 4,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 5.942263,
+      "throttles": 0,
+      "trial": 5,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 2.608722,
+      "throttles": 0,
+      "trial": 27,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 4,
+      "ms": 2.056034,
+      "throttles": 0,
+      "trial": 74,
+      "window_max_sync_ms": 8.119662
+    },
+    {
+      "batch": 14,
+      "ms": 2.218408,
+      "throttles": 0,
+      "trial": 10,
+      "window_max_sync_ms": 0.825572
+    },
+    {
+      "batch": 15,
+      "ms": 2.469623,
+      "throttles": 0,
+      "trial": 1,
+      "window_max_sync_ms": 6.595039
+    }
+  ],
+  "status_window_ms": 402.020432
+}
