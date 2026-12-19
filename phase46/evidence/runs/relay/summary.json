@@ -1,0 +1,31 @@
+{
+  "case": "relay",
+  "passed": 1,
+  "elapsed_ms": 105902.90000000001,
+  "keys": [
+    {
+      "standing": "machine",
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 2.33
+    },
+    {
+      "standing": "routing",
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 7.73
+    },
+    {
+      "standing": "auto_qsl",
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 3.53
+    },
+    {
+      "standing": "ale",
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 3.92
+    }
+  ]
+}

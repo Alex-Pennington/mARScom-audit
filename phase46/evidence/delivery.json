@@ -1,0 +1,14 @@
+[
+  {
+    "batch": 8,
+    "client": "control",
+    "gate": "enqueue",
+    "host": "local",
+    "limit_ms": 9.309444,
+    "p95_ms": 9.610652,
+    "peak_writer_ms": 8.529325,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 24
+  }
+]
