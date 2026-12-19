@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None,trial_script=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -100,6 +100,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             time.sleep(1)
             end=now()
             foreground=cmd('foreground')
+            if trial_script is not None:
+                foreground[-1] = trial_script
             if slice_tool:
                 foreground.insert(-3, slice_tool)
             result=json.loads(subprocess.check_output([*foreground,'trial',root,*paths]))
