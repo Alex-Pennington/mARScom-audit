@@ -16,6 +16,7 @@ from phase16.window import read_stats
 names=['idle','reserve','compact','compact-idle']
 # Williams square, twice. Every treatment follows every other twice within blocks.
 order=[names[(i+j)%4] for i in (0,1,2,3,3,2,1,0) for j in (0,1,3,2)]
+wider=[{"reserve":"split3","compact":"split"}.get(k,k) for k in order]
 now=time.monotonic_ns
 
 
@@ -56,9 +57,9 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher):
+def run(root,apps,launcher,sequence=order):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
-    for name in order:
+    for name in sequence:
         def cmd(role):
             front=role=='foreground'
             if name=='idle':
@@ -73,7 +74,7 @@ def run(root,apps,launcher):
             paths=[Path(tmp)/str(i) for i in range(2)]
             jobs=[]
             for i,path in enumerate(paths):
-                p=subprocess.Popen([*cmd('background'),'writer',path,str(i if name=='idle' else 1)])
+                p=subprocess.Popen([*cmd('background'),'writer',path,str({"idle":i,"split3":i+1,"split":i+2}.get(name,1))])
                 stack.callback(stop,p)
                 jobs.append(p)
             for _ in range(200):
@@ -109,4 +110,6 @@ if __name__=='__main__':
     elif sys.argv[1]=='trial':
         trial(Path(sys.argv[2]),list(map(Path,sys.argv[3:])))
     else:
-        run(*[Path(x).resolve() for x in sys.argv[1:]])
+        sequence=wider if sys.argv[-1]=="--wider" else order
+        if sequence is wider: sys.argv.pop()
+        run(*[Path(x).resolve() for x in sys.argv[1:]],sequence=sequence)
