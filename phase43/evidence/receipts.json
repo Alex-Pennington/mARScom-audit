@@ -1,0 +1,54 @@
+{
+  "sqlite": "3.46.1",
+  "plans": {
+    "previous": [
+      "USE TEMP B-TREE FOR count(DISTINCT)",
+      "SEARCH m USING INDEX messages_queue (direction=?)",
+      "SEARCH r USING INDEX sqlite_autoindex_out_receipts_1 (out_id=?)"
+    ],
+    "current": [
+      "CO-ROUTINE (subquery-1)",
+      "SCAN r USING INDEX out_receipts_rx",
+      "SEARCH m USING INDEX sqlite_autoindex_messages_1 (id=?)",
+      "SCAN (subquery-1)"
+    ]
+  },
+  "cases": [
+    {
+      "messages": 0,
+      "associations": 0,
+      "expected": 0,
+      "previous_instructions": 17,
+      "current_instructions": 23,
+      "previous_median_ns": 2584.0,
+      "current_median_ns": 1397.0
+    },
+    {
+      "messages": 10000,
+      "associations": 0,
+      "expected": 0,
+      "previous_instructions": 48014,
+      "current_instructions": 19,
+      "previous_median_ns": 1022260.0,
+      "current_median_ns": 2363.5
+    },
+    {
+      "messages": 10000,
+      "associations": 100,
+      "expected": 50,
+      "previous_instructions": 48564,
+      "current_instructions": 1534,
+      "previous_median_ns": 1566962.0,
+      "current_median_ns": 82496.5
+    },
+    {
+      "messages": 10000,
+      "associations": 10000,
+      "expected": 5000,
+      "previous_instructions": 103014,
+      "current_instructions": 151023,
+      "previous_median_ns": 6233352.5,
+      "current_median_ns": 4735637.5
+    }
+  ]
+}

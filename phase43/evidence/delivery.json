@@ -1,0 +1,98 @@
+[
+  {
+    "batch": 1,
+    "client": "control",
+    "gate": "enqueue",
+    "host": "local",
+    "limit_ms": 9.309444,
+    "p95_ms": 9.331409,
+    "peak_writer_ms": 34.816006,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 18
+  },
+  {
+    "batch": 2,
+    "client": "control",
+    "gate": "enqueue",
+    "host": "local",
+    "limit_ms": 9.309444,
+    "p95_ms": 9.887245,
+    "peak_writer_ms": 41.824989,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 5
+  },
+  {
+    "batch": 2,
+    "client": "control",
+    "gate": "inbox",
+    "host": "local",
+    "limit_ms": 20.819561,
+    "p95_ms": 28.086889,
+    "peak_writer_ms": 41.824989,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 2
+  },
+  {
+    "batch": 2,
+    "client": "control",
+    "gate": "frame_ack",
+    "host": "local",
+    "limit_ms": 27.85116,
+    "p95_ms": 34.888844,
+    "peak_writer_ms": 41.824989,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 6
+  },
+  {
+    "batch": 15,
+    "client": "control",
+    "gate": "inbox",
+    "host": "local",
+    "limit_ms": 20.819561,
+    "p95_ms": 35.916399,
+    "peak_writer_ms": 10.42037,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 20
+  },
+  {
+    "batch": 15,
+    "client": "control",
+    "gate": "frame_ack",
+    "host": "local",
+    "limit_ms": 27.85116,
+    "p95_ms": 41.734149,
+    "peak_writer_ms": 10.42037,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 1
+  },
+  {
+    "batch": 1,
+    "client": "direct",
+    "gate": "frame_ack",
+    "host": "local",
+    "limit_ms": 27.85116,
+    "p95_ms": 30.568393,
+    "peak_writer_ms": 24.730542,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 11
+  },
+  {
+    "batch": 13,
+    "client": "direct",
+    "gate": "enqueue",
+    "host": "local",
+    "limit_ms": 9.309444,
+    "p95_ms": 11.477661,
+    "peak_writer_ms": 7.376139,
+    "precedence": "O",
+    "throttles": 0,
+    "trial": 11
+  }
+]
