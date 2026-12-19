@@ -1,0 +1,1122 @@
+{
+  "approved": {
+    "compact": [
+      87.4560170399687,
+      1534.9479429055466
+    ],
+    "dual3": [
+      86.5587752386896,
+      1551.9005238564243
+    ],
+    "split3": [
+      96.9366298674948,
+      3044.116954319489
+    ]
+  },
+  "measurements": {
+    "hosted": {
+      "compact": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.729089,
+            "commit": 0.524615,
+            "commit_wait": 0.168546,
+            "gap": 0.718904,
+            "mutex": 0.000178,
+            "observation": 0.550698,
+            "total": 1.712635,
+            "wal": 0.464171,
+            "work": 0.116323
+          },
+          "status_p95": 0.472633,
+          "status_slow": 0,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.056183,
+            "commit": 0.376754,
+            "commit_wait": 0.0,
+            "gap": 0.851574,
+            "mutex": 0.000159,
+            "observation": 0.565189,
+            "total": 1.886563,
+            "trial": 15,
+            "wal": 0.325597,
+            "wal_wait": 0.0,
+            "work": 0.092887,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "compact-idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.701661,
+            "commit": 0.637923,
+            "commit_wait": 0.174303,
+            "gap": 0.664147,
+            "mutex": 0.000185,
+            "observation": 0.555789,
+            "total": 1.811244,
+            "wal": 0.581,
+            "work": 0.11144
+          },
+          "status_p95": 0.475484,
+          "status_slow": 0,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.370476,
+            "commit": 3.013237,
+            "commit_wait": 0.176483,
+            "gap": 0.297729,
+            "mutex": 0.000154,
+            "observation": 0.488354,
+            "total": 3.877286,
+            "trial": 11,
+            "wal": 2.95166,
+            "wal_wait": 0.176483,
+            "work": 0.077812,
+            "worker_wait": 0.176483
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.315347,
+            "commit": 0.427049,
+            "commit_wait": 0.004908,
+            "gap": 0.263981,
+            "mutex": 0.000151,
+            "observation": 0.43414,
+            "total": 1.161398,
+            "wal": 0.377429,
+            "work": 0.107965
+          },
+          "status_p95": 0.429903,
+          "status_slow": 0,
+          "worst": {
+            "batch": 6,
+            "client_wait": 0.352144,
+            "commit": 0.451202,
+            "commit_wait": 0.0,
+            "gap": 0.24956,
+            "mutex": 0.000121,
+            "observation": 0.469197,
+            "total": 1.264487,
+            "trial": 11,
+            "wal": 0.404715,
+            "wal_wait": 0.0,
+            "work": 0.094407,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3-idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.309801,
+            "commit": 1.09496,
+            "commit_wait": 0.009602,
+            "gap": 0.360047,
+            "mutex": 0.000158,
+            "observation": 0.419505,
+            "total": 1.563724,
+            "wal": 0.980437,
+            "work": 0.156377
+          },
+          "status_p95": 0.435043,
+          "status_slow": 0,
+          "worst": {
+            "batch": 6,
+            "client_wait": 0.457131,
+            "commit": 4.421428,
+            "commit_wait": 0.0,
+            "gap": 0.261353,
+            "mutex": 0.000151,
+            "observation": 0.698977,
+            "total": 5.487242,
+            "trial": 9,
+            "wal": 4.308343,
+            "wal_wait": 0.0,
+            "work": 0.105333,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "idle": {
+        "diagnostic": {
+          "client_wait_half": 8,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 1.159856,
+            "commit": 1.912762,
+            "commit_wait": 1.5286,
+            "gap": 1.247144,
+            "mutex": 0.000179,
+            "observation": 1.347607,
+            "total": 4.158597,
+            "wal": 1.85911,
+            "work": 0.137389
+          },
+          "status_p95": 2.054878,
+          "status_slow": 49,
+          "worst": {
+            "batch": 5,
+            "client_wait": 0.971058,
+            "commit": 0.9483,
+            "commit_wait": 0.533825,
+            "gap": 6.283627,
+            "mutex": 0.000155,
+            "observation": 1.510607,
+            "total": 8.81239,
+            "trial": 15,
+            "wal": 0.89527,
+            "wal_wait": 0.533825,
+            "work": 0.069701,
+            "worker_wait": 0.533825
+          }
+        },
+        "failures": [
+          {
+            "batch": 1,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.021152
+          },
+          {
+            "batch": 2,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.058645
+          },
+          {
+            "batch": 3,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.043035
+          },
+          {
+            "batch": 4,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.045151
+          },
+          {
+            "batch": 5,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.054419
+          },
+          {
+            "batch": 6,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.025296
+          },
+          {
+            "batch": 7,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.033811
+          },
+          {
+            "batch": 8,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.970997
+          }
+        ],
+        "individual_P_over_reference": []
+      },
+      "reserve": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.782737,
+            "commit": 0.522649,
+            "commit_wait": 0.160174,
+            "gap": 0.583819,
+            "mutex": 0.000176,
+            "observation": 0.566046,
+            "total": 1.76603,
+            "wal": 0.466676,
+            "work": 0.122124
+          },
+          "status_p95": 0.574187,
+          "status_slow": 1,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.353911,
+            "commit": 0.434344,
+            "commit_wait": 0.011649,
+            "gap": 0.277015,
+            "mutex": 0.000177,
+            "observation": 3.08228,
+            "total": 3.91594,
+            "trial": 1,
+            "wal": 0.373647,
+            "wal_wait": 0.011649,
+            "work": 0.122124,
+            "worker_wait": 0.011649
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "split": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.315559,
+            "commit": 0.417457,
+            "commit_wait": 0.023022,
+            "gap": 0.305885,
+            "mutex": 0.000162,
+            "observation": 0.436609,
+            "total": 1.158459,
+            "wal": 0.373473,
+            "work": 0.149329
+          },
+          "status_p95": 0.430473,
+          "status_slow": 0,
+          "worst": {
+            "batch": 1,
+            "client_wait": 0.0,
+            "commit": 0.556144,
+            "commit_wait": 0.001183,
+            "gap": 0.279205,
+            "mutex": 0.000215,
+            "observation": 0.436609,
+            "total": 1.498126,
+            "trial": 8,
+            "wal": 0.479697,
+            "wal_wait": 0.001183,
+            "work": 0.225953,
+            "worker_wait": 0.001183
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "split3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.742566,
+            "commit": 0.561802,
+            "commit_wait": 0.191172,
+            "gap": 0.778819,
+            "mutex": 0.000176,
+            "observation": 0.564763,
+            "total": 1.88857,
+            "wal": 0.503274,
+            "work": 0.106868
+          },
+          "status_p95": 0.47543,
+          "status_slow": 0,
+          "worst": {
+            "batch": 1,
+            "client_wait": 0.590075,
+            "commit": 2.054294,
+            "commit_wait": 0.023606,
+            "gap": 0.289179,
+            "mutex": 0.00018,
+            "observation": 0.70493,
+            "total": 3.145123,
+            "trial": 10,
+            "wal": 1.998979,
+            "wal_wait": 0.023606,
+            "work": 0.09654,
+            "worker_wait": 0.023606
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      }
+    },
+    "local": {
+      "compact": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.729429,
+            "commit": 0.861274,
+            "commit_wait": 0.232765,
+            "gap": 0.829947,
+            "mutex": 0.000181,
+            "observation": 0.540821,
+            "total": 2.012721,
+            "wal": 0.726846,
+            "work": 0.244221
+          },
+          "status_p95": 0.49311,
+          "status_slow": 1,
+          "worst": {
+            "batch": 2,
+            "client_wait": 1.376835,
+            "commit": 3.136079,
+            "commit_wait": 0.105086,
+            "gap": 1.351613,
+            "mutex": 0.000131,
+            "observation": 0.144984,
+            "total": 4.737531,
+            "trial": 1,
+            "wal": 3.065525,
+            "wal_wait": 0.105086,
+            "work": 0.104724,
+            "worker_wait": 0.105086
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": [
+          {
+            "batch": 5,
+            "ms": 12.650233,
+            "trial": 25
+          }
+        ]
+      },
+      "compact-idle": {
+        "diagnostic": {
+          "client_wait_half": 1,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.720088,
+            "commit": 0.772273,
+            "commit_wait": 0.198925,
+            "gap": 0.75731,
+            "mutex": 0.000141,
+            "observation": 0.555072,
+            "total": 1.74177,
+            "wal": 0.674958,
+            "work": 0.16209
+          },
+          "status_p95": 0.460171,
+          "status_slow": 3,
+          "worst": {
+            "batch": 4,
+            "client_wait": 0.797341,
+            "commit": 0.969084,
+            "commit_wait": 0.0,
+            "gap": 1.77675,
+            "mutex": 0.00022,
+            "observation": 1.207296,
+            "total": 4.192464,
+            "trial": 23,
+            "wal": 0.606016,
+            "wal_wait": 0.0,
+            "work": 0.239114,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [
+            {
+              "batch": 1,
+              "client_wait": 6.640889,
+              "commit": 4.552367,
+              "commit_wait": 1.02591,
+              "gap": 1.012216,
+              "mutex": 0.00024,
+              "observation": 16.345212,
+              "total": 35.458737,
+              "trial": 12,
+              "wal": 3.145803,
+              "wal_wait": 0.880795,
+              "work": 13.548702,
+              "worker_wait": 7.189727
+            }
+          ],
+          "p95": {
+            "client_wait": 0.475364,
+            "commit": 0.77016,
+            "commit_wait": 0.149641,
+            "gap": 0.463165,
+            "mutex": 0.000141,
+            "observation": 0.541851,
+            "total": 1.663275,
+            "wal": 0.656381,
+            "work": 0.260369
+          },
+          "status_p95": 0.490185,
+          "status_slow": 2,
+          "worst": {
+            "batch": 1,
+            "client_wait": 6.640889,
+            "commit": 4.552367,
+            "commit_wait": 1.02591,
+            "gap": 1.012216,
+            "mutex": 0.00024,
+            "observation": 16.345212,
+            "total": 35.458737,
+            "trial": 12,
+            "wal": 3.145803,
+            "wal_wait": 0.880795,
+            "work": 13.548702,
+            "worker_wait": 7.189727
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3-idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.494072,
+            "commit": 0.935885,
+            "commit_wait": 0.130193,
+            "gap": 0.506003,
+            "mutex": 0.00017,
+            "observation": 0.559668,
+            "total": 1.925019,
+            "wal": 0.840053,
+            "work": 0.244381
+          },
+          "status_p95": 0.48691,
+          "status_slow": 0,
+          "worst": {
+            "batch": 3,
+            "client_wait": 0.023926,
+            "commit": 5.722999,
+            "commit_wait": 0.028282,
+            "gap": 0.354695,
+            "mutex": 9e-05,
+            "observation": 0.112837,
+            "total": 6.332391,
+            "trial": 2,
+            "wal": 5.537174,
+            "wal_wait": 0.028282,
+            "work": 0.14177,
+            "worker_wait": 0.028282
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.6414,
+            "commit": 0.945729,
+            "commit_wait": 0.166657,
+            "gap": 0.681754,
+            "mutex": 0.00014,
+            "observation": 0.783589,
+            "total": 2.887522,
+            "wal": 0.765163,
+            "work": 0.166883
+          },
+          "status_p95": 0.426501,
+          "status_slow": 1,
+          "worst": {
+            "batch": 5,
+            "client_wait": 0.25613,
+            "commit": 0.454693,
+            "commit_wait": 0.017326,
+            "gap": 0.195499,
+            "mutex": 0.0001,
+            "observation": 5.665492,
+            "total": 6.378216,
+            "trial": 19,
+            "wal": 0.40618,
+            "wal_wait": 0.017326,
+            "work": 0.062432,
+            "worker_wait": 0.017326
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "reserve": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.623853,
+            "commit": 3.540852,
+            "commit_wait": 1.727879,
+            "gap": 1.261171,
+            "mutex": 0.00015,
+            "observation": 0.613939,
+            "total": 4.596101,
+            "wal": 3.474935,
+            "work": 0.191392
+          },
+          "status_p95": 2.54189,
+          "status_slow": 50,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.725555,
+            "commit": 6.55729,
+            "commit_wait": 5.413191,
+            "gap": 0.193681,
+            "mutex": 0.00012,
+            "observation": 1.751837,
+            "total": 8.610838,
+            "trial": 7,
+            "wal": 6.085873,
+            "wal_wait": 5.413191,
+            "work": 0.10791,
+            "worker_wait": 5.413191
+          }
+        },
+        "failures": [
+          {
+            "batch": 7,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 3.376859
+          }
+        ],
+        "individual_P_over_reference": []
+      },
+      "split": {
+        "diagnostic": {
+          "client_wait_half": 2,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.522994,
+            "commit": 0.747325,
+            "commit_wait": 0.082893,
+            "gap": 0.417613,
+            "mutex": 0.000141,
+            "observation": 0.610548,
+            "total": 1.794726,
+            "wal": 0.679575,
+            "work": 0.195369
+          },
+          "status_p95": 0.494642,
+          "status_slow": 2,
+          "worst": {
+            "batch": 1,
+            "client_wait": 0.024206,
+            "commit": 6.456205,
+            "commit_wait": 0.138475,
+            "gap": 0.248037,
+            "mutex": 0.000141,
+            "observation": 0.116472,
+            "total": 6.899892,
+            "trial": 1,
+            "wal": 6.39839,
+            "wal_wait": 0.138475,
+            "work": 0.079037,
+            "worker_wait": 0.138475
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "split3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.751833,
+            "commit": 1.160866,
+            "commit_wait": 0.234518,
+            "gap": 0.582111,
+            "mutex": 0.000151,
+            "observation": 0.620688,
+            "total": 2.362821,
+            "wal": 0.976545,
+            "work": 0.152666
+          },
+          "status_p95": 0.435976,
+          "status_slow": 0,
+          "worst": {
+            "batch": 4,
+            "client_wait": 0.33099,
+            "commit": 5.052908,
+            "commit_wait": 0.0,
+            "gap": 0.498658,
+            "mutex": 9e-05,
+            "observation": 0.093107,
+            "total": 5.778601,
+            "trial": 23,
+            "wal": 4.988822,
+            "wal_wait": 0.0,
+            "work": 0.133838,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      }
+    },
+    "repeat": {
+      "compact": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.566101,
+            "commit": 0.352179,
+            "commit_wait": 0.173462,
+            "gap": 0.416653,
+            "mutex": 0.000153,
+            "observation": 0.398335,
+            "total": 1.102404,
+            "wal": 0.30646,
+            "work": 0.090013
+          },
+          "status_p95": 0.373362,
+          "status_slow": 0,
+          "worst": {
+            "batch": 7,
+            "client_wait": 0.02152,
+            "commit": 0.868653,
+            "commit_wait": 0.12441,
+            "gap": 0.38023,
+            "mutex": 8.2e-05,
+            "observation": 0.386257,
+            "total": 1.685461,
+            "trial": 17,
+            "wal": 0.287643,
+            "wal_wait": 0.12441,
+            "work": 0.050239,
+            "worker_wait": 0.12441
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "compact-idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.506521,
+            "commit": 0.893386,
+            "commit_wait": 0.173442,
+            "gap": 0.41586,
+            "mutex": 0.000149,
+            "observation": 0.41921,
+            "total": 1.556304,
+            "wal": 0.847617,
+            "work": 0.085908
+          },
+          "status_p95": 0.358035,
+          "status_slow": 0,
+          "worst": {
+            "batch": 3,
+            "client_wait": 0.235743,
+            "commit": 1.211171,
+            "commit_wait": 0.051025,
+            "gap": 0.178359,
+            "mutex": 0.000117,
+            "observation": 0.38641,
+            "total": 1.846672,
+            "trial": 2,
+            "wal": 1.16856,
+            "wal_wait": 0.051025,
+            "work": 0.070615,
+            "worker_wait": 0.051025
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.29893,
+            "commit": 0.240782,
+            "commit_wait": 0.0,
+            "gap": 0.217724,
+            "mutex": 0.000166,
+            "observation": 0.400725,
+            "total": 0.769848,
+            "wal": 0.19255,
+            "work": 0.093003
+          },
+          "status_p95": 0.281049,
+          "status_slow": 0,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.355257,
+            "commit": 0.223385,
+            "commit_wait": 0.0,
+            "gap": 0.167664,
+            "mutex": 8.8e-05,
+            "observation": 0.464845,
+            "total": 0.916896,
+            "trial": 8,
+            "wal": 0.178152,
+            "wal_wait": 0.0,
+            "work": 0.060914,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "dual3-idle": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.322287,
+            "commit": 0.993428,
+            "commit_wait": 0.006155,
+            "gap": 0.357942,
+            "mutex": 0.000169,
+            "observation": 0.430755,
+            "total": 1.443639,
+            "wal": 0.902411,
+            "work": 0.123424
+          },
+          "status_p95": 0.280675,
+          "status_slow": 0,
+          "worst": {
+            "batch": 6,
+            "client_wait": 0.259662,
+            "commit": 0.726223,
+            "commit_wait": 0.0,
+            "gap": 0.381254,
+            "mutex": 0.000108,
+            "observation": 0.378285,
+            "total": 1.563808,
+            "trial": 7,
+            "wal": 0.678242,
+            "wal_wait": 0.0,
+            "work": 0.077938,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "idle": {
+        "diagnostic": {
+          "client_wait_half": 8,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 1.20746,
+            "commit": 2.069731,
+            "commit_wait": 1.88988,
+            "gap": 1.106203,
+            "mutex": 0.000159,
+            "observation": 1.323255,
+            "total": 3.976528,
+            "wal": 2.018037,
+            "work": 0.088146
+          },
+          "status_p95": 2.110566,
+          "status_slow": 77,
+          "worst": {
+            "batch": 3,
+            "client_wait": 0.200806,
+            "commit": 1.839944,
+            "commit_wait": 1.686275,
+            "gap": 3.31604,
+            "mutex": 0.000117,
+            "observation": 0.094868,
+            "total": 5.320473,
+            "trial": 14,
+            "wal": 1.80031,
+            "wal_wait": 1.686275,
+            "work": 0.069504,
+            "worker_wait": 1.686275
+          }
+        },
+        "failures": [
+          {
+            "batch": 1,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.997195
+          },
+          {
+            "batch": 2,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.078238
+          },
+          {
+            "batch": 3,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.965672
+          },
+          {
+            "batch": 4,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.998402
+          },
+          {
+            "batch": 5,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.979384
+          },
+          {
+            "batch": 6,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.979266
+          },
+          {
+            "batch": 7,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 1.979464
+          },
+          {
+            "batch": 8,
+            "limit": 1.946039,
+            "metric": "status_p95_ms",
+            "value": 2.000128
+          }
+        ],
+        "individual_P_over_reference": []
+      },
+      "reserve": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.506388,
+            "commit": 0.337432,
+            "commit_wait": 0.161877,
+            "gap": 0.44899,
+            "mutex": 0.000136,
+            "observation": 0.486277,
+            "total": 1.138988,
+            "wal": 0.293881,
+            "work": 0.079972
+          },
+          "status_p95": 0.375295,
+          "status_slow": 0,
+          "worst": {
+            "batch": 8,
+            "client_wait": 0.021294,
+            "commit": 0.734906,
+            "commit_wait": 0.021131,
+            "gap": 0.492281,
+            "mutex": 7.3e-05,
+            "observation": 0.38306,
+            "total": 1.669855,
+            "trial": 17,
+            "wal": 0.146413,
+            "wal_wait": 0.021131,
+            "work": 0.059535,
+            "worker_wait": 0.021131
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "split": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.333146,
+            "commit": 0.224274,
+            "commit_wait": 0.025541,
+            "gap": 0.306209,
+            "mutex": 0.000173,
+            "observation": 0.463777,
+            "total": 0.958309,
+            "wal": 0.172478,
+            "work": 0.111098
+          },
+          "status_p95": 0.317378,
+          "status_slow": 0,
+          "worst": {
+            "batch": 1,
+            "client_wait": 0.451861,
+            "commit": 0.175611,
+            "commit_wait": 0.0,
+            "gap": 0.354889,
+            "mutex": 0.000156,
+            "observation": 0.900816,
+            "total": 1.501505,
+            "trial": 7,
+            "wal": 0.127385,
+            "wal_wait": 0.0,
+            "work": 0.070033,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      },
+      "split3": {
+        "diagnostic": {
+          "client_wait_half": 0,
+          "over_reference": [],
+          "p95": {
+            "client_wait": 0.676693,
+            "commit": 0.402136,
+            "commit_wait": 0.220504,
+            "gap": 0.502301,
+            "mutex": 0.000177,
+            "observation": 0.48474,
+            "total": 1.429328,
+            "wal": 0.329366,
+            "work": 0.095175
+          },
+          "status_p95": 0.458033,
+          "status_slow": 0,
+          "worst": {
+            "batch": 7,
+            "client_wait": 0.02223,
+            "commit": 1.06254,
+            "commit_wait": 0.0,
+            "gap": 0.27455,
+            "mutex": 0.000126,
+            "observation": 0.435631,
+            "total": 1.851345,
+            "trial": 13,
+            "wal": 1.014759,
+            "wal_wait": 0.0,
+            "work": 0.078498,
+            "worker_wait": 0.0
+          }
+        },
+        "failures": [],
+        "individual_P_over_reference": []
+      }
+    }
+  },
+  "original_spike": {
+    "subsequent_ms": {
+      "O": 2.547423,
+      "P": 2.546091,
+      "R": 2.34463,
+      "Z": 2.548955
+    },
+    "through_last_spike_ms": {
+      "O": 13.291883,
+      "P": 31.507636,
+      "R": 8.956606,
+      "Z": 28.299559
+    },
+    "trials": [
+      [
+        4,
+        31.507636
+      ],
+      [
+        16,
+        20.347274
+      ]
+    ],
+    "writer_peak_ms": [
+      25.19784,
+      18.68075
+    ]
+  },
+  "prior": {
+    "hosted": {
+      "compact": 0,
+      "compact-idle": 1,
+      "dual3": 0,
+      "dual3-idle": 1,
+      "idle": 14,
+      "reserve": 2,
+      "split": 3,
+      "split3": 0
+    },
+    "local": {
+      "compact": 0,
+      "compact-idle": 0,
+      "dual3": 0,
+      "dual3-idle": 0,
+      "idle": 0,
+      "reserve": 3,
+      "split": 0,
+      "split3": 0
+    },
+    "repeat": {
+      "compact": 0,
+      "compact-idle": 0,
+      "dual3": 0,
+      "dual3-idle": 4,
+      "idle": 8,
+      "reserve": 1,
+      "split": 0,
+      "split3": 0
+    }
+  },
+  "replacements": {
+    "compact": "compact",
+    "compact-idle": "compact",
+    "dual3": "dual3",
+    "dual3-idle": "dual3",
+    "idle": "compact",
+    "reserve": "compact",
+    "split": "dual3",
+    "split3": "split3"
+  },
+  "replay": {
+    "limit": 11.793427,
+    "over": [],
+    "p95": 1.755389
+  },
+  "reviews": {
+    "hosted": {
+      "compact": 0,
+      "compact-idle": 0,
+      "dual3": 0,
+      "dual3-idle": 0,
+      "idle": 8,
+      "reserve": 0,
+      "split": 0,
+      "split3": 0
+    },
+    "local": {
+      "compact": 0,
+      "compact-idle": 0,
+      "dual3": 0,
+      "dual3-idle": 0,
+      "idle": 0,
+      "reserve": 1,
+      "split": 0,
+      "split3": 0
+    },
+    "repeat": {
+      "compact": 0,
+      "compact-idle": 0,
+      "dual3": 0,
+      "dual3-idle": 0,
+      "idle": 8,
+      "reserve": 0,
+      "split": 0,
+      "split3": 0
+    }
+  }
+}
