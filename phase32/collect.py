@@ -1,0 +1,112 @@
+"""Measure completed work and wall time under the unchanged release traffic."""
+from contextlib import ExitStack
+from pathlib import Path
+import hashlib
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import time
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from phase24.collect import release
+from phase16.window import read_stats
+
+names=['idle','reserve','compact','compact-idle']
+# Williams square, twice. Every treatment follows every other twice within blocks.
+order=[names[(i+j)%4] for i in (0,1,2,3,3,2,1,0) for j in (0,1,3,2)]
+now=time.monotonic_ns
+
+
+def writer(path,cpu):
+    if cpu not in os.sched_getaffinity(0):
+        raise ValueError('writer mask')
+    os.sched_setaffinity(0,{cpu})
+    block=bytes(65536)
+    with tempfile.TemporaryFile() as f, path.open('w',buffering=1) as log:
+        print(cpu,os.sched_getscheduler(0),os.nice(0),file=log)
+        while True:
+            n=0
+            until=time.monotonic()+.020
+            while time.monotonic()<until:
+                hashlib.sha256(block).digest()
+                n+=1
+            start=now()
+            if os.pwrite(f.fileno(),block,0)!=len(block):
+                raise IOError('short write')
+            os.fdatasync(f.fileno())
+            end=now()
+            print(end,n,end-start,file=log)
+
+
+def trial(root,folder):
+    times=[]
+    def mark():
+        times.append(now())
+        return [sum(1 for _ in p.open())-1 for p in folder]
+    result=release(root,mark)
+    result['times']=times
+    result['cpus']=sorted(os.sched_getaffinity(0))
+    print(json.dumps(result))
+
+
+def stop(p):
+    p.terminate()
+    p.wait()
+
+
+def run(root,apps,launcher):
+    binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
+    for name in order:
+        def cmd(role):
+            front=role=='foreground'
+            if name=='idle':
+                if front:
+                    return ['taskset','-c','0,1',sys.executable,'-B',__file__]
+                flags=['--background','0,1','--idle']
+                command=[sys.executable,apps/'packaging/cpu-plan.py','--foreground','0,1',*flags,role]
+            else:
+                command=['bash',launcher,apps,name,role]
+            return [*command,'--',sys.executable,'-B',__file__]
+        with tempfile.TemporaryDirectory() as tmp, ExitStack() as stack:
+            paths=[Path(tmp)/str(i) for i in range(2)]
+            jobs=[]
+            for i,path in enumerate(paths):
+                p=subprocess.Popen([*cmd('background'),'writer',path,str(i if name=='idle' else 1)])
+                stack.callback(stop,p)
+                jobs.append(p)
+            for _ in range(200):
+                if all(p.exists() and p.stat().st_size>80 for p in paths):
+                    break
+                time.sleep(.025)
+            else:
+                raise RuntimeError('writers did not start')
+            time.sleep(.3)
+            before=read_stats()
+            start=now()
+            time.sleep(1)
+            end=now()
+            result=json.loads(subprocess.check_output([*cmd('foreground'),'trial',root,*paths]))
+            after=read_stats()
+            if any(p.poll() is not None for p in jobs):
+                raise RuntimeError('writer died')
+            events=[]
+            for path in paths:
+                lines=path.read_text().splitlines()
+                cpu,policy,nice=map(int,lines[0].split())
+                rows=[[int(t)-start,int(n),int(sync)] for t,n,sync in (line.split() for line in lines[1:])
+                      if start<int(t)<=result['times'][-1]]
+                events.append(dict(cpu=cpu,policy=policy,nice=nice,cycles=rows))
+            result['times']=[t-start for t in result['times']]
+            print(json.dumps(dict(result,variant=name,binary=binary,writers=events,quiet=end-start,
+                                  throttles=after['nr_throttled']-before['nr_throttled'])),flush=True)
+
+
+if __name__=='__main__':
+    if sys.argv[1]=='writer':
+        writer(Path(sys.argv[2]),int(sys.argv[3]))
+    elif sys.argv[1]=='trial':
+        trial(Path(sys.argv[2]),list(map(Path,sys.argv[3:])))
+    else:
+        run(*[Path(x).resolve() for x in sys.argv[1:]])
