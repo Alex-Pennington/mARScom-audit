@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -79,6 +79,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None):
                 background=cmd('background')
                 if writer_script is not None:
                     background[-1:]=[writer_script,apps]
+                if slice_tool and name == 'reserve':
+                    background.insert(-3, slice_tool)
                 p=subprocess.Popen([*background,'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
                 stack.callback(stop,p)
                 jobs.append(p)
@@ -93,7 +95,12 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None):
             start=now()
             time.sleep(1)
             end=now()
-            result=json.loads(subprocess.check_output([*cmd('foreground'),'trial',root,*paths]))
+            foreground=cmd('foreground')
+            if slice_tool:
+                foreground.insert(-3, slice_tool)
+            result=json.loads(subprocess.check_output([*foreground,'trial',root,*paths]))
+            if slice_tool:
+                result['slice_ns']=100000
             after=read_stats()
             if diagnose is not None:
                 result['probe']=diagnose(cmd('foreground')[:-1],paths,name)
