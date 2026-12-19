@@ -1,9 +1,11 @@
-"""Relink only Core in a new probe directory. Keep the baseline executable intact."""
+"""Relink Core and optionally the loopback modem in a new probe directory. Keep the baseline executable intact."""
 from pathlib import Path
 import os
 import subprocess
 import sys
 
+handoff=sys.argv[-1]=='--handoff'
+if handoff: sys.argv.pop()
 root,out=(Path(x).resolve() for x in sys.argv[1:])
 out.mkdir()
 (out/'bP').mkdir()
@@ -32,10 +34,15 @@ site='const auto event = without_dial_tags("acked by " + f.src);'
 replace(site,site+'\n                        { delivery::Transaction tx("A",f.id,sample28);')
 site='record_event(f.id, event);\n                        });'
 replace(site,site+' }')
+extra=[]
+if handoff:
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+    from phase29.instrument import inject
+    code,extra=inject(code,src,out)
 (out/'core.cpp').write_text(code)
 includes=['-I',os.environ['SQLITE_INCLUDE']] if 'SQLITE_INCLUDE' in os.environ else []
 subprocess.run(['c++','-std=c++17','-O3','-DNDEBUG','-fPIC','-I',src,*includes,
-                '-include',Path(__file__).resolve().with_name('trace.h'),out/'core.cpp',
+                '-include',Path(__file__).resolve().with_name('trace.h'),out/'core.cpp',*extra,
                 '-Wl,--wrap=sqlite3_exec,--export-dynamic-symbol=fsync,--export-dynamic-symbol=fdatasync',
                 'CMakeFiles/appliance-core.dir/src/main.cpp.o','CMakeFiles/pna_core_startup.dir/src/core_startup.cpp.o',
                 'libpna_core.a','libpna_ale.a','-l:libsqlite3.so.0','-lcrypto','-lz','-lexpat','-ldl','-pthread',

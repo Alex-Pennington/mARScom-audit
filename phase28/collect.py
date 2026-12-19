@@ -39,7 +39,7 @@ def join(rows,log):
     return list(rows.values())
 
 
-def collect(root,number):
+def collect(root,number,joiner=join):
     rows={}
     popen,call=subprocess.Popen,pairs.call
     row=None
@@ -83,7 +83,7 @@ def collect(root,number):
         with patch.object(subprocess,'Popen',capture),patch.object(pairs,'call',request),patch.object(pairs,'clock',clock):
             pairs.phoenix(root,None,False,record,25)
         log.seek(0)
-        return join(rows,log)
+        return joiner(rows,log)
 
 
 if __name__=='__main__':
