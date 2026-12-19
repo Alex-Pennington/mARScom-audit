@@ -1,0 +1,3462 @@
+{
+  "follow-hosted": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 3.59299,
+          "commit_p95": 0.527346,
+          "commits_5ms": 0,
+          "wal_p95": 0.444651
+        },
+        "frame_ack": {
+          "commit_max": 2.66565,
+          "commit_p95": 0.996603,
+          "commits_5ms": 0,
+          "wal_p95": 0.929201
+        },
+        "gates": {
+          "enqueue": [
+            1.829912,
+            1.423728,
+            1.879174,
+            1.313853,
+            1.318058,
+            1.444328
+          ],
+          "frame_ack": [
+            5.998854,
+            7.304629,
+            7.116165,
+            7.232822,
+            6.102965,
+            7.048641
+          ],
+          "inbox": [
+            4.379359,
+            4.506307,
+            5.234716,
+            4.277798,
+            4.329581,
+            4.211772
+          ]
+        },
+        "inbox": {
+          "commit_max": 2.170775,
+          "commit_p95": 0.457139,
+          "commits_5ms": 0,
+          "wal_p95": 0.386663
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.043734,
+            "commit": 1.816109,
+            "commit_wait": 0.0,
+            "gap": 0.247233,
+            "largest": "enqueue_commit",
+            "mutex": 0.00013,
+            "observation": 0.431231,
+            "total": 2.559441,
+            "wal": 1.746615,
+            "wal_wait": 0.0,
+            "work": 0.064738,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.783449,
+            "commit": 0.959266,
+            "commit_wait": 0.012868,
+            "gap": 2.82571,
+            "largest": "observation",
+            "mutex": 0.760148,
+            "observation": 2.731961,
+            "total": 7.679332,
+            "wal": 0.761217,
+            "wal_wait": 0.012868,
+            "work": 0.402247,
+            "worker_wait": 0.632693
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.677148,
+            "commit": 2.207459,
+            "commit_wait": 0.0,
+            "gap": 1.247132,
+            "largest": "enqueue_commit",
+            "mutex": 0.00019999999999999998,
+            "observation": 1.645653,
+            "total": 5.308438,
+            "wal": 2.070473,
+            "wal_wait": 0.0,
+            "work": 0.207994,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.446173,
+        "wait_p95": 0.215522,
+        "writer_syncs": [
+          691,
+          691
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.4869780000000001,
+          "passed": 6,
+          "values": [
+            1.480534,
+            1.220993,
+            1.580595,
+            1.857784,
+            1.493422,
+            1.194051
+          ],
+          "worst": 1.857784
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 7.089547,
+          "passed": 6,
+          "values": [
+            7.038133,
+            7.140961,
+            5.068766,
+            7.210706,
+            7.171187,
+            6.950603
+          ],
+          "worst": 7.210706
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 4.2863655000000005,
+          "passed": 6,
+          "values": [
+            3.912696,
+            4.57699,
+            4.279977,
+            4.943142,
+            4.292754,
+            4.033302
+          ],
+          "worst": 4.943142
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.260964,
+          "passed": 6,
+          "values": [
+            0.2693415,
+            0.262076,
+            0.264459,
+            0.25748899999999997,
+            0.25943150000000004,
+            0.25985199999999997
+          ],
+          "worst": 0.2693415
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.3504935,
+          "passed": 6,
+          "values": [
+            0.354705,
+            0.351381,
+            0.35108,
+            0.337019,
+            0.34523,
+            0.349907
+          ],
+          "worst": 0.354705
+        }
+      },
+      "throttles": 0
+    },
+    "compact-idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 2.743321,
+          "commit_p95": 0.978017,
+          "commits_5ms": 0,
+          "wal_p95": 0.906759
+        },
+        "frame_ack": {
+          "commit_max": 3.1538,
+          "commit_p95": 1.113952,
+          "commits_5ms": 0,
+          "wal_p95": 1.051186
+        },
+        "gates": {
+          "enqueue": [
+            2.074932,
+            2.101132,
+            2.112679,
+            1.890062,
+            1.780075,
+            1.817513
+          ],
+          "frame_ack": [
+            7.309222,
+            7.211707,
+            6.940738,
+            6.788633,
+            6.332822,
+            7.36792
+          ],
+          "inbox": [
+            4.912755,
+            5.718293,
+            5.746986,
+            5.025573,
+            4.754241,
+            4.700304
+          ]
+        },
+        "inbox": {
+          "commit_max": 1.564622,
+          "commit_p95": 0.676821,
+          "commits_5ms": 0,
+          "wal_p95": 0.610972
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.036785,
+            "commit": 2.743321,
+            "commit_wait": 0.125356,
+            "gap": 0.257749,
+            "largest": "enqueue_commit",
+            "mutex": 0.00011,
+            "observation": 0.418452,
+            "total": 3.483008,
+            "wal": 0.84115,
+            "wal_wait": 0.090584,
+            "work": 0.063376,
+            "worker_wait": 0.125356
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.011069,
+            "commit": 1.156574,
+            "commit_wait": 0.004046,
+            "gap": 4.385426,
+            "largest": "inbox_gap",
+            "mutex": 0.8504430000000001,
+            "observation": 2.491149,
+            "total": 9.27901,
+            "wal": 0.9817319999999999,
+            "wal_wait": 0.004046,
+            "work": 0.395418,
+            "worker_wait": 0.6199749999999999
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.136894,
+            "commit": 3.084586,
+            "commit_wait": 0.130443,
+            "gap": 1.258951,
+            "largest": "enqueue_commit",
+            "mutex": 0.00017,
+            "observation": 1.669341,
+            "total": 6.218338,
+            "wal": 1.115344,
+            "wal_wait": 0.09567099999999999,
+            "work": 0.20529000000000003,
+            "worker_wait": 0.130443
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.446124,
+        "wait_p95": 0.219327,
+        "writer_syncs": [
+          651,
+          650
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.6419885,
+          "passed": 6,
+          "values": [
+            1.628688,
+            1.497661,
+            1.655289,
+            1.595738,
+            1.701837,
+            1.969631
+          ],
+          "worst": 1.969631
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 7.159073,
+          "passed": 6,
+          "values": [
+            7.540932,
+            5.955621,
+            8.891142,
+            6.770055,
+            7.128091,
+            7.190055
+          ],
+          "worst": 8.891142
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 4.947925,
+          "passed": 6,
+          "values": [
+            4.877531,
+            4.471821,
+            5.06086,
+            5.111893,
+            4.586427,
+            5.018319
+          ],
+          "worst": 5.111893
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.25940425,
+          "passed": 6,
+          "values": [
+            0.26565099999999997,
+            0.25728850000000003,
+            0.25873599999999997,
+            0.26007250000000004,
+            0.26165,
+            0.25409349999999997
+          ],
+          "worst": 0.26565099999999997
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.3492115,
+          "passed": 6,
+          "values": [
+            0.362488,
+            0.353363,
+            0.347074,
+            0.349357,
+            0.349066,
+            0.339051
+          ],
+          "worst": 0.362488
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 5.252074,
+          "commit_p95": 2.018807,
+          "commits_5ms": 1,
+          "wal_p95": 1.932545
+        },
+        "frame_ack": {
+          "commit_max": 5.68083,
+          "commit_p95": 1.89578,
+          "commits_5ms": 1,
+          "wal_p95": 1.831092
+        },
+        "gates": {
+          "enqueue": [
+            3.339619,
+            3.856231,
+            3.354705,
+            4.081736,
+            3.916848,
+            3.801351
+          ],
+          "frame_ack": [
+            18.933329,
+            16.876002,
+            17.999838,
+            16.64564,
+            15.503675,
+            15.913812
+          ],
+          "inbox": [
+            12.943163,
+            10.986723,
+            11.374902,
+            11.272806,
+            13.507854,
+            12.146652
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.590798,
+          "commit_p95": 2.161681,
+          "commits_5ms": 0,
+          "wal_p95": 2.096672
+        }
+      },
+      "probe": {
+        "client_half": 5,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.122483,
+            "commit": 0.856673,
+            "commit_wait": 0.51323,
+            "gap": 3.379325,
+            "largest": "enqueue_gap",
+            "mutex": 0.00011,
+            "observation": 1.020095,
+            "total": 5.319649,
+            "wal": 0.792145,
+            "wal_wait": 0.51323,
+            "work": 0.063446,
+            "worker_wait": 0.51323
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 4.25368,
+            "commit": 4.595422,
+            "commit_wait": 3.554701,
+            "gap": 13.317181999999999,
+            "largest": "inbox_gap",
+            "mutex": 1.930828,
+            "observation": 1.150317,
+            "total": 21.345881,
+            "wal": 4.409461,
+            "wal_wait": 3.554701,
+            "work": 0.352132,
+            "worker_wait": 4.534582
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.737535,
+            "commit": 2.821088,
+            "commit_wait": 2.15969,
+            "gap": 11.259736,
+            "largest": "inbox_gap",
+            "mutex": 0.00017,
+            "observation": 2.139049,
+            "total": 16.43639,
+            "wal": 2.693335,
+            "wal_wait": 2.15969,
+            "work": 0.216347,
+            "worker_wait": 2.15969
+          }
+        },
+        "slow_status": 77,
+        "status_p95": 2.075443,
+        "wait_p95": 0.885857,
+        "writer_syncs": [
+          1288,
+          1289
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.414993,
+          "passed": 6,
+          "values": [
+            3.018113,
+            3.357909,
+            3.472077,
+            3.353139,
+            4.010795,
+            4.957617
+          ],
+          "worst": 4.957617
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 16.615194,
+          "passed": 6,
+          "values": [
+            19.630056,
+            15.982318,
+            16.775571,
+            15.616342,
+            17.430615,
+            16.454817
+          ],
+          "worst": 19.630056
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 12.0694965,
+          "passed": 6,
+          "values": [
+            13.506743,
+            11.623924,
+            12.515069,
+            11.186133,
+            16.434523,
+            11.456038
+          ],
+          "worst": 16.434523
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26163475,
+          "passed": 6,
+          "values": [
+            0.26195500000000005,
+            0.26093900000000003,
+            0.2613145,
+            0.255886,
+            0.26262050000000003,
+            0.2758005
+          ],
+          "worst": 0.2758005
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.662723,
+          "passed": 4,
+          "values": [
+            1.952176,
+            1.344519,
+            2.06853,
+            1.406342,
+            1.292229,
+            1.919104
+          ],
+          "worst": 2.06853
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "follow-local": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 5.854069,
+          "commit_p95": 1.764416,
+          "commits_5ms": 2,
+          "wal_p95": 1.594639
+        },
+        "frame_ack": {
+          "commit_max": 8.764298,
+          "commit_p95": 1.802279,
+          "commits_5ms": 2,
+          "wal_p95": 1.723984
+        },
+        "gates": {
+          "enqueue": [
+            3.442841,
+            2.877638,
+            2.590225,
+            2.520951,
+            3.107181,
+            1.703283
+          ],
+          "frame_ack": [
+            11.926297,
+            9.913088,
+            10.529991,
+            12.323078,
+            10.828658,
+            10.015486
+          ],
+          "inbox": [
+            9.980259,
+            8.547408,
+            7.189355,
+            8.398419,
+            7.819662,
+            7.857543
+          ]
+        },
+        "inbox": {
+          "commit_max": 4.645138,
+          "commit_p95": 1.002293,
+          "commits_5ms": 0,
+          "wal_p95": 0.895104
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.711996,
+            "commit": 5.854069,
+            "commit_wait": 0.0,
+            "gap": 0.553578,
+            "largest": "enqueue_commit",
+            "mutex": 9e-05,
+            "observation": 0.623511,
+            "total": 7.146498,
+            "wal": 5.792538,
+            "wal_wait": 0.0,
+            "work": 0.11525,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.958201,
+            "commit": 5.85459,
+            "commit_wait": 3.3749409999999997,
+            "gap": 2.659545,
+            "largest": "frame_ack_commit",
+            "mutex": 0.000171,
+            "observation": 3.327655,
+            "total": 12.545482,
+            "wal": 5.606161999999999,
+            "wal_wait": 3.3749409999999997,
+            "work": 0.7035210000000001,
+            "worker_wait": 3.397885
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.253227,
+            "commit": 1.2294999999999998,
+            "commit_wait": 0.189942,
+            "gap": 2.223229,
+            "largest": "observation",
+            "mutex": 0.000141,
+            "observation": 7.601345,
+            "total": 11.494226,
+            "wal": 1.1165720000000001,
+            "wal_wait": 0.189942,
+            "work": 0.44001100000000004,
+            "worker_wait": 0.189942
+          }
+        },
+        "slow_status": 3,
+        "status_p95": 0.513696,
+        "wait_p95": 0.265402,
+        "writer_syncs": [
+          793,
+          791
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.4785935,
+          "passed": 5,
+          "values": [
+            14.49085,
+            2.248511,
+            2.24259,
+            3.416446,
+            2.065973,
+            2.708676
+          ],
+          "worst": 14.49085
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 11.2189965,
+          "passed": 6,
+          "values": [
+            25.953442,
+            10.814592,
+            11.272736,
+            13.158564,
+            11.165257,
+            10.379845
+          ],
+          "worst": 25.953442
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 7.942287500000001,
+          "passed": 5,
+          "values": [
+            23.342931,
+            9.267535,
+            7.185503,
+            8.390648,
+            7.493927,
+            7.044574
+          ],
+          "worst": 23.342931
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26820125,
+          "passed": 6,
+          "values": [
+            0.2649415,
+            0.269049,
+            0.2802745,
+            0.2511015,
+            0.2673535,
+            0.2735335
+          ],
+          "worst": 0.2802745
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.4470445,
+          "passed": 5,
+          "values": [
+            2.081829,
+            0.387143,
+            0.373323,
+            0.742539,
+            0.470474,
+            0.423615
+          ],
+          "worst": 2.081829
+        }
+      },
+      "throttles": 0
+    },
+    "compact-idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 6.23394,
+          "commit_p95": 1.668434,
+          "commits_5ms": 3,
+          "wal_p95": 1.475807
+        },
+        "frame_ack": {
+          "commit_max": 7.526771,
+          "commit_p95": 1.954232,
+          "commits_5ms": 4,
+          "wal_p95": 1.828039
+        },
+        "gates": {
+          "enqueue": [
+            2.606397,
+            2.343312,
+            3.225193,
+            1.836738,
+            1.952255,
+            6.447576
+          ],
+          "frame_ack": [
+            14.193018,
+            13.957549,
+            16.336207,
+            9.023524,
+            10.497514,
+            14.398692
+          ],
+          "inbox": [
+            9.593359,
+            9.551492,
+            12.271681,
+            6.843893,
+            6.93695,
+            11.613688
+          ]
+        },
+        "inbox": {
+          "commit_max": 5.231312,
+          "commit_p95": 1.234569,
+          "commits_5ms": 1,
+          "wal_p95": 1.145978
+        }
+      },
+      "probe": {
+        "client_half": 1,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.550715,
+            "commit": 0.607299,
+            "commit_wait": 0.009304,
+            "gap": 7.668529,
+            "largest": "enqueue_gap",
+            "mutex": 9e-05,
+            "observation": 0.570514,
+            "total": 8.961612,
+            "wal": 0.540159,
+            "wal_wait": 0.009304,
+            "work": 0.11518,
+            "worker_wait": 0.009304
+          }
+        },
+        "frame_ack": {
+          "above": 1,
+          "largest": {
+            "inbox_gap": 1
+          },
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.114423,
+            "commit": 3.16188,
+            "commit_wait": 0.318492,
+            "gap": 25.000982999999998,
+            "largest": "inbox_gap",
+            "mutex": 0.0002,
+            "observation": 0.881183,
+            "total": 29.750111,
+            "wal": 2.76721,
+            "wal_wait": 0.318492,
+            "work": 0.705865,
+            "worker_wait": 0.318492
+          }
+        },
+        "inbox": {
+          "above": 1,
+          "largest": {
+            "inbox_gap": 1
+          },
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 2.492933,
+            "commit": 2.566026,
+            "commit_wait": 0.292834,
+            "gap": 21.780677,
+            "largest": "inbox_gap",
+            "mutex": 0.00016,
+            "observation": 2.469884,
+            "total": 27.320065,
+            "wal": 2.22186,
+            "wal_wait": 0.292834,
+            "work": 0.5033179999999999,
+            "worker_wait": 0.292834
+          }
+        },
+        "slow_status": 1,
+        "status_p95": 0.549102,
+        "wait_p95": 0.274858,
+        "writer_syncs": [
+          631,
+          629
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.9029040000000004,
+          "passed": 6,
+          "values": [
+            2.744733,
+            3.061075,
+            3.887644,
+            3.927172,
+            2.106582,
+            2.383281
+          ],
+          "worst": 3.927172
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 11.288105999999999,
+          "passed": 6,
+          "values": [
+            10.24494,
+            14.0906,
+            11.412861,
+            11.163351,
+            12.129064,
+            9.800028
+          ],
+          "worst": 14.0906
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 8.173406,
+          "passed": 6,
+          "values": [
+            6.832186,
+            10.170218,
+            7.052523,
+            8.641629,
+            8.789644,
+            7.705183
+          ],
+          "worst": 10.170218
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.27263375,
+          "passed": 6,
+          "values": [
+            0.2646625,
+            0.312623,
+            0.2221885,
+            0.280605,
+            0.296931,
+            0.2646615
+          ],
+          "worst": 0.312623
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.45257250000000004,
+          "passed": 6,
+          "values": [
+            0.401916,
+            1.297523,
+            0.338301,
+            0.656101,
+            0.503229,
+            0.364388
+          ],
+          "worst": 1.297523
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 6.795654,
+          "commit_p95": 2.158446,
+          "commits_5ms": 3,
+          "wal_p95": 1.818213
+        },
+        "frame_ack": {
+          "commit_max": 9.027226,
+          "commit_p95": 2.318788,
+          "commits_5ms": 5,
+          "wal_p95": 2.25728
+        },
+        "gates": {
+          "enqueue": [
+            3.873913,
+            4.145968,
+            4.09299,
+            6.85194,
+            2.921421,
+            4.275303
+          ],
+          "frame_ack": [
+            14.214994,
+            14.380102,
+            12.373812,
+            15.612946,
+            10.542433,
+            14.553187
+          ],
+          "inbox": [
+            7.857109,
+            10.23422,
+            10.580286,
+            11.954031,
+            8.895947,
+            11.327738
+          ]
+        },
+        "inbox": {
+          "commit_max": 5.857078,
+          "commit_p95": 1.706555,
+          "commits_5ms": 2,
+          "wal_p95": 1.512708
+        }
+      },
+      "probe": {
+        "client_half": 2,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.314196,
+            "commit": 0.547179,
+            "commit_wait": 0.010846,
+            "gap": 1.53384,
+            "largest": "observation",
+            "mutex": 8e-05,
+            "observation": 5.410938,
+            "total": 7.570984,
+            "wal": 0.452129,
+            "wal_wait": 0.010846,
+            "work": 0.078947,
+            "worker_wait": 0.010846
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.083333,
+            "commit": 7.544491,
+            "commit_wait": 3.466165,
+            "gap": 3.315145,
+            "largest": "frame_ack_mutex",
+            "mutex": 5.354279999999999,
+            "observation": 1.801124,
+            "total": 18.735085,
+            "wal": 7.295392,
+            "wal_wait": 3.466165,
+            "work": 0.720045,
+            "worker_wait": 3.466165
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.529114,
+            "commit": 1.268198,
+            "commit_wait": 0.037054,
+            "gap": 3.874135,
+            "largest": "observation",
+            "mutex": 0.000141,
+            "observation": 8.551543,
+            "total": 13.964607,
+            "wal": 1.105056,
+            "wal_wait": 0.037054,
+            "work": 0.27059,
+            "worker_wait": 0.037054
+          }
+        },
+        "slow_status": 3,
+        "status_p95": 0.509315,
+        "wait_p95": 0.213897,
+        "writer_syncs": [
+          909,
+          950
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.8562719999999997,
+          "passed": 6,
+          "values": [
+            4.065227,
+            1.864368,
+            2.754739,
+            5.959549,
+            2.957805,
+            1.733768
+          ],
+          "worst": 5.959549
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 11.7175705,
+          "passed": 6,
+          "values": [
+            11.127046,
+            11.094332,
+            11.032506,
+            12.308095,
+            22.425609,
+            13.359991
+          ],
+          "worst": 22.425609
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.267640499999999,
+          "passed": 6,
+          "values": [
+            6.828754,
+            9.32216,
+            9.213121,
+            9.781345,
+            20.804441,
+            7.684707
+          ],
+          "worst": 20.804441
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.28309650000000003,
+          "passed": 6,
+          "values": [
+            0.29790700000000003,
+            0.23461749999999998,
+            0.28952350000000004,
+            0.2766695,
+            0.31054400000000004,
+            0.2620165
+          ],
+          "worst": 0.31054400000000004
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.455329,
+          "passed": 6,
+          "values": [
+            0.763622,
+            0.389887,
+            0.484788,
+            0.798522,
+            0.42587,
+            0.360772
+          ],
+          "worst": 0.798522
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "follow-repeat": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 31.025926,
+          "commit_p95": 0.518528,
+          "commits_5ms": 1,
+          "wal_p95": 0.431591
+        },
+        "frame_ack": {
+          "commit_max": 1.907921,
+          "commit_p95": 1.0924,
+          "commits_5ms": 0,
+          "wal_p95": 1.022729
+        },
+        "gates": {
+          "enqueue": [
+            1.633514,
+            1.417144,
+            1.845908,
+            1.422971,
+            2.230818,
+            1.705028
+          ],
+          "frame_ack": [
+            6.540085,
+            6.145867,
+            6.699638,
+            6.570256,
+            8.348358,
+            7.976176
+          ],
+          "inbox": [
+            4.876576,
+            4.527915,
+            4.488629,
+            4.813831,
+            5.315151,
+            4.800958
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.458288,
+          "commit_p95": 0.408757,
+          "commits_5ms": 0,
+          "wal_p95": 0.324702
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.330509,
+            "commit": 0.153818,
+            "commit_wait": 0.0,
+            "gap": 2.772411,
+            "largest": "enqueue_gap",
+            "mutex": 0.00011,
+            "observation": 0.446763,
+            "total": 3.464207,
+            "wal": 0.098396,
+            "wal_wait": 0.0,
+            "work": 0.091105,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 2.061302,
+            "commit": 1.036568,
+            "commit_wait": 0.05373,
+            "gap": 3.402996,
+            "largest": "observation",
+            "mutex": 0.902469,
+            "observation": 2.791639,
+            "total": 8.568746,
+            "wal": 0.804233,
+            "wal_wait": 0.05373,
+            "work": 0.435074,
+            "worker_wait": 0.71506
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.510435,
+            "commit": 0.489666,
+            "commit_wait": 0.0,
+            "gap": 3.8717319999999997,
+            "largest": "enqueue_gap",
+            "mutex": 0.00015000000000000001,
+            "observation": 2.013275,
+            "total": 6.640366,
+            "wal": 0.359042,
+            "wal_wait": 0.0,
+            "work": 0.26554300000000003,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.522956,
+        "wait_p95": 0.259154,
+        "writer_syncs": [
+          738,
+          739
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.5537505,
+          "passed": 6,
+          "values": [
+            1.099101,
+            1.524384,
+            1.811727,
+            1.254331,
+            1.802703,
+            1.583117
+          ],
+          "worst": 1.811727
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 7.629441,
+          "passed": 6,
+          "values": [
+            6.032431,
+            7.525506,
+            7.411495,
+            7.89364,
+            7.895557,
+            7.733376
+          ],
+          "worst": 7.895557
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 4.5093765,
+          "passed": 6,
+          "values": [
+            4.685202,
+            4.549316,
+            5.07617,
+            4.198718,
+            4.456047,
+            4.469437
+          ],
+          "worst": 5.07617
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.32984725,
+          "passed": 6,
+          "values": [
+            0.3299145,
+            0.32977999999999996,
+            0.325959,
+            0.3307205,
+            0.323665,
+            0.3299295
+          ],
+          "worst": 0.3307205
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.4184555,
+          "passed": 6,
+          "values": [
+            0.412943,
+            0.421957,
+            0.413213,
+            0.422627,
+            0.421916,
+            0.414995
+          ],
+          "worst": 0.422627
+        }
+      },
+      "throttles": 0
+    },
+    "compact-idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 3.372212,
+          "commit_p95": 0.949609,
+          "commits_5ms": 0,
+          "wal_p95": 0.74061
+        },
+        "frame_ack": {
+          "commit_max": 2.225786,
+          "commit_p95": 1.116489,
+          "commits_5ms": 0,
+          "wal_p95": 1.054075
+        },
+        "gates": {
+          "enqueue": [
+            1.905831,
+            1.757701,
+            2.231189,
+            2.108496,
+            1.737305,
+            2.005405
+          ],
+          "frame_ack": [
+            8.161143,
+            6.425393,
+            6.929169,
+            7.300495,
+            8.086305,
+            7.402713
+          ],
+          "inbox": [
+            5.254265,
+            5.1373,
+            5.530143,
+            4.816692,
+            4.70987,
+            5.400462
+          ]
+        },
+        "inbox": {
+          "commit_max": 2.633974,
+          "commit_p95": 0.518108,
+          "commits_5ms": 0,
+          "wal_p95": 0.436799
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.284912,
+            "commit": 3.372212,
+            "commit_wait": 0.0,
+            "gap": 0.274768,
+            "largest": "enqueue_commit",
+            "mutex": 9e-05,
+            "observation": 0.106528,
+            "total": 3.848549,
+            "wal": 3.30284,
+            "wal_wait": 0.0,
+            "work": 0.094951,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.70979,
+            "commit": 2.059008,
+            "commit_wait": 0.01301,
+            "gap": 2.2746779999999998,
+            "largest": "frame_ack_mutex",
+            "mutex": 2.903562,
+            "observation": 0.84169,
+            "total": 8.511551,
+            "wal": 1.847734,
+            "wal_wait": 0.01301,
+            "work": 0.43261299999999997,
+            "worker_wait": 0.219997
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.369397,
+            "commit": 3.692467,
+            "commit_wait": 0.0,
+            "gap": 1.441218,
+            "largest": "enqueue_commit",
+            "mutex": 0.000151,
+            "observation": 2.031724,
+            "total": 7.446507,
+            "wal": 3.5465820000000003,
+            "wal_wait": 0.0,
+            "work": 0.280947,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.524118,
+        "wait_p95": 0.262429,
+        "writer_syncs": [
+          697,
+          695
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.6876845,
+          "passed": 6,
+          "values": [
+            1.750989,
+            1.763469,
+            1.803145,
+            1.62438,
+            1.576466,
+            1.34112
+          ],
+          "worst": 1.803145
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 7.4068205,
+          "passed": 6,
+          "values": [
+            7.273014,
+            6.530338,
+            7.485214,
+            7.328427,
+            7.743367,
+            7.833752
+          ],
+          "worst": 7.833752
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 4.871841,
+          "passed": 6,
+          "values": [
+            5.526159,
+            4.731297,
+            5.012385,
+            5.125523,
+            4.483035,
+            4.510101
+          ],
+          "worst": 5.526159
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.32853,
+          "passed": 6,
+          "values": [
+            0.33385,
+            0.3327795,
+            0.3284975,
+            0.32535250000000004,
+            0.32377,
+            0.3285625
+          ],
+          "worst": 0.33385
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.420424,
+          "passed": 6,
+          "values": [
+            0.426353,
+            0.42453,
+            0.412592,
+            0.402117,
+            0.429356,
+            0.416318
+          ],
+          "worst": 0.429356
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 5.829739,
+          "commit_p95": 1.857355,
+          "commits_5ms": 1,
+          "wal_p95": 1.7788
+        },
+        "frame_ack": {
+          "commit_max": 5.745986,
+          "commit_p95": 2.103675,
+          "commits_5ms": 1,
+          "wal_p95": 1.957125
+        },
+        "gates": {
+          "enqueue": [
+            3.615465,
+            3.076385,
+            3.06691,
+            5.237602,
+            4.052533,
+            3.966694
+          ],
+          "frame_ack": [
+            17.112753,
+            15.793958,
+            16.622359,
+            18.666047,
+            17.198246,
+            15.939525
+          ],
+          "inbox": [
+            12.975003,
+            11.260931,
+            12.945224,
+            13.241578,
+            13.321574,
+            12.133229
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.506502,
+          "commit_p95": 2.063803,
+          "commits_5ms": 0,
+          "wal_p95": 1.968401
+        }
+      },
+      "probe": {
+        "client_half": 7,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.912151,
+            "commit": 1.813941,
+            "commit_wait": 1.488615,
+            "gap": 2.977238,
+            "largest": "enqueue_gap",
+            "mutex": 9e-05,
+            "observation": 1.025151,
+            "total": 5.905162,
+            "wal": 1.735815,
+            "wal_wait": 1.488615,
+            "work": 0.088742,
+            "worker_wait": 1.488615
+          }
+        },
+        "frame_ack": {
+          "above": 1,
+          "largest": {
+            "frame_ack_mutex": 1
+          },
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.939944,
+            "commit": 6.125368,
+            "commit_wait": 5.135656,
+            "gap": 10.103401,
+            "largest": "frame_ack_mutex",
+            "mutex": 10.605144,
+            "observation": 1.065451,
+            "total": 29.014368,
+            "wal": 5.869159,
+            "wal_wait": 5.135656,
+            "work": 1.1150039999999999,
+            "worker_wait": 6.447858
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.693797,
+            "commit": 3.4271570000000002,
+            "commit_wait": 2.5454,
+            "gap": 2.663612,
+            "largest": "observation",
+            "mutex": 0.000131,
+            "observation": 10.066126,
+            "total": 17.002569,
+            "wal": 3.226177,
+            "wal_wait": 2.5454,
+            "work": 0.845543,
+            "worker_wait": 3.121493
+          }
+        },
+        "slow_status": 35,
+        "status_p95": 2.067306,
+        "wait_p95": 0.935335,
+        "writer_syncs": [
+          1356,
+          1310
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.8704675,
+          "passed": 6,
+          "values": [
+            3.293937,
+            5.356747,
+            3.94994,
+            3.954804,
+            3.790995,
+            3.114298
+          ],
+          "worst": 5.356747
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.695346999999998,
+          "passed": 6,
+          "values": [
+            17.771248,
+            23.142948,
+            17.300515,
+            17.619446,
+            17.96907,
+            17.604071
+          ],
+          "worst": 23.142948
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 12.632325,
+          "passed": 6,
+          "values": [
+            13.992461,
+            14.044643,
+            12.293507,
+            12.971143,
+            11.387055,
+            11.322849
+          ],
+          "worst": 14.044643
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.346351,
+          "passed": 6,
+          "values": [
+            0.342658,
+            0.34244399999999997,
+            0.39169149999999997,
+            0.3294985,
+            0.4143445,
+            0.350044
+          ],
+          "worst": 0.4143445
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.0341525000000003,
+          "passed": 0,
+          "values": [
+            2.035961,
+            1.994333,
+            2.043522,
+            2.045103,
+            2.030322,
+            2.032344
+          ],
+          "worst": 2.045103
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "hosted": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 0.832789,
+          "commit_p95": 0.32918,
+          "commits_5ms": 0,
+          "wal_p95": 0.283026
+        },
+        "frame_ack": {
+          "commit_max": 1.270769,
+          "commit_p95": 0.642481,
+          "commits_5ms": 0,
+          "wal_p95": 0.602688
+        },
+        "gates": {
+          "enqueue": [
+            1.051998,
+            1.234635,
+            1.094321,
+            0.96605,
+            0.977069,
+            1.06309
+          ],
+          "frame_ack": [
+            3.955315,
+            5.808574,
+            5.983673,
+            3.918387,
+            3.830254,
+            3.952944
+          ],
+          "inbox": [
+            3.13333,
+            2.913394,
+            3.229923,
+            3.02345,
+            3.032116,
+            2.933103
+          ]
+        },
+        "inbox": {
+          "commit_max": 0.474504,
+          "commit_p95": 0.273078,
+          "commits_5ms": 0,
+          "wal_p95": 0.233823
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.354649,
+            "commit": 0.664639,
+            "commit_wait": 0.015917,
+            "gap": 0.486124,
+            "largest": "enqueue_commit",
+            "mutex": 7.3e-05,
+            "observation": 0.365507,
+            "total": 1.569997,
+            "wal": 0.15667,
+            "wal_wait": 0.015917,
+            "work": 0.053654,
+            "worker_wait": 0.015917
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.953948,
+            "commit": 0.614047,
+            "commit_wait": 0.120689,
+            "gap": 2.070035,
+            "largest": "observation",
+            "mutex": 0.641537,
+            "observation": 2.581049,
+            "total": 6.207763,
+            "wal": 0.48458199999999996,
+            "wal_wait": 0.120689,
+            "work": 0.301095,
+            "worker_wait": 0.72727
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.516715,
+            "commit": 0.986417,
+            "commit_wait": 0.18768200000000002,
+            "gap": 1.02454,
+            "largest": "observation",
+            "mutex": 0.000184,
+            "observation": 1.492775,
+            "total": 3.673694,
+            "wal": 0.439245,
+            "wal_wait": 0.18768200000000002,
+            "work": 0.169778,
+            "worker_wait": 0.18768200000000002
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.332423,
+        "wait_p95": 0.158709,
+        "writer_syncs": [
+          593,
+          593
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 0.9886945,
+          "passed": 6,
+          "values": [
+            1.021888,
+            0.880496,
+            0.896261,
+            0.996887,
+            1.01876,
+            0.980502
+          ],
+          "worst": 1.021888
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 4.929399999999999,
+          "passed": 6,
+          "values": [
+            5.90426,
+            3.590602,
+            5.684187,
+            4.174613,
+            5.823575,
+            3.690746
+          ],
+          "worst": 5.90426
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 2.901071,
+          "passed": 6,
+          "values": [
+            2.982443,
+            2.817329,
+            2.861557,
+            3.086351,
+            2.940585,
+            2.734954
+          ],
+          "worst": 3.086351
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.1574115,
+          "passed": 6,
+          "values": [
+            0.158588,
+            0.1583675,
+            0.1562155,
+            0.15645550000000003,
+            0.159339,
+            0.1559165
+          ],
+          "worst": 0.159339
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.255869,
+          "passed": 6,
+          "values": [
+            0.254781,
+            0.251946,
+            0.249453,
+            0.256957,
+            0.261372,
+            0.266004
+          ],
+          "worst": 0.266004
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 5.053794,
+          "commit_p95": 2.09202,
+          "commits_5ms": 1,
+          "wal_p95": 1.979974
+        },
+        "frame_ack": {
+          "commit_max": 7.829745,
+          "commit_p95": 1.902831,
+          "commits_5ms": 1,
+          "wal_p95": 1.867151
+        },
+        "gates": {
+          "enqueue": [
+            3.313272,
+            3.395183,
+            2.980759,
+            3.420743,
+            3.452798,
+            2.640847
+          ],
+          "frame_ack": [
+            15.959976,
+            16.248164,
+            15.793754,
+            15.42893,
+            16.905258,
+            14.626758
+          ],
+          "inbox": [
+            9.496436,
+            10.976933,
+            9.648041,
+            11.324102,
+            11.699643,
+            9.928354
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.753049,
+          "commit_p95": 1.900286,
+          "commits_5ms": 0,
+          "wal_p95": 1.862776
+        }
+      },
+      "probe": {
+        "client_half": 1,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.506013,
+            "commit": 1.866737,
+            "commit_wait": 1.692119,
+            "gap": 3.721404,
+            "largest": "enqueue_gap",
+            "mutex": 0.000148,
+            "observation": 1.022539,
+            "total": 6.663955,
+            "wal": 1.826152,
+            "wal_wait": 1.692119,
+            "work": 0.053127,
+            "worker_wait": 1.692119
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 4.585541,
+            "commit": 5.4516919999999995,
+            "commit_wait": 4.975052,
+            "gap": 10.867982999999999,
+            "largest": "inbox_gap",
+            "mutex": 0.00042,
+            "observation": 2.052001,
+            "total": 18.708413,
+            "wal": 5.329275,
+            "wal_wait": 4.975052,
+            "work": 0.336317,
+            "worker_wait": 4.975052
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.907685,
+            "commit": 3.625243,
+            "commit_wait": 3.306085,
+            "gap": 7.82859,
+            "largest": "inbox_gap",
+            "mutex": 0.00027499999999999996,
+            "observation": 1.031401,
+            "total": 12.672382,
+            "wal": 3.546919,
+            "wal_wait": 3.306085,
+            "work": 0.186873,
+            "worker_wait": 3.306085
+          }
+        },
+        "slow_status": 88,
+        "status_p95": 2.016896,
+        "wait_p95": 0.934076,
+        "writer_syncs": [
+          1256,
+          1219
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.2717515,
+          "passed": 6,
+          "values": [
+            3.318433,
+            3.197775,
+            3.970169,
+            3.104351,
+            3.777756,
+            3.22507
+          ],
+          "worst": 3.970169
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 16.2448605,
+          "passed": 6,
+          "values": [
+            17.99548,
+            16.496495,
+            14.013256,
+            15.023685,
+            16.994811,
+            15.993226
+          ],
+          "worst": 17.99548
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 10.498573,
+          "passed": 6,
+          "values": [
+            17.149359,
+            9.72079,
+            9.518284,
+            10.505372,
+            11.542914,
+            10.491774
+          ],
+          "worst": 17.149359
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.18076275,
+          "passed": 6,
+          "values": [
+            0.181227,
+            0.1802985,
+            0.181254,
+            0.1752185,
+            0.1857865,
+            0.179429
+          ],
+          "worst": 0.1857865
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.019663,
+          "passed": 0,
+          "values": [
+            2.017227,
+            2.024074,
+            2.022099,
+            2.016142,
+            2.005889,
+            2.02222
+          ],
+          "worst": 2.024074
+        }
+      },
+      "throttles": 0
+    },
+    "reserve": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 2.904535,
+          "commit_p95": 0.32204,
+          "commits_5ms": 0,
+          "wal_p95": 0.277708
+        },
+        "frame_ack": {
+          "commit_max": 3.182743,
+          "commit_p95": 0.75792,
+          "commits_5ms": 0,
+          "wal_p95": 0.724149
+        },
+        "gates": {
+          "enqueue": [
+            1.154318,
+            0.958496,
+            1.156563,
+            1.166021,
+            1.10761,
+            1.237579
+          ],
+          "frame_ack": [
+            6.548126,
+            3.964911,
+            4.360514,
+            6.405895,
+            6.331656,
+            6.317296
+          ],
+          "inbox": [
+            4.121127,
+            2.931847,
+            3.486028,
+            3.38635,
+            3.195328,
+            3.222692
+          ]
+        },
+        "inbox": {
+          "commit_max": 1.744113,
+          "commit_p95": 0.308793,
+          "commits_5ms": 0,
+          "wal_p95": 0.26522
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.207785,
+            "commit": 0.197883,
+            "commit_wait": 0.0,
+            "gap": 0.416772,
+            "largest": "observation",
+            "mutex": 7.2e-05,
+            "observation": 1.308961,
+            "total": 1.974276,
+            "wal": 0.157749,
+            "wal_wait": 0.0,
+            "work": 0.050588,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.963785,
+            "commit": 0.5815440000000001,
+            "commit_wait": 0.06966,
+            "gap": 1.925077,
+            "largest": "observation",
+            "mutex": 1.4494440000000002,
+            "observation": 2.62412,
+            "total": 6.892468,
+            "wal": 0.467491,
+            "wal_wait": 0.06966,
+            "work": 0.312283,
+            "worker_wait": 0.731809
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.207785,
+            "commit": 0.378151,
+            "commit_wait": 0.0,
+            "gap": 0.984634,
+            "largest": "observation",
+            "mutex": 0.000167,
+            "observation": 4.058487,
+            "total": 5.583143,
+            "wal": 0.303111,
+            "wal_wait": 0.0,
+            "work": 0.16170400000000001,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 0,
+        "status_p95": 0.339699,
+        "wait_p95": 0.162846,
+        "writer_syncs": [
+          548,
+          550
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 0.9976989999999999,
+          "passed": 6,
+          "values": [
+            1.255787,
+            1.010735,
+            0.893045,
+            0.920974,
+            1.234801,
+            0.984663
+          ],
+          "worst": 1.255787
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 5.8709785,
+          "passed": 6,
+          "values": [
+            6.49213,
+            4.348964,
+            5.755514,
+            3.718541,
+            6.001575,
+            5.986443
+          ],
+          "worst": 6.49213
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 3.0018830000000003,
+          "passed": 6,
+          "values": [
+            3.00799,
+            2.995776,
+            3.647579,
+            2.878656,
+            2.916878,
+            3.179642
+          ],
+          "worst": 3.647579
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.15798425,
+          "passed": 6,
+          "values": [
+            0.15713850000000001,
+            0.156673,
+            0.163391,
+            0.160143,
+            0.15883,
+            0.15661049999999999
+          ],
+          "worst": 0.163391
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.25985349999999996,
+          "passed": 6,
+          "values": [
+            0.252103,
+            0.248238,
+            0.26175,
+            0.263112,
+            0.274494,
+            0.257957
+          ],
+          "worst": 0.274494
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "local": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 4.968029,
+          "commit_p95": 1.492655,
+          "commits_5ms": 0,
+          "wal_p95": 1.374358
+        },
+        "frame_ack": {
+          "commit_max": 4.594096,
+          "commit_p95": 2.103574,
+          "commits_5ms": 0,
+          "wal_p95": 1.996939
+        },
+        "gates": {
+          "enqueue": [
+            2.043312,
+            3.675905,
+            3.557846,
+            2.553341,
+            3.259674,
+            5.593182
+          ],
+          "frame_ack": [
+            9.405962,
+            12.954576,
+            16.472425,
+            14.02173,
+            9.720636,
+            12.004632
+          ],
+          "inbox": [
+            7.526866,
+            10.165761,
+            11.321145,
+            10.82302,
+            7.71209,
+            9.625027
+          ]
+        },
+        "inbox": {
+          "commit_max": 4.000851,
+          "commit_p95": 1.363991,
+          "commits_5ms": 0,
+          "wal_p95": 1.278236
+        }
+      },
+      "probe": {
+        "client_half": 2,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.04075,
+            "commit": 4.936452,
+            "commit_wait": 0.0,
+            "gap": 0.661297,
+            "largest": "enqueue_commit",
+            "mutex": 0.00011,
+            "observation": 0.845669,
+            "total": 6.526911,
+            "wal": 4.743306,
+            "wal_wait": 0.0,
+            "work": 0.083383,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.461127,
+            "commit": 2.957869,
+            "commit_wait": 0.037406,
+            "gap": 10.100522999999999,
+            "largest": "inbox_gap",
+            "mutex": 1.232901,
+            "observation": 1.744568,
+            "total": 17.468467,
+            "wal": 2.421969,
+            "wal_wait": 0.037406,
+            "work": 1.432606,
+            "worker_wait": 0.346885
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.206129,
+            "commit": 2.3188649999999997,
+            "commit_wait": 0.027912,
+            "gap": 6.209664,
+            "largest": "inbox_gap",
+            "mutex": 0.00035000000000000005,
+            "observation": 4.077404,
+            "total": 13.718106,
+            "wal": 1.943502,
+            "wal_wait": 0.027912,
+            "work": 1.111823,
+            "worker_wait": 0.027912
+          }
+        },
+        "slow_status": 4,
+        "status_p95": 0.689404,
+        "wait_p95": 0.330049,
+        "writer_syncs": [
+          834,
+          831
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.2774270000000003,
+          "passed": 6,
+          "values": [
+            3.967038,
+            2.021062,
+            2.755612,
+            4.87167,
+            3.136943,
+            3.417911
+          ],
+          "worst": 4.87167
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 14.988446,
+          "passed": 6,
+          "values": [
+            11.513363,
+            10.945111,
+            15.192492,
+            15.455251,
+            15.020054,
+            14.956838
+          ],
+          "worst": 15.455251
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.7829905,
+          "passed": 6,
+          "values": [
+            9.508588,
+            7.580185,
+            8.056164,
+            12.232619,
+            13.977754,
+            10.057393
+          ],
+          "worst": 13.977754
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26780499999999996,
+          "passed": 6,
+          "values": [
+            0.267249,
+            0.26836099999999996,
+            0.26983599999999996,
+            0.279513,
+            0.231111,
+            0.2346075
+          ],
+          "worst": 0.279513
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.40653649999999997,
+          "passed": 6,
+          "values": [
+            0.40695,
+            1.74897,
+            0.406123,
+            0.368645,
+            0.361053,
+            1.099248
+          ],
+          "worst": 1.74897
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 4.838434,
+          "commit_p95": 1.588796,
+          "commits_5ms": 0,
+          "wal_p95": 1.482619
+        },
+        "frame_ack": {
+          "commit_max": 10.327325,
+          "commit_p95": 2.194293,
+          "commits_5ms": 3,
+          "wal_p95": 2.120063
+        },
+        "gates": {
+          "enqueue": [
+            1.840563,
+            2.124297,
+            6.881637,
+            2.550227,
+            2.372404,
+            3.843869
+          ],
+          "frame_ack": [
+            11.670575,
+            15.108816,
+            15.92706,
+            10.282869,
+            11.882009,
+            18.239391
+          ],
+          "inbox": [
+            7.389604,
+            9.531064,
+            11.291898,
+            7.552036,
+            7.200245,
+            9.482686
+          ]
+        },
+        "inbox": {
+          "commit_max": 6.68071,
+          "commit_p95": 1.950932,
+          "commits_5ms": 2,
+          "wal_p95": 1.846402
+        }
+      },
+      "probe": {
+        "client_half": 5,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 5.857038,
+            "commit": 0.744911,
+            "commit_wait": 0.0,
+            "gap": 6.31278,
+            "largest": "enqueue_gap",
+            "mutex": 0.00029,
+            "observation": 0.140117,
+            "total": 7.299778,
+            "wal": 0.658924,
+            "wal_wait": 0.0,
+            "work": 0.10168,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 1,
+          "largest": {
+            "inbox_gap": 1
+          },
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 17.26649,
+            "commit": 7.703935,
+            "commit_wait": 0.47742700000000005,
+            "gap": 16.211969,
+            "largest": "inbox_gap",
+            "mutex": 6.223191,
+            "observation": 2.139609,
+            "total": 35.192787,
+            "wal": 7.258208,
+            "wal_wait": 0.47742700000000005,
+            "work": 2.914083,
+            "worker_wait": 3.3635930000000003
+          }
+        },
+        "inbox": {
+          "above": 1,
+          "largest": {
+            "inbox_gap": 1
+          },
+          "wait_half": 1,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 16.521065,
+            "commit": 7.049028,
+            "commit_wait": 0.46883400000000003,
+            "gap": 15.673404,
+            "largest": "inbox_gap",
+            "mutex": 0.000241,
+            "observation": 5.346395,
+            "total": 30.754333,
+            "wal": 6.658412,
+            "wal_wait": 0.46883400000000003,
+            "work": 2.6852650000000002,
+            "worker_wait": 1.846806
+          }
+        },
+        "slow_status": 6,
+        "status_p95": 0.481782,
+        "wait_p95": 0.216651,
+        "writer_syncs": [
+          895,
+          926
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.6967885000000003,
+          "passed": 6,
+          "values": [
+            3.063706,
+            1.609666,
+            2.546853,
+            3.961642,
+            2.846724,
+            1.559103
+          ],
+          "worst": 3.961642
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 11.402088500000001,
+          "passed": 6,
+          "values": [
+            16.172802,
+            11.37091,
+            14.723772,
+            11.433267,
+            10.985936,
+            9.812454
+          ],
+          "worst": 16.172802
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 8.95288,
+          "passed": 6,
+          "values": [
+            11.325265,
+            10.013526,
+            9.309773,
+            7.828202,
+            8.595987,
+            5.820768
+          ],
+          "worst": 11.325265
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26566725,
+          "passed": 6,
+          "values": [
+            0.207716,
+            0.2711755,
+            0.3030775,
+            0.2454825,
+            0.28463550000000004,
+            0.26015900000000003
+          ],
+          "worst": 0.3030775
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.46752550000000004,
+          "passed": 6,
+          "values": [
+            0.367452,
+            0.620106,
+            0.496103,
+            0.438948,
+            0.578244,
+            0.354363
+          ],
+          "worst": 0.620106
+        }
+      },
+      "throttles": 0
+    },
+    "reserve": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 7.653231,
+          "commit_p95": 2.754785,
+          "commits_5ms": 12,
+          "wal_p95": 2.581129
+        },
+        "frame_ack": {
+          "commit_max": 4.87958,
+          "commit_p95": 1.677347,
+          "commits_5ms": 0,
+          "wal_p95": 1.621102
+        },
+        "gates": {
+          "enqueue": [
+            4.405616,
+            5.583915,
+            2.913085,
+            3.258412,
+            4.71256,
+            5.208132
+          ],
+          "frame_ack": [
+            11.935234,
+            13.844228,
+            11.827961,
+            12.625482,
+            12.170487,
+            11.26448
+          ],
+          "inbox": [
+            8.936926,
+            11.77838,
+            9.33068,
+            8.921447,
+            11.072004,
+            9.517083
+          ]
+        },
+        "inbox": {
+          "commit_max": 52.880991,
+          "commit_p95": 0.946298,
+          "commits_5ms": 1,
+          "wal_p95": 0.863406
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.436597,
+            "commit": 6.607049,
+            "commit_wait": 5.948713,
+            "gap": 0.324205,
+            "largest": "enqueue_commit",
+            "mutex": 0.00011,
+            "observation": 0.659458,
+            "total": 7.791959,
+            "wal": 6.417299,
+            "wal_wait": 5.948713,
+            "work": 0.201137,
+            "worker_wait": 5.948713
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.253235,
+            "commit": 7.403098999999999,
+            "commit_wait": 0.073788,
+            "gap": 4.598002,
+            "largest": "observation",
+            "mutex": 1.2298049999999998,
+            "observation": 6.214855,
+            "total": 19.946659,
+            "wal": 7.164237,
+            "wal_wait": 0.073788,
+            "work": 0.500898,
+            "worker_wait": 0.956746
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.683899,
+            "commit": 7.056737,
+            "commit_wait": 0.067369,
+            "gap": 3.042837,
+            "largest": "enqueue_commit",
+            "mutex": 0.00018999999999999998,
+            "observation": 1.624372,
+            "total": 12.046922,
+            "wal": 6.8611699999999995,
+            "wal_wait": 0.067369,
+            "work": 0.322786,
+            "worker_wait": 0.067369
+          }
+        },
+        "slow_status": 9,
+        "status_p95": 0.511787,
+        "wait_p95": 0.181148,
+        "writer_syncs": [
+          691,
+          690
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.344310999999999,
+          "passed": 6,
+          "values": [
+            3.314464,
+            4.611699,
+            5.026749,
+            4.097091,
+            4.07895,
+            4.591531
+          ],
+          "worst": 5.026749
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 12.9802635,
+          "passed": 6,
+          "values": [
+            10.977891,
+            13.128525,
+            15.512616,
+            12.415597,
+            18.779869,
+            12.832002
+          ],
+          "worst": 18.779869
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 10.955988999999999,
+          "passed": 6,
+          "values": [
+            9.513348,
+            10.553712,
+            10.784353,
+            11.504642,
+            17.749527,
+            11.127625
+          ],
+          "worst": 17.749527
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.277045,
+          "passed": 6,
+          "values": [
+            0.2250925,
+            0.2752485,
+            0.2971695,
+            0.228483,
+            0.27884149999999996,
+            0.283579
+          ],
+          "worst": 0.2971695
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.49066,
+          "passed": 5,
+          "values": [
+            3.199199,
+            0.417848,
+            0.772462,
+            0.350578,
+            0.563472,
+            0.401412
+          ],
+          "worst": 3.199199
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "repeat": {
+    "compact": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 1.181527,
+          "commit_p95": 0.443306,
+          "commits_5ms": 0,
+          "wal_p95": 0.367953
+        },
+        "frame_ack": {
+          "commit_max": 2.1065,
+          "commit_p95": 0.89846,
+          "commits_5ms": 0,
+          "wal_p95": 0.845668
+        },
+        "gates": {
+          "enqueue": [
+            1.23765,
+            1.395236,
+            1.558814,
+            1.570583,
+            1.35099,
+            1.49728
+          ],
+          "frame_ack": [
+            6.867872,
+            9.032363,
+            5.511798,
+            5.537491,
+            5.20417,
+            6.68625
+          ],
+          "inbox": [
+            3.920443,
+            5.826668,
+            4.151602,
+            4.110304,
+            3.929566,
+            3.938891
+          ]
+        },
+        "inbox": {
+          "commit_max": 2.064856,
+          "commit_p95": 0.40516,
+          "commits_5ms": 0,
+          "wal_p95": 0.335013
+        }
+      },
+      "probe": {
+        "client_half": 1,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.370943,
+            "commit": 1.060044,
+            "commit_wait": 0.0,
+            "gap": 0.783387,
+            "largest": "enqueue_commit",
+            "mutex": 9.1e-05,
+            "observation": 0.395044,
+            "total": 2.303353,
+            "wal": 0.237557,
+            "wal_wait": 0.0,
+            "work": 0.064787,
+            "worker_wait": 0.0
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 2.759906,
+            "commit": 2.650278,
+            "commit_wait": 1.7190020000000001,
+            "gap": 6.391139,
+            "largest": "frame_ack_gap",
+            "mutex": 0.00023,
+            "observation": 2.694075,
+            "total": 12.083221,
+            "wal": 2.465105,
+            "wal_wait": 1.7190020000000001,
+            "work": 0.347499,
+            "worker_wait": 1.7190020000000001
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.613987,
+            "commit": 0.612313,
+            "commit_wait": 0.0,
+            "gap": 1.2398289999999998,
+            "largest": "observation",
+            "mutex": 0.00016,
+            "observation": 3.993946,
+            "total": 6.041826,
+            "wal": 0.479762,
+            "wal_wait": 0.0,
+            "work": 0.195578,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 2,
+        "status_p95": 0.422464,
+        "wait_p95": 0.202631,
+        "writer_syncs": [
+          658,
+          654
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.2372475,
+          "passed": 6,
+          "values": [
+            1.055716,
+            1.214851,
+            1.259644,
+            1.263993,
+            1.128896,
+            1.39761
+          ],
+          "worst": 1.39761
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 4.941385,
+          "passed": 6,
+          "values": [
+            6.885549,
+            4.990394,
+            4.892376,
+            4.754939,
+            4.787905,
+            6.573851
+          ],
+          "worst": 6.885549
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 3.7541235,
+          "passed": 6,
+          "values": [
+            3.737898,
+            3.784777,
+            3.743168,
+            3.765079,
+            3.608323,
+            3.89861
+          ],
+          "worst": 3.89861
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.24578424999999998,
+          "passed": 6,
+          "values": [
+            0.235259,
+            0.247632,
+            0.245109,
+            0.2464205,
+            0.2470215,
+            0.245148
+          ],
+          "worst": 0.247632
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.327442,
+          "passed": 6,
+          "values": [
+            0.324157,
+            0.358236,
+            0.319921,
+            0.320973,
+            0.330727,
+            0.337397
+          ],
+          "worst": 0.358236
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 7.92886,
+          "commit_p95": 2.063461,
+          "commits_5ms": 1,
+          "wal_p95": 1.970604
+        },
+        "frame_ack": {
+          "commit_max": 3.401548,
+          "commit_p95": 1.918019,
+          "commits_5ms": 0,
+          "wal_p95": 1.856858
+        },
+        "gates": {
+          "enqueue": [
+            3.878449,
+            3.242244,
+            3.927393,
+            3.878018,
+            3.39387,
+            3.670237
+          ],
+          "frame_ack": [
+            15.680261,
+            15.247832,
+            15.938367,
+            20.409915,
+            17.806262,
+            16.942496
+          ],
+          "inbox": [
+            12.116883,
+            9.553795,
+            12.982797,
+            11.994897,
+            11.448454,
+            11.979632
+          ]
+        },
+        "inbox": {
+          "commit_max": 2.601681,
+          "commit_p95": 1.989598,
+          "commits_5ms": 0,
+          "wal_p95": 1.926074
+        }
+      },
+      "probe": {
+        "client_half": 5,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 3.284821,
+            "commit": 1.825778,
+            "commit_wait": 1.479032,
+            "gap": 3.543161,
+            "largest": "enqueue_gap",
+            "mutex": 0.00011,
+            "observation": 1.020351,
+            "total": 6.484263,
+            "wal": 1.763935,
+            "wal_wait": 1.479032,
+            "work": 0.094863,
+            "worker_wait": 1.479032
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 2.055276,
+            "commit": 1.883963,
+            "commit_wait": 1.214248,
+            "gap": 17.012313,
+            "largest": "inbox_gap",
+            "mutex": 0.00024,
+            "observation": 0.731931,
+            "total": 20.928668,
+            "wal": 1.71907,
+            "wal_wait": 1.214248,
+            "work": 1.300221,
+            "worker_wait": 2.098668
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 2.042036,
+            "commit": 1.721623,
+            "commit_wait": 1.2084890000000001,
+            "gap": 15.964005,
+            "largest": "inbox_gap",
+            "mutex": 0.00017999999999999998,
+            "observation": 2.117111,
+            "total": 20.01979,
+            "wal": 1.60422,
+            "wal_wait": 1.2084890000000001,
+            "work": 0.216871,
+            "worker_wait": 1.2084890000000001
+          }
+        },
+        "slow_status": 75,
+        "status_p95": 2.103222,
+        "wait_p95": 0.890414,
+        "writer_syncs": [
+          1297,
+          1276
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.4123395,
+          "passed": 6,
+          "values": [
+            3.238069,
+            3.447848,
+            3.260072,
+            3.973398,
+            3.441784,
+            3.382895
+          ],
+          "worst": 3.973398
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 16.1974545,
+          "passed": 6,
+          "values": [
+            15.994623,
+            16.394989,
+            15.99992,
+            16.721735,
+            15.617562,
+            17.987206
+          ],
+          "worst": 17.987206
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 12.483144500000002,
+          "passed": 6,
+          "values": [
+            11.998864,
+            12.42753,
+            12.538759,
+            13.331192,
+            13.511076,
+            12.000274
+          ],
+          "worst": 13.511076
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.248889,
+          "passed": 6,
+          "values": [
+            0.248944,
+            0.2489995,
+            0.2433655,
+            0.2509025,
+            0.248834,
+            0.2470265
+          ],
+          "worst": 0.2509025
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.9538935,
+          "passed": 3,
+          "values": [
+            1.860367,
+            1.97435,
+            1.933437,
+            2.01435,
+            1.995109,
+            1.790948
+          ],
+          "worst": 2.01435
+        }
+      },
+      "throttles": 0
+    },
+    "reserve": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 2.703598,
+          "commit_p95": 0.456728,
+          "commits_5ms": 0,
+          "wal_p95": 0.380902
+        },
+        "frame_ack": {
+          "commit_max": 2.888534,
+          "commit_p95": 0.936837,
+          "commits_5ms": 0,
+          "wal_p95": 0.879503
+        },
+        "gates": {
+          "enqueue": [
+            1.29768,
+            1.531965,
+            1.319196,
+            1.598215,
+            1.462028,
+            1.463159
+          ],
+          "frame_ack": [
+            7.177898,
+            6.706501,
+            7.581104,
+            7.634927,
+            5.380318,
+            7.952992
+          ],
+          "inbox": [
+            4.132541,
+            4.015312,
+            4.338081,
+            4.268653,
+            4.214275,
+            4.860504
+          ]
+        },
+        "inbox": {
+          "commit_max": 1.68058,
+          "commit_p95": 0.388725,
+          "commits_5ms": 0,
+          "wal_p95": 0.321003
+        }
+      },
+      "probe": {
+        "client_half": 0,
+        "enqueue": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.124886,
+            "commit": 0.324268,
+            "commit_wait": 0.004566,
+            "gap": 0.257367,
+            "largest": "observation",
+            "mutex": 0.00011,
+            "observation": 1.332054,
+            "total": 1.976153,
+            "wal": 0.263817,
+            "wal_wait": 0.004566,
+            "work": 0.062354,
+            "worker_wait": 0.004566
+          }
+        },
+        "frame_ack": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 1.189565,
+            "commit": 0.693372,
+            "commit_wait": 0.0,
+            "gap": 2.531424,
+            "largest": "observation",
+            "mutex": 2.02874,
+            "observation": 3.598377,
+            "total": 9.252244,
+            "wal": 0.510578,
+            "wal_wait": 0.0,
+            "work": 0.400331,
+            "worker_wait": 0.024777
+          }
+        },
+        "inbox": {
+          "above": 0,
+          "largest": {},
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "client_wait": 0.490663,
+            "commit": 0.655547,
+            "commit_wait": 0.0,
+            "gap": 4.000268,
+            "largest": "inbox_gap",
+            "mutex": 0.00017999999999999998,
+            "observation": 1.689381,
+            "total": 6.546639,
+            "wal": 0.517909,
+            "wal_wait": 0.0,
+            "work": 0.201263,
+            "worker_wait": 0.0
+          }
+        },
+        "slow_status": 1,
+        "status_p95": 0.422456,
+        "wait_p95": 0.195361,
+        "writer_syncs": [
+          638,
+          637
+        ]
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.526366,
+          "passed": 6,
+          "values": [
+            2.725086,
+            1.270451,
+            1.478396,
+            2.320371,
+            1.441537,
+            1.574336
+          ],
+          "worst": 2.725086
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 7.7649539999999995,
+          "passed": 6,
+          "values": [
+            9.471265,
+            6.704859,
+            6.405024,
+            8.729464,
+            6.800444,
+            13.300307
+          ],
+          "worst": 13.300307
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 5.000999500000001,
+          "passed": 6,
+          "values": [
+            7.557579,
+            4.686441,
+            4.070158,
+            5.315558,
+            4.110119,
+            12.341076
+          ],
+          "worst": 12.341076
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.246413,
+          "passed": 6,
+          "values": [
+            0.2452885,
+            0.2479785,
+            0.243156,
+            0.2436815,
+            0.2475375,
+            0.250877
+          ],
+          "worst": 0.250877
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.327548,
+          "passed": 6,
+          "values": [
+            0.318919,
+            0.318299,
+            0.39191,
+            0.330918,
+            0.324178,
+            0.331689
+          ],
+          "worst": 0.39191
+        }
+      },
+      "throttles": 0
+    }
+  }
+}
