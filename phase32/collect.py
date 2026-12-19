@@ -20,7 +20,7 @@ wider=[{"reserve":"split3","compact":"split"}.get(k,k) for k in order]
 now=time.monotonic_ns
 
 
-def writer(path,cpu):
+def writer(path,cpu,budget=None):
     if cpu not in os.sched_getaffinity(0):
         raise ValueError('writer mask')
     os.sched_setaffinity(0,{cpu})
@@ -33,6 +33,8 @@ def writer(path,cpu):
             while time.monotonic()<until:
                 hashlib.sha256(block).digest()
                 n+=1
+                if budget is not None:
+                    budget.checkpoint()
             start=now()
             if os.pwrite(f.fileno(),block,0)!=len(block):
                 raise IOError('short write')
@@ -57,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -74,7 +76,10 @@ def run(root,apps,launcher,sequence=order,diagnose=None):
             paths=[Path(tmp)/str(i) for i in range(2)]
             jobs=[]
             for i,path in enumerate(paths):
-                p=subprocess.Popen([*cmd('background'),'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
+                background=cmd('background')
+                if writer_script is not None:
+                    background[-1:]=[writer_script,apps]
+                p=subprocess.Popen([*background,'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
                 stack.callback(stop,p)
                 jobs.append(p)
             for _ in range(200):
@@ -102,6 +107,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None):
                       if start<int(t)<=result['times'][-1]]
                 events.append(dict(cpu=cpu,policy=policy,nice=nice,cycles=rows))
             result['times']=[t-start for t in result['times']]
+            if writer_script is not None:
+                result['min_pauses']=[int(p.with_suffix('.count').read_text()) for p in paths]
             print(json.dumps(dict(result,variant=name,binary=binary,writers=events,quiet=end-start,
                                   throttles=after['nr_throttled']-before['nr_throttled'])),flush=True)
 
