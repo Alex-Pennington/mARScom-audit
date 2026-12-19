@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -81,6 +81,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                     background[-1:]=[writer_script,apps]
                 if slice_tool and (name == 'reserve' or batch_idle):
                     background.insert(-3, slice_tool)
+                    if lowest:
+                        background[-4:-4]=["nice","-n","19"]
                 p=subprocess.Popen([*background,'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
                 stack.callback(stop,p)
                 jobs.append(p)
