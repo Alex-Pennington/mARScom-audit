@@ -30,13 +30,13 @@ def history():
     return found
 
 
-def summarize(rows, *, first=False, confirm=False, low=False):
+def summarize(rows, *, first=False, confirm=False, low=False, foreground_cpu=None, writer_cpus=None):
     expected = [('idle', True)] * 16 if confirm else order
     require([(b['variant'], 'slice_ns' in b) for b in rows] == expected, 'rotation')
     require(len(bytes.fromhex(rows[0]['binary'])) == 32, 'digest')
     for b in rows:
         require(b['binary'] == rows[0]['binary'], 'release changed')
-        validate(b, batch_idle=not first and b['variant']=='idle' and 'slice_ns' in b)
+        validate(b, writer_cpus=writer_cpus, foreground_cpu=foreground_cpu, batch_idle=not first and b['variant']=='idle' and 'slice_ns' in b)
         if confirm:
             require(all(w['nice'] == (19 if low else 10) for w in b['writers']), 'wrong priority')
         require('min_pauses' not in b, 'paced writer')

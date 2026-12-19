@@ -31,9 +31,12 @@ def original():
     return cases
 
 
-def validate(b, *, batch_idle=False):
+def validate(b, *, batch_idle=False, foreground_cpu=None, writer_cpus=None):
     mode=b['variant']
-    require(b['cpus']==([0] if mode.startswith('compact') or mode=='split3' else [0,1]),'foreground')
+    cpus = [0] if mode.startswith('compact') or mode=='split3' else [0,1]
+    if foreground_cpu is not None:
+        cpus = list(foreground_cpu) if isinstance(foreground_cpu, tuple) else [foreground_cpu]
+    require(b['cpus']==cpus,'foreground')
     require(type(b['throttles']) is int and b['throttles']>=0,'throttles')
     d=b['delivery']
     require(set(d)==set(gates),'delivery fields')
@@ -45,7 +48,8 @@ def validate(b, *, batch_idle=False):
     require(len(b['writers'])==2 and len(b['progress'])==3 and
             all(len(x)==2 for x in b['progress']),'writer coverage')
     for i,w in enumerate(b['writers']):
-        require(w['cpu']=={'idle':i,'split3':i+1,'split':i+2,'dual3':2,'dual3-idle':2}.get(mode,1) and
+        expected_cpu = writer_cpus[i] if writer_cpus is not None else {'idle':i,'split3':i+1,'split':i+2,'dual3':2,'dual3-idle':2}.get(mode,1)
+        require(w['cpu']==expected_cpu and
                 w['policy']=={'split':0,'split3':0,'compact':0,'reserve':3,'idle':3 if batch_idle else 5,'compact-idle':5,'dual3':0,'dual3-idle':5}[mode],'policy')
         require(w['policy']!=3 or w['nice']>=10,'priority')
         a,m,z=[p[i] for p in b['progress']]

@@ -1,0 +1,12 @@
+{
+  "dual": [],
+  "original": [
+    {
+      "limit": 27.85116,
+      "metric": "p95_ms",
+      "mode": "ACP127-O",
+      "scenario": "frame_ack",
+      "value": 29.229337
+    }
+  ]
+}
