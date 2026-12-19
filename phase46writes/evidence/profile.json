@@ -1,0 +1,2319 @@
+{
+  "hosted": {
+    "ack": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 5628.5,
+          "p95": 11227,
+          "peak": 1085515
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 43801.0,
+          "p95": 142174,
+          "peak": 11361533
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 103003.0,
+          "p95": 142562,
+          "peak": 310001
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 50917
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 5058.0,
+          "p95": 11699,
+          "peak": 595918
+        },
+        "step": {
+          "count": 3200,
+          "median": 8964.0,
+          "p95": 21713,
+          "peak": 696129
+        },
+        "total": {
+          "count": 3200,
+          "median": 343306.5,
+          "p95": 988248,
+          "peak": 649343790
+        },
+        "wait": {
+          "count": 3200,
+          "median": 16975.0,
+          "p95": 486934,
+          "peak": 1807139
+        },
+        "wal": {
+          "count": 3200,
+          "median": 262270.0,
+          "p95": 855949,
+          "peak": 649261196
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 39113.0,
+          "p95": 63515,
+          "peak": 133638
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 10109.5,
+          "p95": 242340,
+          "peak": 1807139
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 343306.5,
+        "p95": 988248,
+        "peak": 649343790
+      },
+      "peak": {
+        "batch": 21,
+        "begin": 5158,
+        "commit_without_wal": 63616,
+        "cpu": 140620,
+        "other_exec": 0,
+        "position": 17,
+        "prepare": 0,
+        "priority": "Z",
+        "remaining": 6590,
+        "step": 7230,
+        "total": 649343790,
+        "wait": 3345,
+        "wal": 649261196,
+        "wal_calls": 1,
+        "wal_cpu": 58928,
+        "wal_wait": 3345
+      },
+      "syncs": 3204,
+      "wal_majority": 2947
+    },
+    "attempt": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 5038.0,
+          "p95": 9955,
+          "peak": 69835
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 38227.0,
+          "p95": 64147,
+          "peak": 31572001
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 104405.5,
+          "p95": 140418,
+          "peak": 887892
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 69704
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 4607.0,
+          "p95": 5779,
+          "peak": 164798
+        },
+        "step": {
+          "count": 3200,
+          "median": 9264.0,
+          "p95": 11828,
+          "peak": 161092
+        },
+        "total": {
+          "count": 3200,
+          "median": 302520.5,
+          "p95": 494955,
+          "peak": 149888302
+        },
+        "wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 51727,
+          "peak": 1186837
+        },
+        "wal": {
+          "count": 3200,
+          "median": 239926.5,
+          "p95": 388325,
+          "peak": 149810254
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 45041.5,
+          "p95": 67540,
+          "peak": 421267
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 33601,
+          "peak": 563229
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 302520.5,
+        "p95": 494955,
+        "peak": 149888302
+      },
+      "peak": {
+        "batch": 23,
+        "begin": 5448,
+        "commit_without_wal": 57457,
+        "cpu": 135062,
+        "other_exec": 0,
+        "position": 35,
+        "prepare": 0,
+        "priority": "P",
+        "remaining": 5619,
+        "step": 9524,
+        "total": 149888302,
+        "wait": 0,
+        "wal": 149810254,
+        "wal_calls": 1,
+        "wal_cpu": 57125,
+        "wal_wait": 0
+      },
+      "syncs": 3228,
+      "wal_majority": 3162
+    },
+    "enqueue": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 6280.0,
+          "p95": 8593,
+          "peak": 1078613
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 50106.0,
+          "p95": 72058,
+          "peak": 27989586
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 169653.0,
+          "p95": 227578,
+          "peak": 731269
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 40020
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 22011.5,
+          "p95": 37968,
+          "peak": 229586
+        },
+        "step": {
+          "count": 3200,
+          "median": 45403.0,
+          "p95": 83736,
+          "peak": 292679
+        },
+        "total": {
+          "count": 3200,
+          "median": 367843.0,
+          "p95": 643318,
+          "peak": 212349237
+        },
+        "wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 21782,
+          "peak": 217593
+        },
+        "wal": {
+          "count": 3200,
+          "median": 239375.5,
+          "p95": 377178,
+          "peak": 212225360
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 47896.0,
+          "p95": 67300,
+          "peak": 201690
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 16805,
+          "peak": 170193
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 367843.0,
+        "p95": 643318,
+        "peak": 212349237
+      },
+      "peak": {
+        "batch": 5,
+        "begin": 6821,
+        "commit_without_wal": 71658,
+        "cpu": 182280,
+        "other_exec": 0,
+        "position": 26,
+        "prepare": 0,
+        "priority": "O",
+        "remaining": 21552,
+        "step": 23846,
+        "total": 212349237,
+        "wait": 17155,
+        "wal": 212225360,
+        "wal_calls": 1,
+        "wal_cpu": 58516,
+        "wal_wait": 17155
+      },
+      "syncs": 3215,
+      "wal_majority": 2624
+    },
+    "frame_ack": {
+      "gets": 3223,
+      "long": {
+        "entry": 1,
+        "prior": 24,
+        "read": 6,
+        "reply": 10
+      },
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 13130.0,
+          "p95": 295961,
+          "peak": 1357419
+        },
+        "entry": {
+          "count": 3200,
+          "median": 137606.5,
+          "p95": 336556,
+          "peak": 8462901
+        },
+        "lag": {
+          "count": 3200,
+          "median": 1401851.0,
+          "p95": 2185240,
+          "peak": 147433286
+        },
+        "other": {
+          "count": 3200,
+          "median": 16055.0,
+          "p95": 25177,
+          "peak": 276165
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "prior": {
+          "count": 3200,
+          "median": 280888.0,
+          "p95": 1147276,
+          "peak": 137665965
+        },
+        "read": {
+          "count": 3200,
+          "median": 117772.5,
+          "p95": 230777,
+          "peak": 146113009
+        },
+        "reply": {
+          "count": 3200,
+          "median": 611326.0,
+          "p95": 992784,
+          "peak": 74598052
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 2098784
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 98784
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 23015
+        },
+        "view": {
+          "count": 3200,
+          "median": 28738.5,
+          "p95": 64577,
+          "peak": 306792
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 623017.0,
+          "p95": 935031,
+          "peak": 2271187
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 186498,
+          "peak": 416028
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 1401851.0,
+        "p95": 2185240,
+        "peak": 147433286
+      },
+      "peak": {
+        "batch": 23,
+        "client_wait": 336921,
+        "entry": 137247,
+        "lag": 147433286,
+        "other": 34882,
+        "polls": 1,
+        "position": 59,
+        "prior": 496047,
+        "priority": "P",
+        "read": 146113009,
+        "reply": 622487,
+        "sleep": 0,
+        "sleep_excess": 0,
+        "sleep_wait": 0,
+        "view": 29614,
+        "worker_cpu": 636727,
+        "worker_wait": 15614
+      }
+    },
+    "inbox": {
+      "gets": 3466,
+      "long": {
+        "entry": 7,
+        "read": 4,
+        "reply": 2,
+        "view": 48
+      },
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 44842.0,
+          "p95": 183682,
+          "peak": 922223
+        },
+        "entry": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 347645719
+        },
+        "lag": {
+          "count": 3200,
+          "median": 1728482.0,
+          "p95": 2388175,
+          "peak": 650467622
+        },
+        "other": {
+          "count": 3200,
+          "median": 12449.0,
+          "p95": 50195,
+          "peak": 347224
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 35
+        },
+        "prior": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "read": {
+          "count": 3200,
+          "median": 145223.0,
+          "p95": 367284,
+          "peak": 301808387
+        },
+        "reply": {
+          "count": 3200,
+          "median": 804016.0,
+          "p95": 1442201,
+          "peak": 10091153
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 1659027
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 2279451
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 60750
+        },
+        "view": {
+          "count": 3200,
+          "median": 768533.0,
+          "p95": 1219176,
+          "peak": 170071988
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 796571.0,
+          "p95": 1116739,
+          "peak": 1981199
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 132893.0,
+          "p95": 469319,
+          "peak": 1380714
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 1728482.0,
+        "p95": 2388175,
+        "peak": 650467622
+      },
+      "peak": {
+        "batch": 21,
+        "client_wait": 128463,
+        "entry": 347645719,
+        "lag": 650467622,
+        "other": 95294,
+        "polls": 2,
+        "position": 17,
+        "prior": 0,
+        "priority": "Z",
+        "read": 301808387,
+        "reply": 653855,
+        "sleep": 220281,
+        "sleep_excess": 134022,
+        "sleep_wait": 60750,
+        "view": 44086,
+        "worker_cpu": 729365,
+        "worker_wait": 0
+      }
+    },
+    "route": {
+      "metrics": {
+        "book_cpu": {
+          "count": 3200,
+          "median": 19649.0,
+          "p95": 24557,
+          "peak": 119948
+        },
+        "book_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 206797
+        },
+        "book_wall": {
+          "count": 3200,
+          "median": 19660.0,
+          "p95": 24887,
+          "peak": 251349
+        },
+        "normalize_cpu": {
+          "count": 3200,
+          "median": 2213.0,
+          "p95": 2834,
+          "peak": 20951
+        },
+        "normalize_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 30595
+        },
+        "normalize_wall": {
+          "count": 3200,
+          "median": 2213.0,
+          "p95": 2854,
+          "peak": 38608
+        },
+        "service_cpu": {
+          "count": 3200,
+          "median": 2934.0,
+          "p95": 3976,
+          "peak": 28262
+        },
+        "service_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 360076
+        },
+        "service_wall": {
+          "count": 3200,
+          "median": 2954.0,
+          "p95": 4006,
+          "peak": 367023
+        },
+        "setup_cpu": {
+          "count": 3200,
+          "median": 3205.0,
+          "p95": 5058,
+          "peak": 24196
+        },
+        "setup_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 155191
+        },
+        "setup_wall": {
+          "count": 3200,
+          "median": 3149.5,
+          "p95": 5067,
+          "peak": 162895
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 28061.0,
+        "p95": 39338,
+        "peak": 140078
+      },
+      "peak": {
+        "batch": 28,
+        "book_cpu": 119948,
+        "book_wait": 13881,
+        "book_wall": 133761,
+        "normalize_cpu": 2343,
+        "normalize_wait": 0,
+        "normalize_wall": 2434,
+        "position": 1,
+        "priority": "Z",
+        "service_cpu": 4016,
+        "service_wait": 0,
+        "service_wall": 4076,
+        "setup_cpu": 13771,
+        "setup_wait": 0,
+        "setup_wall": 13691
+      }
+    },
+    "rx": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 3906.0,
+          "p95": 4427,
+          "peak": 78563845
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 51798.0,
+          "p95": 71167,
+          "peak": 307763
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 126969.5,
+          "p95": 159255,
+          "peak": 418192
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 6510.0,
+          "p95": 8974,
+          "peak": 59510
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 5791.0,
+          "p95": 7020,
+          "peak": 82944
+        },
+        "step": {
+          "count": 3200,
+          "median": 6750.0,
+          "p95": 9674,
+          "peak": 79721
+        },
+        "total": {
+          "count": 3200,
+          "median": 341504.0,
+          "p95": 614616,
+          "peak": 428720039
+        },
+        "wait": {
+          "count": 3200,
+          "median": 2084.0,
+          "p95": 17095,
+          "peak": 653674
+        },
+        "wal": {
+          "count": 3200,
+          "median": 263406.5,
+          "p95": 511210,
+          "peak": 428609392
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 1
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 51106.0,
+          "p95": 66069,
+          "peak": 229380
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 2083.0,
+          "p95": 16875,
+          "peak": 653674
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 341504.0,
+        "p95": 614616,
+        "peak": 428720039
+      },
+      "peak": {
+        "batch": 21,
+        "begin": 3775,
+        "commit_without_wal": 86921,
+        "cpu": 164815,
+        "other_exec": 0,
+        "position": 51,
+        "prepare": 5939,
+        "priority": "P",
+        "remaining": 8213,
+        "step": 5799,
+        "total": 428720039,
+        "wait": 37681,
+        "wal": 428609392,
+        "wal_calls": 1,
+        "wal_cpu": 55993,
+        "wal_wait": 37681
+      },
+      "syncs": 3200,
+      "wal_majority": 3198
+    }
+  },
+  "local": {
+    "ack": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 4431.5,
+          "p95": 15042,
+          "peak": 1405325
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 41031.0,
+          "p95": 187517,
+          "peak": 6176822
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 137368.0,
+          "p95": 343578,
+          "peak": 6255298
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 40500
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 4427.0,
+          "p95": 8722,
+          "peak": 1187193
+        },
+        "step": {
+          "count": 3200,
+          "median": 9234.0,
+          "p95": 34762,
+          "peak": 1305817
+        },
+        "total": {
+          "count": 3200,
+          "median": 693794.5,
+          "p95": 2885646,
+          "peak": 58190115
+        },
+        "wait": {
+          "count": 3200,
+          "median": 12608.0,
+          "p95": 864040,
+          "peak": 6469725
+        },
+        "wal": {
+          "count": 3200,
+          "median": 584553.0,
+          "p95": 2707482,
+          "peak": 57981517
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 65387.0,
+          "p95": 175090,
+          "peak": 6136621
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 11462.0,
+          "p95": 824371,
+          "peak": 6469725
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 693794.5,
+        "p95": 2885646,
+        "peak": 58190115
+      },
+      "peak": {
+        "batch": 31,
+        "begin": 3735,
+        "commit_without_wal": 188849,
+        "cpu": 330059,
+        "other_exec": 0,
+        "position": 4,
+        "prepare": 0,
+        "priority": "R",
+        "remaining": 8563,
+        "step": 7451,
+        "total": 58190115,
+        "wait": 33319,
+        "wal": 57981517,
+        "wal_calls": 1,
+        "wal_cpu": 129161,
+        "wal_wait": 26930
+      },
+      "syncs": 3206,
+      "wal_majority": 3099
+    },
+    "attempt": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 3565.0,
+          "p95": 11216,
+          "peak": 3269789
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 38877.0,
+          "p95": 115339,
+          "peak": 17462609
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 135115.5,
+          "p95": 329978,
+          "peak": 14395802
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 464706
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 4316.0,
+          "p95": 7080,
+          "peak": 471497
+        },
+        "step": {
+          "count": 3200,
+          "median": 9263.0,
+          "p95": 16805,
+          "peak": 1693101
+        },
+        "total": {
+          "count": 3200,
+          "median": 587549.5,
+          "p95": 2474301,
+          "peak": 22862660
+        },
+        "wait": {
+          "count": 3200,
+          "median": 7872.0,
+          "p95": 41051,
+          "peak": 2150616
+        },
+        "wal": {
+          "count": 3200,
+          "median": 517289.5,
+          "p95": 2291624,
+          "peak": 12868717
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 71015.5,
+          "p95": 182721,
+          "peak": 4734404
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 7776.0,
+          "p95": 35423,
+          "peak": 2150616
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 587549.5,
+        "p95": 2474301,
+        "peak": 22862660
+      },
+      "peak": {
+        "batch": 31,
+        "begin": 6169,
+        "commit_without_wal": 17462609,
+        "cpu": 14395802,
+        "other_exec": 0,
+        "position": 60,
+        "prepare": 0,
+        "priority": "R",
+        "remaining": 8193,
+        "step": 29864,
+        "total": 22862660,
+        "wait": 665295,
+        "wal": 5355825,
+        "wal_calls": 2,
+        "wal_cpu": 170105,
+        "wal_wait": 43334
+      },
+      "syncs": 3226,
+      "wal_majority": 3182
+    },
+    "enqueue": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 7291.0,
+          "p95": 28562,
+          "peak": 5346505
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 56828.5,
+          "p95": 217491,
+          "peak": 8296812
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 245067.0,
+          "p95": 704302,
+          "peak": 9328841
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 67931
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 23694.5,
+          "p95": 73280,
+          "peak": 2154233
+        },
+        "step": {
+          "count": 3200,
+          "median": 48700.5,
+          "p95": 211282,
+          "peak": 9247785
+        },
+        "total": {
+          "count": 3200,
+          "median": 746384.0,
+          "p95": 2800059,
+          "peak": 18355999
+        },
+        "wait": {
+          "count": 3200,
+          "median": 10245.5,
+          "p95": 66568,
+          "peak": 3482820
+        },
+        "wal": {
+          "count": 3200,
+          "median": 546812.5,
+          "p95": 2397058,
+          "peak": 17909469
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 71186.0,
+          "p95": 184283,
+          "peak": 8152268
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 8398.0,
+          "p95": 45908,
+          "peak": 2225377
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 746384.0,
+        "p95": 2800059,
+        "peak": 18355999
+      },
+      "peak": {
+        "batch": 31,
+        "begin": 21152,
+        "commit_without_wal": 155861,
+        "cpu": 586378,
+        "other_exec": 0,
+        "position": 42,
+        "prepare": 0,
+        "priority": "O",
+        "remaining": 48441,
+        "step": 221076,
+        "total": 18355999,
+        "wait": 11347,
+        "wal": 17909469,
+        "wal_calls": 1,
+        "wal_cpu": 141099,
+        "wal_wait": 11347
+      },
+      "syncs": 3224,
+      "wal_majority": 3072
+    },
+    "frame_ack": {
+      "gets": 3414,
+      "long": {
+        "entry": 18,
+        "other": 1,
+        "prior": 41,
+        "read": 16,
+        "reply": 54,
+        "sleep": 2,
+        "view": 2
+      },
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 146693.5,
+          "p95": 1123013,
+          "peak": 12750720
+        },
+        "entry": {
+          "count": 3200,
+          "median": 153214.0,
+          "p95": 631061,
+          "peak": 13015650
+        },
+        "lag": {
+          "count": 3200,
+          "median": 1789404.5,
+          "p95": 4607291,
+          "peak": 47298933
+        },
+        "other": {
+          "count": 3200,
+          "median": 16769.5,
+          "p95": 74850,
+          "peak": 9117882
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 2,
+          "peak": 2
+        },
+        "prior": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 1772206,
+          "peak": 25449373
+        },
+        "read": {
+          "count": 3200,
+          "median": 156606.5,
+          "p95": 627286,
+          "peak": 22460111
+        },
+        "reply": {
+          "count": 3200,
+          "median": 933890.0,
+          "p95": 1955002,
+          "peak": 23379813
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 1429823,
+          "peak": 3644773
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 90577,
+          "peak": 1862705
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 246776
+        },
+        "view": {
+          "count": 3200,
+          "median": 28422.0,
+          "p95": 127949,
+          "peak": 6077238
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 926473.0,
+          "p95": 2166760,
+          "peak": 16955320
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 295227,
+          "peak": 6462585
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 1789404.5,
+        "p95": 4607291,
+        "peak": 47298933
+      },
+      "peak": {
+        "batch": 14,
+        "client_wait": 12750720,
+        "entry": 204987,
+        "lag": 47298933,
+        "other": 887851,
+        "polls": 1,
+        "position": 25,
+        "prior": 0,
+        "priority": "Z",
+        "read": 22460111,
+        "reply": 23379813,
+        "sleep": 0,
+        "sleep_excess": 0,
+        "sleep_wait": 0,
+        "view": 366171,
+        "worker_cpu": 16955320,
+        "worker_wait": 6462585
+      }
+    },
+    "inbox": {
+      "gets": 3503,
+      "long": {
+        "entry": 36,
+        "other": 1,
+        "prior": 3,
+        "read": 32,
+        "reply": 117,
+        "sleep": 2,
+        "view": 100
+      },
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 111966.0,
+          "p95": 504327,
+          "peak": 15759410
+        },
+        "entry": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 624804,
+          "peak": 62430087
+        },
+        "lag": {
+          "count": 3200,
+          "median": 2510181.5,
+          "p95": 6453846,
+          "peak": 70619745
+        },
+        "other": {
+          "count": 3200,
+          "median": 21617.0,
+          "p95": 186376,
+          "peak": 17810580
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 2,
+          "peak": 4
+        },
+        "prior": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 18064285
+        },
+        "read": {
+          "count": 3200,
+          "median": 278914.5,
+          "p95": 1109068,
+          "peak": 33116419
+        },
+        "reply": {
+          "count": 3200,
+          "median": 1241598.0,
+          "p95": 3257451,
+          "peak": 18394342
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 57260,
+          "peak": 4766059
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 111317,
+          "peak": 4371935
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 848367
+        },
+        "view": {
+          "count": 3200,
+          "median": 428713.0,
+          "p95": 2755649,
+          "peak": 16400687
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 1080501.0,
+          "p95": 2320548,
+          "peak": 11912571
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 193772.0,
+          "p95": 1041885,
+          "peak": 16881039
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 2510181.5,
+        "p95": 6453846,
+        "peak": 70619745
+      },
+      "peak": {
+        "batch": 24,
+        "client_wait": 15759410,
+        "entry": 0,
+        "lag": 70619745,
+        "other": 17810580,
+        "polls": 1,
+        "position": 16,
+        "prior": 0,
+        "priority": "R",
+        "read": 33116419,
+        "reply": 18358875,
+        "sleep": 0,
+        "sleep_excess": 0,
+        "sleep_wait": 0,
+        "view": 1333871,
+        "worker_cpu": 9314709,
+        "worker_wait": 993567
+      }
+    },
+    "route": {
+      "metrics": {
+        "book_cpu": {
+          "count": 3200,
+          "median": 23705.5,
+          "p95": 61552,
+          "peak": 11049591
+        },
+        "book_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 477097
+        },
+        "book_wall": {
+          "count": 3200,
+          "median": 23750.0,
+          "p95": 83073,
+          "peak": 11047913
+        },
+        "normalize_cpu": {
+          "count": 3200,
+          "median": 1052.0,
+          "p95": 1702,
+          "peak": 153577
+        },
+        "normalize_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 696863
+        },
+        "normalize_wall": {
+          "count": 3200,
+          "median": 1041.0,
+          "p95": 1712,
+          "peak": 705110
+        },
+        "service_cpu": {
+          "count": 3200,
+          "median": 2274.0,
+          "p95": 4908,
+          "peak": 1356409
+        },
+        "service_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 10235,
+          "peak": 454854
+        },
+        "service_wall": {
+          "count": 3200,
+          "median": 2303.0,
+          "p95": 15763,
+          "peak": 1357425
+        },
+        "setup_cpu": {
+          "count": 3200,
+          "median": 3155.0,
+          "p95": 4677,
+          "peak": 387324
+        },
+        "setup_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 309920
+        },
+        "setup_wall": {
+          "count": 3200,
+          "median": 3109.5,
+          "p95": 4587,
+          "peak": 387202
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 30850.0,
+        "p95": 86006,
+        "peak": 12795667
+      },
+      "peak": {
+        "batch": 24,
+        "book_cpu": 11049591,
+        "book_wait": 0,
+        "book_wall": 11047913,
+        "normalize_cpu": 2343,
+        "normalize_wait": 0,
+        "normalize_wall": 2354,
+        "position": 17,
+        "priority": "Z",
+        "service_cpu": 1356409,
+        "service_wait": 0,
+        "service_wall": 1357425,
+        "setup_cpu": 387324,
+        "setup_wait": 0,
+        "setup_wall": 387202
+      }
+    },
+    "rx": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 3375.0,
+          "p95": 6170,
+          "peak": 3439725
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 55051.0,
+          "p95": 189118,
+          "peak": 7686948
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 175656.5,
+          "p95": 405450,
+          "peak": 7994616
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 9709.5,
+          "p95": 16574,
+          "peak": 781524
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 6780.0,
+          "p95": 9864,
+          "peak": 339172
+        },
+        "step": {
+          "count": 3200,
+          "median": 10495.5,
+          "p95": 19910,
+          "peak": 2911812
+        },
+        "total": {
+          "count": 3200,
+          "median": 638753.0,
+          "p95": 2328198,
+          "peak": 10554376
+        },
+        "wait": {
+          "count": 3200,
+          "median": 10866.0,
+          "p95": 43464,
+          "peak": 3948169
+        },
+        "wal": {
+          "count": 3200,
+          "median": 523337.5,
+          "p95": 2112340,
+          "peak": 9038153
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 1
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 73920.5,
+          "p95": 175890,
+          "peak": 2467015
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 10816.0,
+          "p95": 40159,
+          "peak": 3948169
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 638753.0,
+        "p95": 2328198,
+        "peak": 10554376
+      },
+      "peak": {
+        "batch": 14,
+        "begin": 3345,
+        "commit_without_wal": 7686948,
+        "cpu": 7994616,
+        "other_exec": 0,
+        "position": 50,
+        "prepare": 10706,
+        "priority": "O",
+        "remaining": 23755,
+        "step": 11057,
+        "total": 10554376,
+        "wait": 38357,
+        "wal": 2818565,
+        "wal_calls": 1,
+        "wal_cpu": 271934,
+        "wal_wait": 24536
+      },
+      "syncs": 3200,
+      "wal_majority": 3174
+    }
+  },
+  "repeat": {
+    "ack": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 3669.0,
+          "p95": 9258,
+          "peak": 620077
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 25962.0,
+          "p95": 70376,
+          "peak": 686157
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 71983.5,
+          "p95": 100217,
+          "peak": 478081
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 37039
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 3498.5,
+          "p95": 7386,
+          "peak": 617687
+        },
+        "step": {
+          "count": 3200,
+          "median": 8458.0,
+          "p95": 37858,
+          "peak": 691032
+        },
+        "total": {
+          "count": 3200,
+          "median": 178421.5,
+          "p95": 762421,
+          "peak": 1459613
+        },
+        "wait": {
+          "count": 3200,
+          "median": 16009.5,
+          "p95": 569831,
+          "peak": 747936
+        },
+        "wal": {
+          "count": 3200,
+          "median": 122253.0,
+          "p95": 673382,
+          "peak": 1409033
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 25901.5,
+          "p95": 45699,
+          "peak": 72331
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 10721.5,
+          "p95": 433957,
+          "peak": 747936
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 178421.5,
+        "p95": 762421,
+        "peak": 1459613
+      },
+      "peak": {
+        "batch": 19,
+        "begin": 4193,
+        "commit_without_wal": 32355,
+        "cpu": 85208,
+        "other_exec": 0,
+        "position": 2,
+        "prepare": 0,
+        "priority": "O",
+        "remaining": 3956,
+        "step": 10076,
+        "total": 1459613,
+        "wait": 1406,
+        "wal": 1409033,
+        "wal_calls": 1,
+        "wal_cpu": 34776,
+        "wal_wait": 1406
+      },
+      "syncs": 3210,
+      "wal_majority": 2512
+    },
+    "attempt": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 3208.0,
+          "p95": 5618,
+          "peak": 27110
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 25521.5,
+          "p95": 37693,
+          "peak": 632805
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 73075.5,
+          "p95": 105189,
+          "peak": 513888
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 58870
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 3141.0,
+          "p95": 3982,
+          "peak": 69852
+        },
+        "step": {
+          "count": 3200,
+          "median": 7806.5,
+          "p95": 10298,
+          "peak": 47953
+        },
+        "total": {
+          "count": 3200,
+          "median": 154747.5,
+          "p95": 223610,
+          "peak": 857051
+        },
+        "wait": {
+          "count": 3200,
+          "median": 1039.5,
+          "p95": 33293,
+          "peak": 501701
+        },
+        "wal": {
+          "count": 3200,
+          "median": 112960.0,
+          "p95": 173688,
+          "peak": 640514
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 31818.0,
+          "p95": 52815,
+          "peak": 81406
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 1023.0,
+          "p95": 27665,
+          "peak": 501701
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 154747.5,
+        "p95": 223610,
+        "peak": 857051
+      },
+      "peak": {
+        "batch": 19,
+        "begin": 2862,
+        "commit_without_wal": 601008,
+        "cpu": 502501,
+        "other_exec": 0,
+        "position": 60,
+        "prepare": 0,
+        "priority": "R",
+        "remaining": 3509,
+        "step": 7168,
+        "total": 857051,
+        "wait": 71787,
+        "wal": 242504,
+        "wal_calls": 2,
+        "wal_cpu": 40281,
+        "wal_wait": 71787
+      },
+      "syncs": 3222,
+      "wal_majority": 3137
+    },
+    "enqueue": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 4909.0,
+          "p95": 7400,
+          "peak": 116732
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 36253.5,
+          "p95": 51724,
+          "peak": 652734
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 135616.5,
+          "p95": 180831,
+          "peak": 619509
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 17149
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 17931.0,
+          "p95": 30345,
+          "peak": 394191
+        },
+        "step": {
+          "count": 3200,
+          "median": 33957.5,
+          "p95": 63369,
+          "peak": 195928
+        },
+        "total": {
+          "count": 3200,
+          "median": 226134.0,
+          "p95": 293991,
+          "peak": 1269756
+        },
+        "wait": {
+          "count": 3200,
+          "median": 3245.0,
+          "p95": 21550,
+          "peak": 483465
+        },
+        "wal": {
+          "count": 3200,
+          "median": 129063.0,
+          "p95": 172128,
+          "peak": 1131708
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 40490.0,
+          "p95": 58168,
+          "peak": 88725
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 15438,
+          "peak": 197199
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 226134.0,
+        "p95": 293991,
+        "peak": 1269756
+      },
+      "peak": {
+        "batch": 11,
+        "begin": 7075,
+        "commit_without_wal": 39054,
+        "cpu": 180831,
+        "other_exec": 0,
+        "position": 2,
+        "prepare": 0,
+        "priority": "O",
+        "remaining": 18639,
+        "step": 73280,
+        "total": 1269756,
+        "wait": 11799,
+        "wal": 1131708,
+        "wal_calls": 1,
+        "wal_cpu": 42953,
+        "wal_wait": 11799
+      },
+      "syncs": 3211,
+      "wal_majority": 1818
+    },
+    "frame_ack": {
+      "gets": 3229,
+      "long": {
+        "prior": 1
+      },
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 26663.5,
+          "p95": 643435,
+          "peak": 1268666
+        },
+        "entry": {
+          "count": 3200,
+          "median": 120596.5,
+          "p95": 334721,
+          "peak": 997972
+        },
+        "lag": {
+          "count": 3200,
+          "median": 1231420.0,
+          "p95": 1976065,
+          "peak": 5040306
+        },
+        "other": {
+          "count": 3200,
+          "median": 12763.5,
+          "p95": 28166,
+          "peak": 288505
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 2
+        },
+        "prior": {
+          "count": 3200,
+          "median": 230313.5,
+          "p95": 1119696,
+          "peak": 3470747
+        },
+        "read": {
+          "count": 3200,
+          "median": 98421.5,
+          "p95": 177386,
+          "peak": 757845
+        },
+        "reply": {
+          "count": 3200,
+          "median": 590847.0,
+          "p95": 936396,
+          "peak": 1703495
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 2139722
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 237264
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 139426
+        },
+        "view": {
+          "count": 3200,
+          "median": 18416.0,
+          "p95": 52897,
+          "peak": 260775
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 604961.5,
+          "p95": 898034,
+          "peak": 1558302
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 182522,
+          "peak": 1001502
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 1231420.0,
+        "p95": 1976065,
+        "peak": 5040306
+      },
+      "peak": {
+        "batch": 8,
+        "client_wait": 1268666,
+        "entry": 425783,
+        "lag": 5040306,
+        "other": 15074,
+        "polls": 1,
+        "position": 81,
+        "prior": 3470747,
+        "priority": "Z",
+        "read": 274661,
+        "reply": 823323,
+        "sleep": 0,
+        "sleep_excess": 0,
+        "sleep_wait": 0,
+        "view": 30718,
+        "worker_cpu": 647654,
+        "worker_wait": 206722
+      }
+    },
+    "inbox": {
+      "gets": 3200,
+      "long": {},
+      "metrics": {
+        "client_wait": {
+          "count": 3200,
+          "median": 54140.0,
+          "p95": 250797,
+          "peak": 1381177
+        },
+        "entry": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 1033813
+        },
+        "lag": {
+          "count": 3200,
+          "median": 1593271.5,
+          "p95": 1961528,
+          "peak": 4461408
+        },
+        "other": {
+          "count": 3200,
+          "median": 11701.5,
+          "p95": 49930,
+          "peak": 326467
+        },
+        "polls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 1
+        },
+        "prior": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 154834
+        },
+        "read": {
+          "count": 3200,
+          "median": 153955.0,
+          "p95": 453229,
+          "peak": 941830
+        },
+        "reply": {
+          "count": 3200,
+          "median": 960253.0,
+          "p95": 1472328,
+          "peak": 4257129
+        },
+        "sleep": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "sleep_excess": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "sleep_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "view": {
+          "count": 3200,
+          "median": 468437.5,
+          "p95": 887854,
+          "peak": 1470767
+        },
+        "worker_cpu": {
+          "count": 3200,
+          "median": 762692.5,
+          "p95": 1196945,
+          "peak": 1362025
+        },
+        "worker_wait": {
+          "count": 3200,
+          "median": 183632.0,
+          "p95": 555669,
+          "peak": 2278289
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 1593271.5,
+        "p95": 1961528,
+        "peak": 4461408
+      },
+      "peak": {
+        "batch": 8,
+        "client_wait": 103573,
+        "entry": 0,
+        "lag": 4461408,
+        "other": 11552,
+        "polls": 1,
+        "position": 81,
+        "prior": 0,
+        "priority": "Z",
+        "read": 128340,
+        "reply": 4257129,
+        "sleep": 0,
+        "sleep_excess": 0,
+        "sleep_wait": 0,
+        "view": 64387,
+        "worker_cpu": 1111969,
+        "worker_wait": 1494886
+      }
+    },
+    "route": {
+      "metrics": {
+        "book_cpu": {
+          "count": 3200,
+          "median": 11756.0,
+          "p95": 20382,
+          "peak": 95887
+        },
+        "book_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 218030
+        },
+        "book_wall": {
+          "count": 3200,
+          "median": 11734.0,
+          "p95": 20551,
+          "peak": 230986
+        },
+        "normalize_cpu": {
+          "count": 3200,
+          "median": 1262.0,
+          "p95": 1333,
+          "peak": 24477
+        },
+        "normalize_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "normalize_wall": {
+          "count": 3200,
+          "median": 1260.0,
+          "p95": 1332,
+          "peak": 24435
+        },
+        "service_cpu": {
+          "count": 3200,
+          "median": 2171.0,
+          "p95": 2330,
+          "peak": 24795
+        },
+        "service_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 16452
+        },
+        "service_wall": {
+          "count": 3200,
+          "median": 2202.0,
+          "p95": 2379,
+          "peak": 24759
+        },
+        "setup_cpu": {
+          "count": 3200,
+          "median": 2112.0,
+          "p95": 2442,
+          "peak": 27465
+        },
+        "setup_wait": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "setup_wall": {
+          "count": 3200,
+          "median": 2098.0,
+          "p95": 2437,
+          "peak": 27387
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 17567.0,
+        "p95": 26910,
+        "peak": 108646
+      },
+      "peak": {
+        "batch": 29,
+        "book_cpu": 95887,
+        "book_wait": 0,
+        "book_wall": 95765,
+        "normalize_cpu": 1573,
+        "normalize_wait": 0,
+        "normalize_wall": 1582,
+        "position": 1,
+        "priority": "Z",
+        "service_cpu": 3454,
+        "service_wait": 0,
+        "service_wall": 3591,
+        "setup_cpu": 7732,
+        "setup_wait": 0,
+        "setup_wall": 7707
+      }
+    },
+    "rx": {
+      "metrics": {
+        "begin": {
+          "count": 3200,
+          "median": 2880.5,
+          "p95": 3719,
+          "peak": 22455
+        },
+        "commit_without_wal": {
+          "count": 3200,
+          "median": 32450.5,
+          "p95": 45431,
+          "peak": 80185
+        },
+        "cpu": {
+          "count": 3200,
+          "median": 94671.0,
+          "p95": 122954,
+          "peak": 168975
+        },
+        "other_exec": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 0
+        },
+        "prepare": {
+          "count": 3200,
+          "median": 8133.0,
+          "p95": 8769,
+          "peak": 47750
+        },
+        "remaining": {
+          "count": 3200,
+          "median": 5364.0,
+          "p95": 5875,
+          "peak": 25705
+        },
+        "step": {
+          "count": 3200,
+          "median": 7389.5,
+          "p95": 9808,
+          "peak": 36945
+        },
+        "total": {
+          "count": 3200,
+          "median": 187670.5,
+          "p95": 230824,
+          "peak": 934810
+        },
+        "wait": {
+          "count": 3200,
+          "median": 6210.0,
+          "p95": 15285,
+          "peak": 165001
+        },
+        "wal": {
+          "count": 3200,
+          "median": 128658.0,
+          "p95": 163844,
+          "peak": 860790
+        },
+        "wal_calls": {
+          "count": 3200,
+          "median": 1.0,
+          "p95": 1,
+          "peak": 1
+        },
+        "wal_cpu": {
+          "count": 3200,
+          "median": 37160.0,
+          "p95": 53293,
+          "peak": 78941
+        },
+        "wal_wait": {
+          "count": 3200,
+          "median": 6185.0,
+          "p95": 15235,
+          "peak": 165001
+        }
+      },
+      "overall": {
+        "count": 3200,
+        "median": 187670.5,
+        "p95": 230824,
+        "peak": 934810
+      },
+      "peak": {
+        "batch": 32,
+        "begin": 2407,
+        "commit_without_wal": 33977,
+        "cpu": 110407,
+        "other_exec": 0,
+        "position": 69,
+        "prepare": 25083,
+        "priority": "Z",
+        "remaining": 5368,
+        "step": 7185,
+        "total": 934810,
+        "wait": 3703,
+        "wal": 860790,
+        "wal_calls": 1,
+        "wal_cpu": 39965,
+        "wal_wait": 0
+      },
+      "syncs": 3200,
+      "wal_majority": 3200
+    }
+  }
+}

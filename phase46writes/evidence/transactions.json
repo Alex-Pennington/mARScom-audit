@@ -1,0 +1,872 @@
+{
+  "hosted": {
+    "ack": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 103003.0,
+          "p95": 142562,
+          "peak": 310001
+        },
+        "prior": {
+          "count": 3200,
+          "median": 102378.5,
+          "p95": 149643,
+          "peak": 609560
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 50917
+        },
+        "prior": {
+          "count": 3200,
+          "median": 12513.5,
+          "p95": 35283,
+          "peak": 547654
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 8964.0,
+          "p95": 21713,
+          "peak": 696129
+        },
+        "prior": {
+          "count": 3200,
+          "median": 6575.0,
+          "p95": 19008,
+          "peak": 517293
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 343306.5,
+          "p95": 988248,
+          "peak": 649343790
+        },
+        "prior": {
+          "count": 3200,
+          "median": 360934.0,
+          "p95": 858641,
+          "peak": 26751857
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 262270.0,
+          "p95": 855949,
+          "peak": 649261196
+        },
+        "prior": {
+          "count": 3200,
+          "median": 271301.0,
+          "p95": 750657,
+          "peak": 26623323
+        }
+      }
+    },
+    "attempt": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 104405.5,
+          "p95": 140418,
+          "peak": 887892
+        },
+        "prior": {
+          "count": 3200,
+          "median": 109108.0,
+          "p95": 143214,
+          "peak": 619263
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 69704
+        },
+        "prior": {
+          "count": 3200,
+          "median": 16014.0,
+          "p95": 22054,
+          "peak": 90378
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 9264.0,
+          "p95": 11828,
+          "peak": 161092
+        },
+        "prior": {
+          "count": 3200,
+          "median": 7421.0,
+          "p95": 9313,
+          "peak": 41338
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 302520.5,
+          "p95": 494955,
+          "peak": 149888302
+        },
+        "prior": {
+          "count": 3200,
+          "median": 319364.0,
+          "p95": 422255,
+          "peak": 3087078
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 239926.5,
+          "p95": 388325,
+          "peak": 149810254
+        },
+        "prior": {
+          "count": 3200,
+          "median": 249613.0,
+          "p95": 331261,
+          "peak": 2995370
+        }
+      }
+    },
+    "enqueue": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 169653.0,
+          "p95": 227578,
+          "peak": 731269
+        },
+        "prior": {
+          "count": 3200,
+          "median": 175271.5,
+          "p95": 236663,
+          "peak": 683647
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 40020
+        },
+        "prior": {
+          "count": 3200,
+          "median": 21703.0,
+          "p95": 32639,
+          "peak": 168160
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 45403.0,
+          "p95": 83736,
+          "peak": 292679
+        },
+        "prior": {
+          "count": 3200,
+          "median": 38353.0,
+          "p95": 72249,
+          "peak": 227416
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 367843.0,
+          "p95": 643318,
+          "peak": 212349237
+        },
+        "prior": {
+          "count": 3200,
+          "median": 388614.0,
+          "p95": 538076,
+          "peak": 14771606
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 239375.5,
+          "p95": 377178,
+          "peak": 212225360
+        },
+        "prior": {
+          "count": 3200,
+          "median": 251263.5,
+          "p95": 332454,
+          "peak": 14633817
+        }
+      }
+    },
+    "rx": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 126969.5,
+          "p95": 159255,
+          "peak": 418192
+        },
+        "prior": {
+          "count": 3200,
+          "median": 123704.5,
+          "p95": 147330,
+          "peak": 466045
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 6510.0,
+          "p95": 8974,
+          "peak": 59510
+        },
+        "prior": {
+          "count": 3200,
+          "median": 18728.5,
+          "p95": 21312,
+          "peak": 52300
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 6750.0,
+          "p95": 9674,
+          "peak": 79721
+        },
+        "prior": {
+          "count": 3200,
+          "median": 5348.0,
+          "p95": 7010,
+          "peak": 79640
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 341504.0,
+          "p95": 614616,
+          "peak": 428720039
+        },
+        "prior": {
+          "count": 3200,
+          "median": 345889.5,
+          "p95": 419886,
+          "peak": 3376627
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 263406.5,
+          "p95": 511210,
+          "peak": 428609392
+        },
+        "prior": {
+          "count": 3200,
+          "median": 265677.5,
+          "p95": 338844,
+          "peak": 3286430
+        }
+      }
+    }
+  },
+  "local": {
+    "ack": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 137368.0,
+          "p95": 343578,
+          "peak": 6255298
+        },
+        "prior": {
+          "count": 3200,
+          "median": 172401.5,
+          "p95": 467614,
+          "peak": 13825637
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 40500
+        },
+        "prior": {
+          "count": 3200,
+          "median": 19805.0,
+          "p95": 78747,
+          "peak": 4467257
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 9234.0,
+          "p95": 34762,
+          "peak": 1305817
+        },
+        "prior": {
+          "count": 3200,
+          "median": 9068.5,
+          "p95": 32578,
+          "peak": 2032857
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 693794.5,
+          "p95": 2885646,
+          "peak": 58190115
+        },
+        "prior": {
+          "count": 3200,
+          "median": 771744.5,
+          "p95": 3033961,
+          "peak": 23740948
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 584553.0,
+          "p95": 2707482,
+          "peak": 57981517
+        },
+        "prior": {
+          "count": 3200,
+          "median": 634427.5,
+          "p95": 2761742,
+          "peak": 23516416
+        }
+      }
+    },
+    "attempt": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 135115.5,
+          "p95": 329978,
+          "peak": 14395802
+        },
+        "prior": {
+          "count": 3200,
+          "median": 175670.0,
+          "p95": 457767,
+          "peak": 11434310
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 464706
+        },
+        "prior": {
+          "count": 3200,
+          "median": 21031.0,
+          "p95": 56334,
+          "peak": 4633262
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 9263.0,
+          "p95": 16805,
+          "peak": 1693101
+        },
+        "prior": {
+          "count": 3200,
+          "median": 9363.5,
+          "p95": 15183,
+          "peak": 1106299
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 587549.5,
+          "p95": 2474301,
+          "peak": 22862660
+        },
+        "prior": {
+          "count": 3200,
+          "median": 678324.5,
+          "p95": 2534321,
+          "peak": 17317092
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 517289.5,
+          "p95": 2291624,
+          "peak": 12868717
+        },
+        "prior": {
+          "count": 3200,
+          "median": 570898.0,
+          "p95": 2315135,
+          "peak": 11667439
+        }
+      }
+    },
+    "enqueue": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 245067.0,
+          "p95": 704302,
+          "peak": 9328841
+        },
+        "prior": {
+          "count": 3200,
+          "median": 290744.5,
+          "p95": 758113,
+          "peak": 7350690
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 67931
+        },
+        "prior": {
+          "count": 3200,
+          "median": 34561.0,
+          "p95": 112515,
+          "peak": 3402469
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 48700.5,
+          "p95": 211282,
+          "peak": 9247785
+        },
+        "prior": {
+          "count": 3200,
+          "median": 46889.0,
+          "p95": 227939,
+          "peak": 4513218
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 746384.0,
+          "p95": 2800059,
+          "peak": 18355999
+        },
+        "prior": {
+          "count": 3200,
+          "median": 853748.5,
+          "p95": 2804289,
+          "peak": 17283018
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 546812.5,
+          "p95": 2397058,
+          "peak": 17909469
+        },
+        "prior": {
+          "count": 3200,
+          "median": 601934.0,
+          "p95": 2290549,
+          "peak": 12735642
+        }
+      }
+    },
+    "rx": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 175656.5,
+          "p95": 405450,
+          "peak": 7994616
+        },
+        "prior": {
+          "count": 3200,
+          "median": 208018.5,
+          "p95": 509665,
+          "peak": 6282479
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 9709.5,
+          "p95": 16574,
+          "peak": 781524
+        },
+        "prior": {
+          "count": 3200,
+          "median": 28833.5,
+          "p95": 75841,
+          "peak": 3407942
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 10495.5,
+          "p95": 19910,
+          "peak": 2911812
+        },
+        "prior": {
+          "count": 3200,
+          "median": 9995.0,
+          "p95": 23054,
+          "peak": 2199317
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 638753.0,
+          "p95": 2328198,
+          "peak": 10554376
+        },
+        "prior": {
+          "count": 3200,
+          "median": 729742.0,
+          "p95": 2500053,
+          "peak": 19575857
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 523337.5,
+          "p95": 2112340,
+          "peak": 9038153
+        },
+        "prior": {
+          "count": 3200,
+          "median": 587177.0,
+          "p95": 2222342,
+          "peak": 19294512
+        }
+      }
+    }
+  },
+  "repeat": {
+    "ack": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 71983.5,
+          "p95": 100217,
+          "peak": 478081
+        },
+        "prior": {
+          "count": 3200,
+          "median": 100469.5,
+          "p95": 149053,
+          "peak": 608618
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 37039
+        },
+        "prior": {
+          "count": 3200,
+          "median": 12133.5,
+          "p95": 34607,
+          "peak": 526330
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 8458.0,
+          "p95": 37858,
+          "peak": 691032
+        },
+        "prior": {
+          "count": 3200,
+          "median": 6370.5,
+          "p95": 19179,
+          "peak": 524459
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 178421.5,
+          "p95": 762421,
+          "peak": 1459613
+        },
+        "prior": {
+          "count": 3200,
+          "median": 355980.0,
+          "p95": 877288,
+          "peak": 18417785
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 122253.0,
+          "p95": 673382,
+          "peak": 1409033
+        },
+        "prior": {
+          "count": 3200,
+          "median": 269387.5,
+          "p95": 767369,
+          "peak": 18306729
+        }
+      }
+    },
+    "attempt": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 73075.5,
+          "p95": 105189,
+          "peak": 513888
+        },
+        "prior": {
+          "count": 3200,
+          "median": 108541.5,
+          "p95": 140990,
+          "peak": 833524
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 58870
+        },
+        "prior": {
+          "count": 3200,
+          "median": 16068.5,
+          "p95": 22344,
+          "peak": 109986
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 7806.5,
+          "p95": 10298,
+          "peak": 47953
+        },
+        "prior": {
+          "count": 3200,
+          "median": 7681.5,
+          "p95": 9464,
+          "peak": 89925
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 154747.5,
+          "p95": 223610,
+          "peak": 857051
+        },
+        "prior": {
+          "count": 3200,
+          "median": 318334.0,
+          "p95": 421573,
+          "peak": 2394537
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 112960.0,
+          "p95": 173688,
+          "peak": 640514
+        },
+        "prior": {
+          "count": 3200,
+          "median": 249032.0,
+          "p95": 328513,
+          "peak": 1726142
+        }
+      }
+    },
+    "enqueue": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 135616.5,
+          "p95": 180831,
+          "peak": 619509
+        },
+        "prior": {
+          "count": 3200,
+          "median": 174530.5,
+          "p95": 240288,
+          "peak": 681137
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 0.0,
+          "p95": 0,
+          "peak": 17149
+        },
+        "prior": {
+          "count": 3200,
+          "median": 22022.5,
+          "p95": 35704,
+          "peak": 178107
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 33957.5,
+          "p95": 63369,
+          "peak": 195928
+        },
+        "prior": {
+          "count": 3200,
+          "median": 40074.5,
+          "p95": 73792,
+          "peak": 259728
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 226134.0,
+          "p95": 293991,
+          "peak": 1269756
+        },
+        "prior": {
+          "count": 3200,
+          "median": 388834.5,
+          "p95": 516837,
+          "peak": 18779319
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 129063.0,
+          "p95": 172128,
+          "peak": 1131708
+        },
+        "prior": {
+          "count": 3200,
+          "median": 251452.5,
+          "p95": 317190,
+          "peak": 18577415
+        }
+      }
+    },
+    "rx": {
+      "cpu": {
+        "candidate": {
+          "count": 3200,
+          "median": 94671.0,
+          "p95": 122954,
+          "peak": 168975
+        },
+        "prior": {
+          "count": 3200,
+          "median": 123433.5,
+          "p95": 150346,
+          "peak": 297484
+        }
+      },
+      "prepare": {
+        "candidate": {
+          "count": 3200,
+          "median": 8133.0,
+          "p95": 8769,
+          "peak": 47750
+        },
+        "prior": {
+          "count": 3200,
+          "median": 18993.0,
+          "p95": 22303,
+          "peak": 113320
+        }
+      },
+      "step": {
+        "candidate": {
+          "count": 3200,
+          "median": 7389.5,
+          "p95": 9808,
+          "peak": 36945
+        },
+        "prior": {
+          "count": 3200,
+          "median": 5497.0,
+          "p95": 7320,
+          "peak": 69364
+        }
+      },
+      "total": {
+        "candidate": {
+          "count": 3200,
+          "median": 187670.5,
+          "p95": 230824,
+          "peak": 934810
+        },
+        "prior": {
+          "count": 3200,
+          "median": 346125.0,
+          "p95": 410186,
+          "peak": 16524738
+        }
+      },
+      "wal": {
+        "candidate": {
+          "count": 3200,
+          "median": 128658.0,
+          "p95": 163844,
+          "peak": 860790
+        },
+        "prior": {
+          "count": 3200,
+          "median": 264907.5,
+          "p95": 323937,
+          "peak": 16392089
+        }
+      }
+    }
+  }
+}
