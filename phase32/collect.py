@@ -57,7 +57,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order):
+def run(root,apps,launcher,sequence=order,diagnose=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -90,6 +90,8 @@ def run(root,apps,launcher,sequence=order):
             end=now()
             result=json.loads(subprocess.check_output([*cmd('foreground'),'trial',root,*paths]))
             after=read_stats()
+            if diagnose is not None:
+                result['probe']=diagnose(cmd('foreground')[:-1],paths,name)
             if any(p.poll() is not None for p in jobs):
                 raise RuntimeError('writer died')
             events=[]
