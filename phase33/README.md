@@ -31,3 +31,20 @@ The trace alternates a release pair with a separately linked [transaction probe]
 Supply complete local runs from the target configuration to qualify.py. A layout must pass every check in every run, have no quota throttles and meet both optional writer floors (`--min-syncs` and `--min-cpu-mib`). The CPU count restricts recommendations after collection. The full experiment still requires four logical CPUs. Shared CPU controls are ineligible. Use `--allow-idle` only for work that can tolerate starvation. An empty result exits nonzero. The selector does not change any process or service. Never use idle scheduling for interlocks, station services or tasks holding a lock required by foreground work.
 
 For the optional [index launcher](https://github.com/Alex-Pennington/mARScom/blob/main/qualified-host.sh) use a fresh log on the intended software host and the matching binary. The launcher calls the selector with `--require` and `--binary`, then starts only the requested process. It cannot attest the log’s host or freshness. Keep both roles on the same layout and use the same log. The launcher checks timing and throttling. Apply any additional throughput floors separately with qualify.py before launch. For split3 or split, pin the two background workers individually inside their mask to reproduce the measured writer placement.
+
+## Phase 33 confirmation
+
+[Two additional hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50433922070) repeated the same pinned crossover. The follow-up uses a separate local series and a fresh 418-outcome replay. The original three runs and the original 47-case reconstruction are retained. See `confirmation/assessment.json` for per-layout miss counts and the intersection across both series. The eight no-writer probe pairs in the initial series remain the diagnostic reference.
+
+Run `python3 -B phase33/confirm_results.py` after verifying both replay directories with the Network verifier. Add `--strict` to count every new timing review. The index runs both verifiers and the tests. The follow-up check uses the same six limits for all eight layouts. Each run must satisfy all six metrics in all eight blocks to qualify a layout. Disjoint placement and zero quota throttling remain required.
+
+Use `--confirm-replay` on the selector with two distinct complete crossover logs from the target build. The index wrapper accepts the second log and the replay directory before its usual arguments.
+
+```sh
+python3 -B ../mARScom-audit/phase33/qualify.py --binary sample/bP/appliance-core --confirm-replay replay first.jsonl second.jsonl
+bash qualified-host.sh --confirm second.jsonl replay ../mARScom-audit sample first.jsonl dual3 background python3 -c 'import os; print(os.sched_getaffinity(0))'
+```
+
+The selector checks the appliance binary digest in every batch and the replay, rejects duplicated status and enqueue vectors, verifies the sample digest and all 418 Phase 1 outcome identities, and evaluates the priority P median and p95 before selecting a layout. This check complements Network's full replay verifier. It does not attest the host, timestamp or provenance of user-supplied files. Only use trusted measurements from the intended host. Omitting confirmation preserves the original one-run behavior.
+
+Confirmation also intersects the passing local layouts with those that survived all six archived runs in `confirmation/assessment.json`. This prevents a clean local result alone from selecting a layout that regressed on the independent runners. Rates and optional throughput floors still use the target host’s own measurements.

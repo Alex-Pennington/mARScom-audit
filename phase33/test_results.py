@@ -1,7 +1,47 @@
 from copy import deepcopy
+import json
+import shutil
+import tempfile
+from pathlib import Path
 import unittest
 from qualify import qualify,load_run
-from phase33.verify import history,order,names,matrix,lines,here,priority
+from phase33.verify import history,order,names,matrix,lines,here,priority,prior
+from phase33.confirmation import verify_inputs
+
+
+class Confirmation(unittest.TestCase):
+    def setUp(self):
+        self.logs=[here/d/'local.jsonl' for d in ('evidence','confirmation')]
+        self.replay=here/'confirmation/replay'
+        self.digest=lines(self.logs[0])[0]['binary']
+
+    def test_both_runs(self):
+        runs,check=verify_inputs(self.logs,self.replay,self.digest)
+        self.assertEqual(len(runs),2)
+        self.assertLessEqual(check['p95'],check['limit'])
+
+    def test_duplicate_and_foreign(self):
+        with self.assertRaisesRegex(ValueError,'repeated batch'):
+            verify_inputs(self.logs[:1]*2,self.replay,self.digest)
+        with self.assertRaisesRegex(ValueError,'requires two'):
+            verify_inputs(self.logs[:1],self.replay,self.digest)
+        with self.assertRaisesRegex(ValueError,'release mismatch'):
+            verify_inputs(self.logs,self.replay,'0'*64)
+
+    def test_old_replay(self):
+        with self.assertRaisesRegex(ValueError,'priority P replay review'):
+            verify_inputs(self.logs,prior/'replay',self.digest)
+
+    def test_damaged_replay(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder=Path(tmp)/'copy'
+            shutil.copytree(self.replay,folder)
+            path=folder/'manifest.json'
+            meta=json.loads(path.read_text())
+            meta['samples']='0'*64
+            path.write_text(json.dumps(meta))
+            with self.assertRaisesRegex(ValueError,'damaged replay'):
+                verify_inputs(self.logs,folder,self.digest)
 
 
 class Results(unittest.TestCase):

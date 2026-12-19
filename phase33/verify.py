@@ -29,10 +29,14 @@ def priority(rows):
 
 
 def replay(e):
-    rows=[r for r in lines(e/'replay/samples.jsonl') if r['mode']=='ACP127-P' and r['scenario']=='enqueue']
+    return replay_folder(e/'replay')
+
+
+def replay_folder(folder):
+    rows=[r for r in lines(folder/'samples.jsonl') if r['mode']=='ACP127-P' and r['scenario']=='enqueue']
     require([r['trial'] for r in rows]==list(range(1,26)),'priority P order')
     value=p95([r['duration_ms'] for r in rows])
-    record=next(r for r in table(e/'replay/comparison.csv') if (r['scenario'],r['mode'])==('enqueue','ACP127-P'))
+    record=next(r for r in table(folder/'comparison.csv') if (r['scenario'],r['mode'])==('enqueue','ACP127-P'))
     require(float(record['p95_ms'])==value,'priority P replay')
     return dict(p95=value,limit=limit,over=[(r['trial'],r['duration_ms']) for r in rows if r['duration_ms']>limit])
 
