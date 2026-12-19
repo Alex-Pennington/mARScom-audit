@@ -74,7 +74,7 @@ def run(root,apps,launcher,sequence=order):
             paths=[Path(tmp)/str(i) for i in range(2)]
             jobs=[]
             for i,path in enumerate(paths):
-                p=subprocess.Popen([*cmd('background'),'writer',path,str({"idle":i,"split3":i+1,"split":i+2}.get(name,1))])
+                p=subprocess.Popen([*cmd('background'),'writer',path,str({"idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1))])
                 stack.callback(stop,p)
                 jobs.append(p)
             for _ in range(200):
