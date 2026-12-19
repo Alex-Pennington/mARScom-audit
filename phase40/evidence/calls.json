@@ -1,0 +1,3054 @@
+{
+  "hosted": {
+    "control": {
+      "release": [],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 324220,
+          "median": 19394.0,
+          "p95": 65639
+        },
+        "before_accept": {
+          "maximum": 179992,
+          "median": 76500.0,
+          "p95": 99997
+        },
+        "client_to_poll_return": {
+          "maximum": 170157,
+          "median": 68273.0,
+          "p95": 90781
+        },
+        "client_total": {
+          "maximum": 783334,
+          "median": 267015.5,
+          "p95": 400125
+        },
+        "client_wait": {
+          "maximum": 303363,
+          "median": 0.0,
+          "p95": 116634
+        },
+        "connect": {
+          "maximum": 192681,
+          "median": 65039.0,
+          "p95": 99400
+        },
+        "cpu": {
+          "maximum": 198056,
+          "median": 86944.5,
+          "p95": 141130
+        },
+        "decode_close": {
+          "maximum": 96666,
+          "median": 46390.5,
+          "p95": 66140
+        },
+        "dispatch_cpu": {
+          "maximum": 51296,
+          "median": 5668.0,
+          "p95": 8483
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 385662,
+          "median": 5859.0,
+          "p95": 8743
+        },
+        "fields_cpu": {
+          "maximum": 34552,
+          "median": 6680.0,
+          "p95": 8683
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 34492,
+          "median": 6751.0,
+          "p95": 8734
+        },
+        "handler_response": {
+          "maximum": 585606,
+          "median": 91097.5,
+          "p95": 148985
+        },
+        "handler_wait": {
+          "maximum": 88878,
+          "median": 0.0,
+          "p95": 7441
+        },
+        "head_cpu": {
+          "maximum": 129813,
+          "median": 30375.0,
+          "p95": 77786
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 115823,
+          "median": 21232.0,
+          "p95": 66861
+        },
+        "head_step_wall": {
+          "maximum": 132951,
+          "median": 23626.5,
+          "p95": 70905
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 142265,
+          "median": 30486.0,
+          "p95": 78079
+        },
+        "non_sql_wall": {
+          "maximum": 532799,
+          "median": 35453.0,
+          "p95": 52752
+        },
+        "poll_after_connect": {
+          "maximum": 61092,
+          "median": 3509.5,
+          "p95": 5583
+        },
+        "poll_after_send": {
+          "maximum": 29214,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_start_after_request": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 62644,
+          "median": 8123.0,
+          "p95": 9755
+        },
+        "poll_wait": {
+          "maximum": 81431,
+          "median": 0.0,
+          "p95": 4707
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 82715,
+          "median": 32463.0,
+          "p95": 49975
+        },
+        "send": {
+          "maximum": 278401,
+          "median": 26069.5,
+          "p95": 112751
+        },
+        "sql_cpu": {
+          "maximum": 137617,
+          "median": 42691.0,
+          "p95": 90663
+        },
+        "sql_wall": {
+          "maximum": 163946,
+          "median": 54330.5,
+          "p95": 101080
+        },
+        "step_wall": {
+          "maximum": 163946,
+          "median": 54330.5,
+          "p95": 101080
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 70485,
+          "median": 24136.0,
+          "p95": 28663
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 56413,
+          "median": 9884.5,
+          "p95": 13110
+        },
+        "tail_step_wall": {
+          "maximum": 71579,
+          "median": 14076.0,
+          "p95": 22474
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 405273,
+          "median": 24266.5,
+          "p95": 40051
+        },
+        "usage_cpu": {
+          "maximum": 72178,
+          "median": 19549.0,
+          "p95": 24506
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 59578,
+          "median": 10936.0,
+          "p95": 13699
+        },
+        "usage_step_wall": {
+          "maximum": 108848,
+          "median": 13741.0,
+          "p95": 18038
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 504092,
+          "median": 19529.5,
+          "p95": 27441
+        },
+        "wall": {
+          "maximum": 585606,
+          "median": 91097.5,
+          "p95": 148985
+        }
+      },
+      "traced": []
+    },
+    "direct": {
+      "release": [],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 118203,
+          "median": 9709.5,
+          "p95": 45488
+        },
+        "before_accept": {
+          "maximum": 145895,
+          "median": 64563.0,
+          "p95": 84752
+        },
+        "client_to_poll_return": {
+          "maximum": 136781,
+          "median": 56127.0,
+          "p95": 74649
+        },
+        "client_total": {
+          "maximum": 704355,
+          "median": 241610.0,
+          "p95": 373164
+        },
+        "client_wait": {
+          "maximum": 243958,
+          "median": 0.0,
+          "p95": 110454
+        },
+        "connect": {
+          "maximum": 153903,
+          "median": 52669.5,
+          "p95": 77567
+        },
+        "cpu": {
+          "maximum": 261941,
+          "median": 81301.0,
+          "p95": 141011
+        },
+        "decode_close": {
+          "maximum": 112049,
+          "median": 46790.5,
+          "p95": 66631
+        },
+        "dispatch_cpu": {
+          "maximum": 48172,
+          "median": 5218.0,
+          "p95": 8222
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 341977,
+          "median": 5418.0,
+          "p95": 8803
+        },
+        "fields_cpu": {
+          "maximum": 37727,
+          "median": 6364.0,
+          "p95": 8193
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 37717,
+          "median": 6430.5,
+          "p95": 8252
+        },
+        "handler_response": {
+          "maximum": 536311,
+          "median": 84477.5,
+          "p95": 148244
+        },
+        "handler_wait": {
+          "maximum": 374788,
+          "median": 0.0,
+          "p95": 6850
+        },
+        "head_cpu": {
+          "maximum": 198125,
+          "median": 26654.5,
+          "p95": 76795
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 187400,
+          "median": 18168.0,
+          "p95": 66398
+        },
+        "head_step_wall": {
+          "maximum": 190238,
+          "median": 20360.0,
+          "p95": 69987
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 198140,
+          "median": 26710.5,
+          "p95": 77437
+        },
+        "non_sql_wall": {
+          "maximum": 488045,
+          "median": 33265.0,
+          "p95": 49714
+        },
+        "poll_after_connect": {
+          "maximum": 54797,
+          "median": 3791.0,
+          "p95": 5693
+        },
+        "poll_after_send": {
+          "maximum": 37080,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_start_after_request": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 48183,
+          "median": 8297.5,
+          "p95": 9875
+        },
+        "poll_wait": {
+          "maximum": 62974,
+          "median": 0.0,
+          "p95": 4657
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 104954,
+          "median": 30791.0,
+          "p95": 46534
+        },
+        "send": {
+          "maximum": 184959,
+          "median": 15543.0,
+          "p95": 102615
+        },
+        "sql_cpu": {
+          "maximum": 210555,
+          "median": 38976.5,
+          "p95": 90285
+        },
+        "sql_wall": {
+          "maximum": 434456,
+          "median": 48659.0,
+          "p95": 100852
+        },
+        "step_wall": {
+          "maximum": 434456,
+          "median": 48659.0,
+          "p95": 100852
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 92808,
+          "median": 21792.5,
+          "p95": 27691
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 80610,
+          "median": 9756.0,
+          "p95": 13081
+        },
+        "tail_step_wall": {
+          "maximum": 390911,
+          "median": 12023.0,
+          "p95": 22124
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 402018,
+          "median": 21763.0,
+          "p95": 32679
+        },
+        "usage_cpu": {
+          "maximum": 77496,
+          "median": 19168.5,
+          "p95": 24606
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 67609,
+          "median": 10801.0,
+          "p95": 13188
+        },
+        "usage_step_wall": {
+          "maximum": 70497,
+          "median": 13630.0,
+          "p95": 16745
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 461207,
+          "median": 19139.0,
+          "p95": 24918
+        },
+        "wall": {
+          "maximum": 536311,
+          "median": 84477.5,
+          "p95": 148244
+        }
+      },
+      "traced": []
+    }
+  },
+  "local": {
+    "control": {
+      "release": [
+        {
+          "batch": 4,
+          "ms": 2.314849,
+          "throttles": 0,
+          "trial": 4,
+          "window_max_sync_ms": 3.432974
+        },
+        {
+          "batch": 9,
+          "ms": 2.35626,
+          "throttles": 0,
+          "trial": 24,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 3.858699,
+          "throttles": 0,
+          "trial": 36,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 2.282812,
+          "throttles": 0,
+          "trial": 78,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 2.262026,
+          "throttles": 0,
+          "trial": 80,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 3.280054,
+          "throttles": 0,
+          "trial": 86,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 2.221977,
+          "throttles": 0,
+          "trial": 87,
+          "window_max_sync_ms": 10.896988
+        },
+        {
+          "batch": 9,
+          "ms": 2.388007,
+          "throttles": 0,
+          "trial": 93,
+          "window_max_sync_ms": 10.896988
+        }
+      ],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 2113742,
+          "median": 27581.0,
+          "p95": 103933
+        },
+        "before_accept": {
+          "maximum": 3161230,
+          "median": 46363.0,
+          "p95": 130933
+        },
+        "client_to_poll_return": {
+          "maximum": 3153910,
+          "median": 41756.0,
+          "p95": 120298
+        },
+        "client_total": {
+          "maximum": 5894726,
+          "median": 240641.5,
+          "p95": 534061
+        },
+        "client_wait": {
+          "maximum": 3339898,
+          "median": 119947.0,
+          "p95": 219545
+        },
+        "connect": {
+          "maximum": 3177785,
+          "median": 57891.5,
+          "p95": 158675
+        },
+        "cpu": {
+          "maximum": 3412466,
+          "median": 67655.5,
+          "p95": 200316
+        },
+        "decode_close": {
+          "maximum": 5746958,
+          "median": 43234.0,
+          "p95": 85987
+        },
+        "dispatch_cpu": {
+          "maximum": 264582,
+          "median": 4868.0,
+          "p95": 7912
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 263899,
+          "median": 5048.0,
+          "p95": 8302
+        },
+        "fields_cpu": {
+          "maximum": 443887,
+          "median": 5984.5,
+          "p95": 7581
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 443178,
+          "median": 6069.0,
+          "p95": 7722
+        },
+        "handler_response": {
+          "maximum": 3413041,
+          "median": 67931.0,
+          "p95": 221207
+        },
+        "handler_wait": {
+          "maximum": 761818,
+          "median": 0.0,
+          "p95": 18788
+        },
+        "head_cpu": {
+          "maximum": 915487,
+          "median": 25748.0,
+          "p95": 96073
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 900023,
+          "median": 19538.5,
+          "p95": 82272
+        },
+        "head_step_wall": {
+          "maximum": 1513809,
+          "median": 20359.0,
+          "p95": 90614
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 1524005,
+          "median": 25788.5,
+          "p95": 106177
+        },
+        "non_sql_wall": {
+          "maximum": 2167066,
+          "median": 31677.0,
+          "p95": 72466
+        },
+        "poll_after_connect": {
+          "maximum": 1033155,
+          "median": 0.0,
+          "p95": 15428
+        },
+        "poll_after_send": {
+          "maximum": 1020416,
+          "median": 0.0,
+          "p95": 1567
+        },
+        "poll_start_after_request": {
+          "maximum": 1074527,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 381995,
+          "median": 4191.5,
+          "p95": 8923
+        },
+        "poll_wait": {
+          "maximum": 175680,
+          "median": 0.0,
+          "p95": 29053
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 3272853,
+          "median": 33800.0,
+          "p95": 71441
+        },
+        "send": {
+          "maximum": 3329356,
+          "median": 98525.5,
+          "p95": 179385
+        },
+        "sql_cpu": {
+          "maximum": 3319707,
+          "median": 32878.0,
+          "p95": 105165
+        },
+        "sql_wall": {
+          "maximum": 3324601,
+          "median": 35828.0,
+          "p95": 127698
+        },
+        "step_wall": {
+          "maximum": 3324601,
+          "median": 35828.0,
+          "p95": 127698
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 3216225,
+          "median": 17281.0,
+          "p95": 30776
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 3176025,
+          "median": 5928.0,
+          "p95": 8553
+        },
+        "tail_step_wall": {
+          "maximum": 3177873,
+          "median": 6850.0,
+          "p95": 20019
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 3216590,
+          "median": 17245.0,
+          "p95": 41431
+        },
+        "usage_cpu": {
+          "maximum": 2102129,
+          "median": 12909.0,
+          "p95": 21021
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 257240,
+          "median": 7221.5,
+          "p95": 11156
+        },
+        "usage_step_wall": {
+          "maximum": 289634,
+          "median": 8382.0,
+          "p95": 14001
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 2153966,
+          "median": 12869.0,
+          "p95": 28052
+        },
+        "wall": {
+          "maximum": 3413041,
+          "median": 67931.0,
+          "p95": 221207
+        }
+      },
+      "traced": [
+        {
+          "accept_to_handler": 13139,
+          "batch": 2,
+          "before_accept": 2247510,
+          "client_to_poll_return": 2186020,
+          "client_total": 2513804,
+          "client_wait": 111105,
+          "connect": 2233774,
+          "cpu": 125997,
+          "decode_close": 63984,
+          "dispatch_cpu": 5869,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 6089,
+          "fields_cpu": 6589,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 6581,
+          "handler_bucket": "head",
+          "handler_response": 126335,
+          "handler_wait": 0,
+          "head_cpu": 83734,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 76695,
+          "head_step_wall": 77852,
+          "head_steps": 3,
+          "head_wall": 83852,
+          "largest": "before_accept",
+          "non_sql_wall": 34742,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 61490,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 62836,
+          "send": 16384,
+          "sql_cpu": 89291,
+          "sql_wall": 91593,
+          "step_wall": 91593,
+          "steps": 10,
+          "tail_cpu": 16144,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 4967,
+          "tail_step_wall": 5448,
+          "tail_steps": 3,
+          "tail_wall": 16144,
+          "trial": 8,
+          "usage_cpu": 13661,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 7629,
+          "usage_step_wall": 8293,
+          "usage_steps": 4,
+          "usage_wall": 13669,
+          "wall": 126335
+        },
+        {
+          "accept_to_handler": 43724,
+          "batch": 2,
+          "before_accept": 3161230,
+          "client_to_poll_return": 3153910,
+          "client_total": 3390556,
+          "client_wait": 206336,
+          "connect": 3177785,
+          "cpu": 85237,
+          "decode_close": 56303,
+          "dispatch_cpu": 7311,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 7591,
+          "fields_cpu": 7251,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 7370,
+          "handler_bucket": "head",
+          "handler_response": 85475,
+          "handler_wait": 0,
+          "head_cpu": 31527,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 23985,
+          "head_step_wall": 24837,
+          "head_steps": 3,
+          "head_wall": 31527,
+          "largest": "before_accept",
+          "non_sql_wall": 42252,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 7320,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 43824,
+          "send": 130050,
+          "sql_cpu": 40310,
+          "sql_wall": 43223,
+          "step_wall": 43223,
+          "steps": 10,
+          "tail_cpu": 22303,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 7392,
+          "tail_step_wall": 8202,
+          "tail_steps": 3,
+          "tail_wall": 22202,
+          "trial": 27,
+          "usage_cpu": 16845,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 8933,
+          "usage_step_wall": 10184,
+          "usage_steps": 4,
+          "usage_wall": 16785,
+          "wall": 85475
+        },
+        {
+          "accept_to_handler": 43163,
+          "batch": 2,
+          "before_accept": 37404,
+          "client_to_poll_return": 33669,
+          "client_total": 3501517,
+          "client_wait": 3339898,
+          "connect": 63172,
+          "cpu": 87951,
+          "decode_close": 59978,
+          "dispatch_cpu": 4487,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 4677,
+          "fields_cpu": 6240,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 6379,
+          "handler_bucket": "head",
+          "handler_response": 88119,
+          "handler_wait": 0,
+          "head_cpu": 45467,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 20209,
+          "head_step_wall": 21130,
+          "head_steps": 3,
+          "head_wall": 45417,
+          "largest": "ready_to_receive",
+          "non_sql_wall": 51146,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3735,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 3272853,
+          "send": 3329356,
+          "sql_cpu": 33959,
+          "sql_wall": 36973,
+          "step_wall": 36973,
+          "steps": 10,
+          "tail_cpu": 18568,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 6329,
+          "tail_step_wall": 7230,
+          "tail_steps": 3,
+          "tail_wall": 18507,
+          "trial": 31,
+          "usage_cpu": 13189,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 7421,
+          "usage_step_wall": 8613,
+          "usage_steps": 4,
+          "usage_wall": 13139,
+          "wall": 88119
+        },
+        {
+          "accept_to_handler": 45347,
+          "batch": 2,
+          "before_accept": 1960616,
+          "client_to_poll_return": 1951713,
+          "client_total": 2214948,
+          "client_wait": 183042,
+          "connect": 1977932,
+          "cpu": 103874,
+          "decode_close": 54790,
+          "dispatch_cpu": 5879,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 6128,
+          "fields_cpu": 6690,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 6820,
+          "handler_bucket": "head",
+          "handler_response": 104202,
+          "handler_wait": 0,
+          "head_cpu": 54781,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 47501,
+          "head_step_wall": 48341,
+          "head_steps": 3,
+          "head_wall": 54831,
+          "largest": "before_accept",
+          "non_sql_wall": 36635,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 8903,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 49993,
+          "send": 158311,
+          "sql_cpu": 63885,
+          "sql_wall": 67567,
+          "step_wall": 67567,
+          "steps": 10,
+          "tail_cpu": 21832,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 8192,
+          "tail_step_wall": 9834,
+          "tail_steps": 3,
+          "tail_wall": 21772,
+          "trial": 45,
+          "usage_cpu": 14692,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 8192,
+          "usage_step_wall": 9392,
+          "usage_steps": 4,
+          "usage_wall": 14651,
+          "wall": 104202
+        },
+        {
+          "accept_to_handler": 194588,
+          "batch": 4,
+          "before_accept": 84305,
+          "client_to_poll_return": 77886,
+          "client_total": 2196430,
+          "client_wait": 260636,
+          "connect": 223090,
+          "cpu": 1060262,
+          "decode_close": 51486,
+          "dispatch_cpu": 85477,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 239264,
+          "fields_cpu": 7030,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 7010,
+          "handler_bucket": "head",
+          "handler_response": 1822536,
+          "handler_wait": 761818,
+          "head_cpu": 915487,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 900023,
+          "head_step_wall": 1513809,
+          "head_steps": 3,
+          "head_wall": 1524005,
+          "largest": "handler_response",
+          "non_sql_wall": 282259,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 6419,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 43515,
+          "send": 149512,
+          "sql_cpu": 925350,
+          "sql_wall": 1540277,
+          "step_wall": 1540277,
+          "steps": 10,
+          "tail_cpu": 29965,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 11487,
+          "tail_step_wall": 11957,
+          "tail_steps": 3,
+          "tail_wall": 29924,
+          "trial": 1,
+          "usage_cpu": 22303,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 13840,
+          "usage_step_wall": 14511,
+          "usage_steps": 4,
+          "usage_wall": 22333,
+          "wall": 1822536
+        },
+        {
+          "accept_to_handler": 1792717,
+          "batch": 8,
+          "before_accept": 37426,
+          "client_to_poll_return": 33530,
+          "client_total": 2036138,
+          "client_wait": 119568,
+          "connect": 50825,
+          "cpu": 105817,
+          "decode_close": 46449,
+          "dispatch_cpu": 13170,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 13731,
+          "fields_cpu": 7070,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 7070,
+          "handler_bucket": "usage",
+          "handler_response": 140338,
+          "handler_wait": 33750,
+          "head_cpu": 41181,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 33470,
+          "head_step_wall": 34221,
+          "head_steps": 3,
+          "head_wall": 41411,
+          "largest": "accept_to_handler",
+          "non_sql_wall": 50885,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3896,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 19208,
+          "send": 1859827,
+          "sql_cpu": 53429,
+          "sql_wall": 89453,
+          "step_wall": 89453,
+          "steps": 10,
+          "tail_cpu": 23645,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 8362,
+          "tail_step_wall": 8834,
+          "tail_steps": 3,
+          "tail_wall": 23625,
+          "trial": 16,
+          "usage_cpu": 20751,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 11597,
+          "usage_step_wall": 46398,
+          "usage_steps": 4,
+          "usage_wall": 54501,
+          "wall": 140338
+        },
+        {
+          "accept_to_handler": 20450,
+          "batch": 8,
+          "before_accept": 928761,
+          "client_to_poll_return": 915882,
+          "client_total": 3590102,
+          "client_wait": 66248,
+          "connect": 57595,
+          "cpu": 2445132,
+          "decode_close": 93418,
+          "dispatch_cpu": 9274,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 9594,
+          "fields_cpu": 8772,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 8683,
+          "handler_bucket": "tail",
+          "handler_response": 2445612,
+          "handler_wait": 0,
+          "head_cpu": 45187,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 35685,
+          "head_step_wall": 36795,
+          "head_steps": 3,
+          "head_wall": 45367,
+          "largest": "handler_response",
+          "non_sql_wall": 67309,
+          "poll_after_connect": 858287,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 12879,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 101861,
+          "send": 867140,
+          "sql_cpu": 2374962,
+          "sql_wall": 2378303,
+          "step_wall": 2378303,
+          "steps": 10,
+          "tail_cpu": 2360907,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 2327459,
+          "tail_step_wall": 2328439,
+          "tail_steps": 3,
+          "tail_wall": 2360887,
+          "trial": 39,
+          "usage_cpu": 20992,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 11818,
+          "usage_step_wall": 13069,
+          "usage_steps": 4,
+          "usage_wall": 21081,
+          "wall": 2445612
+        },
+        {
+          "accept_to_handler": 94890,
+          "batch": 8,
+          "before_accept": 1761732,
+          "client_to_poll_return": 1747972,
+          "client_total": 5440295,
+          "client_wait": 326654,
+          "connect": 1780831,
+          "cpu": 3412466,
+          "decode_close": 83373,
+          "dispatch_cpu": 13690,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 14081,
+          "fields_cpu": 10937,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 10626,
+          "handler_bucket": "tail",
+          "handler_response": 3413041,
+          "handler_wait": 0,
+          "head_cpu": 139567,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 125546,
+          "head_step_wall": 127018,
+          "head_steps": 3,
+          "head_wall": 139707,
+          "largest": "handler_response",
+          "non_sql_wall": 88440,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 13760,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 87259,
+          "send": 33860,
+          "sql_cpu": 3319707,
+          "sql_wall": 3324601,
+          "step_wall": 3324601,
+          "steps": 10,
+          "tail_cpu": 3216225,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 3176025,
+          "tail_step_wall": 3177873,
+          "tail_steps": 3,
+          "tail_wall": 3216590,
+          "trial": 44,
+          "usage_cpu": 32047,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 18136,
+          "usage_step_wall": 19710,
+          "usage_steps": 4,
+          "usage_wall": 32037,
+          "wall": 3413041
+        },
+        {
+          "accept_to_handler": 24215,
+          "batch": 12,
+          "before_accept": 35112,
+          "client_to_poll_return": 31687,
+          "client_total": 5894726,
+          "client_wait": 271332,
+          "connect": 45267,
+          "cpu": 55572,
+          "decode_close": 5746958,
+          "dispatch_cpu": 3996,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 4217,
+          "fields_cpu": 4827,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 4828,
+          "handler_bucket": "head",
+          "handler_response": 55793,
+          "handler_wait": 0,
+          "head_cpu": 24236,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 19249,
+          "head_step_wall": 19949,
+          "head_steps": 3,
+          "head_wall": 24245,
+          "largest": "decode_close",
+          "non_sql_wall": 25798,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3425,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 32648,
+          "send": 85666,
+          "sql_cpu": 28174,
+          "sql_wall": 29995,
+          "step_wall": 29995,
+          "steps": 10,
+          "tail_cpu": 12979,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 3897,
+          "tail_step_wall": 4377,
+          "tail_steps": 3,
+          "tail_wall": 12959,
+          "trial": 12,
+          "usage_cpu": 9534,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 5028,
+          "usage_step_wall": 5669,
+          "usage_steps": 4,
+          "usage_wall": 9544,
+          "wall": 55793
+        },
+        {
+          "accept_to_handler": 2113742,
+          "batch": 16,
+          "before_accept": 39949,
+          "client_to_poll_return": 35633,
+          "client_total": 2321759,
+          "client_wait": 150013,
+          "connect": 52287,
+          "cpu": 69904,
+          "decode_close": 47851,
+          "dispatch_cpu": 7131,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 7381,
+          "fields_cpu": 6169,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 6149,
+          "handler_bucket": "head",
+          "handler_response": 70193,
+          "handler_wait": 0,
+          "head_cpu": 27941,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 21632,
+          "head_step_wall": 22182,
+          "head_steps": 3,
+          "head_wall": 28041,
+          "largest": "accept_to_handler",
+          "non_sql_wall": 34871,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 4316,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 50024,
+          "send": 2194021,
+          "sql_cpu": 33449,
+          "sql_wall": 35322,
+          "step_wall": 35322,
+          "steps": 10,
+          "tail_cpu": 15984,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 5217,
+          "tail_step_wall": 5688,
+          "tail_steps": 3,
+          "tail_wall": 15933,
+          "trial": 20,
+          "usage_cpu": 12679,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 6600,
+          "usage_step_wall": 7452,
+          "usage_steps": 4,
+          "usage_wall": 12689,
+          "wall": 70193
+        },
+        {
+          "accept_to_handler": 23004,
+          "batch": 16,
+          "before_accept": 35302,
+          "client_to_poll_return": 32167,
+          "client_total": 2383024,
+          "client_wait": 2111683,
+          "connect": 45757,
+          "cpu": 2168497,
+          "decode_close": 60219,
+          "dispatch_cpu": 4296,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 4446,
+          "fields_cpu": 8452,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 8562,
+          "handler_bucket": "usage",
+          "handler_response": 2220574,
+          "handler_wait": 51997,
+          "head_cpu": 20571,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 15773,
+          "head_step_wall": 16364,
+          "head_steps": 3,
+          "head_wall": 20601,
+          "largest": "handler_response",
+          "non_sql_wall": 2167066,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3135,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 43925,
+          "send": 2118023,
+          "sql_cpu": 49542,
+          "sql_wall": 53508,
+          "step_wall": 53508,
+          "steps": 10,
+          "tail_cpu": 33049,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 10384,
+          "tail_step_wall": 11296,
+          "tail_steps": 3,
+          "tail_wall": 32999,
+          "trial": 24,
+          "usage_cpu": 2102129,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 23385,
+          "usage_step_wall": 25848,
+          "usage_steps": 4,
+          "usage_wall": 2153966,
+          "wall": 2220574
+        }
+      ]
+    },
+    "direct": {
+      "release": [
+        {
+          "batch": 1,
+          "ms": 2.283744,
+          "throttles": 0,
+          "trial": 27,
+          "window_max_sync_ms": 2.205341
+        },
+        {
+          "batch": 2,
+          "ms": 2.602558,
+          "throttles": 0,
+          "trial": 48,
+          "window_max_sync_ms": 1.517349
+        },
+        {
+          "batch": 6,
+          "ms": 36.270134,
+          "throttles": 0,
+          "trial": 38,
+          "window_max_sync_ms": 2.505441
+        },
+        {
+          "batch": 16,
+          "ms": 1.995817,
+          "throttles": 0,
+          "trial": 87,
+          "window_max_sync_ms": 2.2964
+        }
+      ],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 1178611,
+          "median": 19624.0,
+          "p95": 88991
+        },
+        "before_accept": {
+          "maximum": 1555337,
+          "median": 37135.0,
+          "p95": 105807
+        },
+        "client_to_poll_return": {
+          "maximum": 1546164,
+          "median": 32723.0,
+          "p95": 91130
+        },
+        "client_total": {
+          "maximum": 5426665,
+          "median": 204537.0,
+          "p95": 489052
+        },
+        "client_wait": {
+          "maximum": 3026865,
+          "median": 112267.5,
+          "p95": 231763
+        },
+        "connect": {
+          "maximum": 1565012,
+          "median": 45512.0,
+          "p95": 140167
+        },
+        "cpu": {
+          "maximum": 3061616,
+          "median": 65136.5,
+          "p95": 162080
+        },
+        "decode_close": {
+          "maximum": 2945691,
+          "median": 40385.0,
+          "p95": 95030
+        },
+        "dispatch_cpu": {
+          "maximum": 298342,
+          "median": 4657.0,
+          "p95": 7491
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 200446,
+          "median": 4827.0,
+          "p95": 7922
+        },
+        "fields_cpu": {
+          "maximum": 768719,
+          "median": 5718.0,
+          "p95": 7741
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 767476,
+          "median": 5798.0,
+          "p95": 7901
+        },
+        "handler_response": {
+          "maximum": 5157687,
+          "median": 65356.5,
+          "p95": 176101
+        },
+        "handler_wait": {
+          "maximum": 2096055,
+          "median": 0.0,
+          "p95": 6800
+        },
+        "head_cpu": {
+          "maximum": 2507755,
+          "median": 24376.0,
+          "p95": 87830
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 2481356,
+          "median": 18417.5,
+          "p95": 67160
+        },
+        "head_step_wall": {
+          "maximum": 2483718,
+          "median": 19239.0,
+          "p95": 74651
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 2507754,
+          "median": 24411.5,
+          "p95": 88149
+        },
+        "non_sql_wall": {
+          "maximum": 801326,
+          "median": 30414.5,
+          "p95": 75410
+        },
+        "poll_after_connect": {
+          "maximum": 887492,
+          "median": 0.0,
+          "p95": 14437
+        },
+        "poll_after_send": {
+          "maximum": 881003,
+          "median": 0.0,
+          "p95": 7371
+        },
+        "poll_start_after_request": {
+          "maximum": 981241,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 1390013,
+          "median": 3946.0,
+          "p95": 8853
+        },
+        "poll_wait": {
+          "maximum": 1511450,
+          "median": 0.0,
+          "p95": 27881
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 1016212,
+          "median": 24056.0,
+          "p95": 68531
+        },
+        "send": {
+          "maximum": 3421644,
+          "median": 86417.5,
+          "p95": 162570
+        },
+        "sql_cpu": {
+          "maximum": 2983008,
+          "median": 31315.5,
+          "p95": 98294
+        },
+        "sql_wall": {
+          "maximum": 5082576,
+          "median": 34246.0,
+          "p95": 108721
+        },
+        "step_wall": {
+          "maximum": 5082576,
+          "median": 34246.0,
+          "p95": 108721
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 783180,
+          "median": 16689.5,
+          "p95": 32799
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 756000,
+          "median": 5789.5,
+          "p95": 8412
+        },
+        "tail_step_wall": {
+          "maximum": 757539,
+          "median": 6710.0,
+          "p95": 13380
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 783178,
+          "median": 16659.5,
+          "p95": 32949
+        },
+        "usage_cpu": {
+          "maximum": 2968838,
+          "median": 12528.5,
+          "p95": 21102
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 2946836,
+          "median": 7039.5,
+          "p95": 10875
+        },
+        "usage_step_wall": {
+          "maximum": 5044410,
+          "median": 8172.0,
+          "p95": 13301
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 5064791,
+          "median": 12498.0,
+          "p95": 22303
+        },
+        "wall": {
+          "maximum": 5157687,
+          "median": 65356.5,
+          "p95": 176101
+        }
+      },
+      "traced": [
+        {
+          "accept_to_handler": 412701,
+          "batch": 2,
+          "before_accept": 80559,
+          "client_to_poll_return": 76093,
+          "client_total": 2867781,
+          "client_wait": 378250,
+          "connect": 425700,
+          "cpu": 2286648,
+          "decode_close": 48392,
+          "dispatch_cpu": 17827,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 18166,
+          "fields_cpu": 7411,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 7471,
+          "handler_bucket": "head",
+          "handler_response": 2287001,
+          "handler_wait": 0,
+          "head_cpu": 1457319,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 1443529,
+          "head_step_wall": 1444646,
+          "head_steps": 3,
+          "head_wall": 1457285,
+          "largest": "handler_response",
+          "non_sql_wall": 70584,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 4466,
+          "poll_wait": 33940,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 39128,
+          "send": 12418,
+          "sql_cpu": 2212989,
+          "sql_wall": 2216417,
+          "step_wall": 2216417,
+          "steps": 10,
+          "tail_cpu": 783180,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 756000,
+          "tail_step_wall": 757539,
+          "tail_steps": 3,
+          "tail_wall": 783178,
+          "trial": 3,
+          "usage_cpu": 20911,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 13460,
+          "usage_step_wall": 14232,
+          "usage_steps": 4,
+          "usage_wall": 20901,
+          "wall": 2287001
+        },
+        {
+          "accept_to_handler": 13240,
+          "batch": 2,
+          "before_accept": 986959,
+          "client_to_poll_return": 982673,
+          "client_total": 1949803,
+          "client_wait": 0,
+          "connect": 95181,
+          "cpu": 844310,
+          "decode_close": 49503,
+          "dispatch_cpu": 5137,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 5408,
+          "fields_cpu": 768719,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 767476,
+          "handler_bucket": "fields",
+          "handler_response": 844689,
+          "handler_wait": 0,
+          "head_cpu": 27641,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 18558,
+          "head_step_wall": 19137,
+          "head_steps": 3,
+          "head_wall": 27650,
+          "largest": "before_accept",
+          "non_sql_wall": 801326,
+          "poll_after_connect": 887492,
+          "poll_after_send": 881003,
+          "poll_start_after_request": 981241,
+          "poll_to_accept": 4286,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 55412,
+          "send": 6489,
+          "sql_cpu": 41572,
+          "sql_wall": 43363,
+          "step_wall": 43363,
+          "steps": 10,
+          "tail_cpu": 17596,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 4747,
+          "tail_step_wall": 5268,
+          "tail_steps": 3,
+          "tail_wall": 17596,
+          "trial": 49,
+          "usage_cpu": 25217,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 18267,
+          "usage_step_wall": 18958,
+          "usage_steps": 4,
+          "usage_wall": 26559,
+          "wall": 844689
+        },
+        {
+          "accept_to_handler": 387973,
+          "batch": 10,
+          "before_accept": 1555337,
+          "client_to_poll_return": 1546164,
+          "client_total": 2326637,
+          "client_wait": 1527824,
+          "connect": 1565012,
+          "cpu": 307185,
+          "decode_close": 46960,
+          "dispatch_cpu": 30846,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 31637,
+          "fields_cpu": 6318,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 6299,
+          "handler_bucket": "head",
+          "handler_response": 307995,
+          "handler_wait": 0,
+          "head_cpu": 225314,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 217082,
+          "head_step_wall": 218363,
+          "head_steps": 3,
+          "head_wall": 225353,
+          "largest": "before_accept",
+          "non_sql_wall": 66588,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 9173,
+          "poll_wait": 1511450,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 28372,
+          "send": 8863,
+          "sql_cpu": 237763,
+          "sql_wall": 241407,
+          "step_wall": 241407,
+          "steps": 10,
+          "tail_cpu": 23605,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 8292,
+          "tail_step_wall": 9073,
+          "tail_steps": 3,
+          "tail_wall": 23575,
+          "trial": 3,
+          "usage_cpu": 21102,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 12389,
+          "usage_step_wall": 13971,
+          "usage_steps": 4,
+          "usage_wall": 21131,
+          "wall": 307995
+        },
+        {
+          "accept_to_handler": 21432,
+          "batch": 11,
+          "before_accept": 42282,
+          "client_to_poll_return": 39057,
+          "client_total": 3088251,
+          "client_wait": 152125,
+          "connect": 55592,
+          "cpu": 56133,
+          "decode_close": 2945691,
+          "dispatch_cpu": 4837,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 4897,
+          "fields_cpu": 5589,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 5618,
+          "handler_bucket": "head",
+          "handler_response": 56343,
+          "handler_wait": 0,
+          "head_cpu": 22443,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 17195,
+          "head_step_wall": 17946,
+          "head_steps": 3,
+          "head_wall": 22603,
+          "largest": "decode_close",
+          "non_sql_wall": 28023,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3225,
+          "poll_wait": 13389,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 22503,
+          "send": 80378,
+          "sql_cpu": 26429,
+          "sql_wall": 28320,
+          "step_wall": 28320,
+          "steps": 10,
+          "tail_cpu": 13550,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 3916,
+          "tail_step_wall": 4416,
+          "tail_steps": 3,
+          "tail_wall": 13530,
+          "trial": 20,
+          "usage_cpu": 9714,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 5318,
+          "usage_step_wall": 5958,
+          "usage_steps": 4,
+          "usage_wall": 9695,
+          "wall": 56343
+        },
+        {
+          "accept_to_handler": 22594,
+          "batch": 11,
+          "before_accept": 28732,
+          "client_to_poll_return": 25187,
+          "client_total": 5426665,
+          "client_wait": 3026865,
+          "connect": 42122,
+          "cpu": 3061616,
+          "decode_close": 114700,
+          "dispatch_cpu": 4737,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 4777,
+          "fields_cpu": 11979,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 12057,
+          "handler_bucket": "usage",
+          "handler_response": 5157687,
+          "handler_wait": 2096055,
+          "head_cpu": 30435,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 23735,
+          "head_step_wall": 24726,
+          "head_steps": 3,
+          "head_wall": 30505,
+          "largest": "handler_response",
+          "non_sql_wall": 75111,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 3545,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 102952,
+          "send": 3421644,
+          "sql_cpu": 2983008,
+          "sql_wall": 5082576,
+          "step_wall": 5082576,
+          "steps": 10,
+          "tail_cpu": 45627,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 12437,
+          "tail_step_wall": 13440,
+          "tail_steps": 3,
+          "tail_wall": 45557,
+          "trial": 25,
+          "usage_cpu": 2968838,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 2946836,
+          "usage_step_wall": 5044410,
+          "usage_steps": 4,
+          "usage_wall": 5064791,
+          "wall": 5157687
+        },
+        {
+          "accept_to_handler": 88991,
+          "batch": 11,
+          "before_accept": 1508368,
+          "client_to_poll_return": 118355,
+          "client_total": 4358638,
+          "client_wait": 1413514,
+          "connect": 1545453,
+          "cpu": 2607563,
+          "decode_close": 76373,
+          "dispatch_cpu": 20961,
+          "dispatch_prepare_wall": 0,
+          "dispatch_prepares": 0,
+          "dispatch_sql_cpu": 0,
+          "dispatch_step_wall": 0,
+          "dispatch_steps": 0,
+          "dispatch_wall": 22103,
+          "fields_cpu": 9194,
+          "fields_prepare_wall": 0,
+          "fields_prepares": 0,
+          "fields_sql_cpu": 0,
+          "fields_step_wall": 0,
+          "fields_steps": 0,
+          "fields_wall": 9214,
+          "handler_bucket": "head",
+          "handler_response": 2608763,
+          "handler_wait": 0,
+          "head_cpu": 2507755,
+          "head_prepare_wall": 0,
+          "head_prepares": 0,
+          "head_sql_cpu": 2481356,
+          "head_step_wall": 2483718,
+          "head_steps": 3,
+          "head_wall": 2507754,
+          "largest": "handler_response",
+          "non_sql_wall": 93049,
+          "poll_after_connect": 0,
+          "poll_after_send": 0,
+          "poll_start_after_request": 0,
+          "poll_to_accept": 1390013,
+          "poll_wait": 0,
+          "prepare_wall": 0,
+          "prepares": 0,
+          "ready_to_receive": 76143,
+          "send": 24115,
+          "sql_cpu": 2512152,
+          "sql_wall": 2515714,
+          "step_wall": 2515714,
+          "steps": 10,
+          "tail_cpu": 36214,
+          "tail_prepare_wall": 0,
+          "tail_prepares": 0,
+          "tail_sql_cpu": 11367,
+          "tail_step_wall": 11927,
+          "tail_steps": 3,
+          "tail_wall": 36223,
+          "trial": 26,
+          "usage_cpu": 33439,
+          "usage_prepare_wall": 0,
+          "usage_prepares": 0,
+          "usage_sql_cpu": 19429,
+          "usage_step_wall": 20069,
+          "usage_steps": 4,
+          "usage_wall": 33469,
+          "wall": 2608763
+        }
+      ]
+    }
+  },
+  "repeat": {
+    "control": {
+      "release": [],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 409666,
+          "median": 24586.0,
+          "p95": 74943
+        },
+        "before_accept": {
+          "maximum": 421316,
+          "median": 84683.5,
+          "p95": 104613
+        },
+        "client_to_poll_return": {
+          "maximum": 409784,
+          "median": 74076.5,
+          "p95": 93357
+        },
+        "client_total": {
+          "maximum": 726779,
+          "median": 322393.0,
+          "p95": 420106
+        },
+        "client_wait": {
+          "maximum": 352838,
+          "median": 0.0,
+          "p95": 140551
+        },
+        "connect": {
+          "maximum": 181470,
+          "median": 72470.5,
+          "p95": 101059
+        },
+        "cpu": {
+          "maximum": 175527,
+          "median": 91631.0,
+          "p95": 131666
+        },
+        "decode_close": {
+          "maximum": 131275,
+          "median": 61014.0,
+          "p95": 80801
+        },
+        "dispatch_cpu": {
+          "maximum": 28723,
+          "median": 6242.0,
+          "p95": 7464
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 371715,
+          "median": 6452.0,
+          "p95": 7754
+        },
+        "fields_cpu": {
+          "maximum": 35726,
+          "median": 7033.0,
+          "p95": 10420
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 61536,
+          "median": 7094.0,
+          "p95": 10530
+        },
+        "handler_response": {
+          "maximum": 446304,
+          "median": 92142.5,
+          "p95": 136826
+        },
+        "handler_wait": {
+          "maximum": 257080,
+          "median": 0.0,
+          "p95": 6222
+        },
+        "head_cpu": {
+          "maximum": 114363,
+          "median": 33803.0,
+          "p95": 70291
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 104535,
+          "median": 23419.0,
+          "p95": 60774
+        },
+        "head_step_wall": {
+          "maximum": 130756,
+          "median": 26269.0,
+          "p95": 63959
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 138930,
+          "median": 33953.5,
+          "p95": 70601
+        },
+        "non_sql_wall": {
+          "maximum": 403977,
+          "median": 39514.5,
+          "p95": 57920
+        },
+        "poll_after_connect": {
+          "maximum": 323944,
+          "median": 1675.0,
+          "p95": 2794
+        },
+        "poll_after_send": {
+          "maximum": 290040,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_start_after_request": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 42329,
+          "median": 10529.0,
+          "p95": 11331
+        },
+        "poll_wait": {
+          "maximum": 329442,
+          "median": 0.0,
+          "p95": 6062
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 98635,
+          "median": 48465.5,
+          "p95": 65240
+        },
+        "send": {
+          "maximum": 253184,
+          "median": 37550.0,
+          "p95": 152545
+        },
+        "sql_cpu": {
+          "maximum": 126345,
+          "median": 44692.5,
+          "p95": 82605
+        },
+        "sql_wall": {
+          "maximum": 350567,
+          "median": 52284.5,
+          "p95": 93635
+        },
+        "step_wall": {
+          "maximum": 350567,
+          "median": 52284.5,
+          "p95": 93635
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 74989,
+          "median": 23494.0,
+          "p95": 30797
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 40264,
+          "median": 9898.0,
+          "p95": 12453
+        },
+        "tail_step_wall": {
+          "maximum": 300312,
+          "median": 11911.0,
+          "p95": 17602
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 332021,
+          "median": 23464.0,
+          "p95": 47889
+        },
+        "usage_cpu": {
+          "maximum": 62868,
+          "median": 19487.0,
+          "p95": 31739
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 43460,
+          "median": 11251.0,
+          "p95": 17524
+        },
+        "usage_step_wall": {
+          "maximum": 83386,
+          "median": 13927.0,
+          "p95": 23734
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 328574,
+          "median": 19476.0,
+          "p95": 32009
+        },
+        "wall": {
+          "maximum": 446304,
+          "median": 92142.5,
+          "p95": 136826
+        }
+      },
+      "traced": []
+    },
+    "direct": {
+      "release": [],
+      "stats": {
+        "accept_to_handler": {
+          "maximum": 318476,
+          "median": 11983.0,
+          "p95": 59542
+        },
+        "before_accept": {
+          "maximum": 187342,
+          "median": 77022.0,
+          "p95": 92806
+        },
+        "client_to_poll_return": {
+          "maximum": 177073,
+          "median": 62294.0,
+          "p95": 75994
+        },
+        "client_total": {
+          "maximum": 623426,
+          "median": 290748.5,
+          "p95": 390601
+        },
+        "client_wait": {
+          "maximum": 286615,
+          "median": 0.0,
+          "p95": 109244
+        },
+        "connect": {
+          "maximum": 350786,
+          "median": 59752.0,
+          "p95": 84898
+        },
+        "cpu": {
+          "maximum": 168474,
+          "median": 84217.0,
+          "p95": 129522
+        },
+        "decode_close": {
+          "maximum": 146323,
+          "median": 60122.0,
+          "p95": 76132
+        },
+        "dispatch_cpu": {
+          "maximum": 29626,
+          "median": 5920.0,
+          "p95": 7243
+        },
+        "dispatch_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "dispatch_wall": {
+          "maximum": 297767,
+          "median": 6131.0,
+          "p95": 7635
+        },
+        "fields_cpu": {
+          "maximum": 37950,
+          "median": 6723.0,
+          "p95": 9027
+        },
+        "fields_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_sql_cpu": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_step_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_steps": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "fields_wall": {
+          "maximum": 79228,
+          "median": 6773.0,
+          "p95": 9066
+        },
+        "handler_response": {
+          "maximum": 398234,
+          "median": 90634.0,
+          "p95": 133219
+        },
+        "handler_wait": {
+          "maximum": 290642,
+          "median": 6356.5,
+          "p95": 8215
+        },
+        "head_cpu": {
+          "maximum": 105757,
+          "median": 26835.0,
+          "p95": 70461
+        },
+        "head_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "head_sql_cpu": {
+          "maximum": 95617,
+          "median": 18635.0,
+          "p95": 60924
+        },
+        "head_step_wall": {
+          "maximum": 98214,
+          "median": 20734.0,
+          "p95": 64211
+        },
+        "head_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "head_wall": {
+          "maximum": 340937,
+          "median": 26980.5,
+          "p95": 70943
+        },
+        "non_sql_wall": {
+          "maximum": 355174,
+          "median": 35406.0,
+          "p95": 53492
+        },
+        "poll_after_connect": {
+          "maximum": 95160,
+          "median": 2593.5,
+          "p95": 3535
+        },
+        "poll_after_send": {
+          "maximum": 77457,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_start_after_request": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "poll_to_accept": {
+          "maximum": 84859,
+          "median": 13796.0,
+          "p95": 19737
+        },
+        "poll_wait": {
+          "maximum": 109336,
+          "median": 0.0,
+          "p95": 4699
+        },
+        "prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "ready_to_receive": {
+          "maximum": 80931,
+          "median": 46444.5,
+          "p95": 58461
+        },
+        "send": {
+          "maximum": 232686,
+          "median": 21490.0,
+          "p95": 103203
+        },
+        "sql_cpu": {
+          "maximum": 117537,
+          "median": 41557.0,
+          "p95": 82323
+        },
+        "sql_wall": {
+          "maximum": 339445,
+          "median": 54988.0,
+          "p95": 91401
+        },
+        "step_wall": {
+          "maximum": 339445,
+          "median": 54988.0,
+          "p95": 91401
+        },
+        "steps": {
+          "maximum": 10,
+          "median": 10.0,
+          "p95": 10
+        },
+        "tail_cpu": {
+          "maximum": 59050,
+          "median": 25497.5,
+          "p95": 27431
+        },
+        "tail_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "tail_sql_cpu": {
+          "maximum": 38223,
+          "median": 10059.0,
+          "p95": 13365
+        },
+        "tail_step_wall": {
+          "maximum": 306513,
+          "median": 14016.0,
+          "p95": 22493
+        },
+        "tail_steps": {
+          "maximum": 3,
+          "median": 3.0,
+          "p95": 3
+        },
+        "tail_wall": {
+          "maximum": 319017,
+          "median": 31634.0,
+          "p95": 35776
+        },
+        "usage_cpu": {
+          "maximum": 56916,
+          "median": 19005.0,
+          "p95": 24195
+        },
+        "usage_prepare_wall": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_prepares": {
+          "maximum": 0,
+          "median": 0.0,
+          "p95": 0
+        },
+        "usage_sql_cpu": {
+          "maximum": 44063,
+          "median": 10940.0,
+          "p95": 14126
+        },
+        "usage_step_wall": {
+          "maximum": 56656,
+          "median": 13605.0,
+          "p95": 23533
+        },
+        "usage_steps": {
+          "maximum": 4,
+          "median": 4.0,
+          "p95": 4
+        },
+        "usage_wall": {
+          "maximum": 279533,
+          "median": 18995.0,
+          "p95": 29706
+        },
+        "wall": {
+          "maximum": 398234,
+          "median": 90634.0,
+          "p95": 133219
+        }
+      },
+      "traced": []
+    }
+  }
+}
