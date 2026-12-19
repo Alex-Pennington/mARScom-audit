@@ -59,14 +59,14 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
             front=role=='foreground'
             if name=='idle':
                 if front:
-                    return ['taskset','-c','0,1',sys.executable,'-B',__file__]
+                    return ['taskset','-c','0,1' if foreground_cpu is None else str(foreground_cpu),sys.executable,'-B',__file__]
                 flags=['--background','0,1','--batch' if batch_idle else '--idle']
                 command=[sys.executable,apps/'packaging/cpu-plan.py','--foreground','0,1',*flags,role]
             else:
@@ -105,7 +105,7 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                 result['slice_ns']=100000
             after=read_stats()
             if diagnose is not None:
-                result['probe']=diagnose(cmd('foreground')[:-1],paths,name)
+                result['probe']=diagnose(foreground[:-1],paths,name)
             if any(p.poll() is not None for p in jobs):
                 raise RuntimeError('writer died')
             events=[]
