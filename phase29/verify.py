@@ -60,10 +60,12 @@ def summary(items):
                 wal_half=sum(a['attempt_wal']>=a['total']/2 for a in tails))
 
 
-def report(e):
+def report(e,preprocess=None,layouts=None):
     events=[]
     details={}
     def transform(host,rows):
+        if preprocess is not None:
+            rows=preprocess(host,rows)
         clean=[]
         details[host]={}
         for b in rows:
@@ -82,14 +84,14 @@ def report(e):
             clean.append(dict(b,samples=samples))
         return clean
 
-    data,groups,cases,release=analyze(e,transform)
+    data,groups,cases,release=analyze(e,transform,layouts)
     for host,policies in details.items():
         for policy,d in policies.items():
             data[host][policy]['legs']={k:summary(v) for k,v in d.items()}
     matched={}
     for name in paths:
         target=[r for r in events if r['mode']=='ACP127-O' and r['leg']==name]
-        require(len(target)==900,'priority coverage')
+        require(len(target)==(len(layouts)*50 if layouts else 900),'priority coverage')
         pairs=[]
         for i in range(0,len(target),25):
             batch=target[i:i+25]

@@ -1,0 +1,11 @@
+host,policy,batch,trial,exceeded,enqueue,inbox,frame_ack
+local,idle,1,5,frame_ack,3.038026,12.119297,31.243718
+local,idle,1,15,enqueue,9.420581,15.892298,18.009415
+local,shared,2,11,inbox+frame_ack,5.141972,30.509462,40.651027
+local,shared,4,2,inbox+frame_ack,2.645097,27.118919,28.842078
+local,shared,4,6,enqueue+inbox+frame_ack,24.965337,31.084201,40.603043
+local,batch,5,16,enqueue,10.447093,15.071311,17.038986
+local,shared,5,19,inbox+frame_ack,5.412916,24.516312,35.891204
+local,shared,5,22,inbox+frame_ack,5.407969,21.052081,82.479226
+local,split,6,1,inbox,1.210783,25.815081,27.565753
+hosted,idle,1,4,enqueue,9.506837,20.689392,23.332584

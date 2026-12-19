@@ -1,0 +1,2390 @@
+{
+  "hosted": {
+    "batch": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 3.949725,
+          "commit_p95": 2.046386,
+          "commits_5ms": 0,
+          "wal_p95": 1.968877
+        },
+        "frame_ack": {
+          "commit_max": 4.851879,
+          "commit_p95": 1.892987,
+          "commits_5ms": 0,
+          "wal_p95": 1.861301
+        },
+        "gates": {
+          "enqueue": [
+            2.351336,
+            3.747132,
+            3.336382,
+            3.277476,
+            2.446438,
+            2.680842
+          ],
+          "frame_ack": [
+            13.795319,
+            14.347274,
+            15.282935,
+            12.15493,
+            12.251788,
+            12.949844
+          ],
+          "inbox": [
+            9.032767,
+            10.358384,
+            11.61985,
+            9.055003,
+            9.10582,
+            9.257328
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.875234,
+          "commit_p95": 1.821959,
+          "commits_5ms": 0,
+          "wal_p95": 1.7899
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.061768,
+            "chunks": 6,
+            "dispatch_wait": 0.550837,
+            "finish": 0.043384,
+            "modem": 0.820033,
+            "notify": 0.041628,
+            "port": 0.015367,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.815619,
+            "receive_wait": 0.0,
+            "scheduler_wait": 1.625275,
+            "select": 0.821089,
+            "submit": 0.016087,
+            "total": 2.350925,
+            "wait": 1.918661,
+            "wake": 1.677972
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "callbacks": 2,
+            "finish": 1,
+            "modem": 2,
+            "select": 8,
+            "wake": 17
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 28,
+          "upper_wal_half": 0,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.036921,
+            "chunks": 6,
+            "dispatch_wait": 2.973914,
+            "finish": 0.03419,
+            "largest": "select",
+            "modem": 0.446105,
+            "notify": 0.033347,
+            "port": 0.015581,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.440775,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.075944,
+            "select": 5.164775,
+            "submit": 0.016381,
+            "total": 5.827524,
+            "wait": 3.490633,
+            "wake": 0.080224
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 1.801969,
+            "attempt_wait": 1.644246,
+            "attempt_wal": 1.771098,
+            "attempt_wal_wait": 1.643971,
+            "callbacks": 0.135506,
+            "chunks": 35,
+            "dispatch_wait": 1.646004,
+            "finish": 0.0123,
+            "modem": 0.970891,
+            "notify": 0.017632,
+            "port": 0.015084,
+            "port_wait": 0.0,
+            "prepare": 0.058155,
+            "prior_locks": 0.0,
+            "queue_wait": 0.96581,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.979887,
+            "select": 0.225376,
+            "submit": 0.007195,
+            "total": 4.111957,
+            "wait": 3.471585,
+            "wake": 0.984298
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 27,
+            "notify": 1,
+            "select": 1,
+            "wake": 1
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 29,
+          "upper_wal_half": 2,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 3.22362,
+            "attempt_wait": 2.624584,
+            "attempt_wal": 1.734011,
+            "attempt_wal_wait": 1.597032,
+            "callbacks": 0.119785,
+            "chunks": 35,
+            "dispatch_wait": 2.624584,
+            "finish": 0.010236,
+            "largest": "attempt",
+            "modem": 0.573898,
+            "notify": 0.013606,
+            "port": 0.007841,
+            "port_wait": 0.0,
+            "prepare": 0.048533,
+            "prior_locks": 0.0,
+            "queue_wait": 0.569593,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.964784,
+            "select": 0.197058,
+            "submit": 0.006169,
+            "total": 5.172414,
+            "wait": 4.158961,
+            "wake": 0.971668
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.3564935,
+          "passed": 6,
+          "values": [
+            3.428801,
+            3.252594,
+            3.284186,
+            3.452129,
+            3.435535,
+            3.256908
+          ],
+          "worst": 3.452129
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 12.9405905,
+          "passed": 6,
+          "values": [
+            13.529055,
+            19.019532,
+            13.026808,
+            12.854373,
+            12.808568,
+            11.989413
+          ],
+          "worst": 19.019532
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.7631605,
+          "passed": 6,
+          "values": [
+            11.58469,
+            10.99246,
+            8.548608,
+            10.000867,
+            9.525454,
+            8.700406
+          ],
+          "worst": 11.58469
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.17104175,
+          "passed": 6,
+          "values": [
+            0.167707,
+            0.1764295,
+            0.169728,
+            0.17289100000000002,
+            0.1723555,
+            0.16338249999999999
+          ],
+          "worst": 0.1764295
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.315782,
+          "passed": 6,
+          "values": [
+            0.27927,
+            1.91402,
+            0.314362,
+            0.317202,
+            0.319303,
+            0.298058
+          ],
+          "worst": 1.91402
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 4.096642,
+          "commit_p95": 2.111038,
+          "commits_5ms": 0,
+          "wal_p95": 2.062494
+        },
+        "frame_ack": {
+          "commit_max": 3.890017,
+          "commit_p95": 1.901662,
+          "commits_5ms": 0,
+          "wal_p95": 1.87139
+        },
+        "gates": {
+          "enqueue": [
+            2.50093,
+            2.498568,
+            4.155915,
+            3.540223,
+            3.503362,
+            3.072092
+          ],
+          "frame_ack": [
+            16.313076,
+            13.471075,
+            15.090487,
+            15.930724,
+            16.422936,
+            15.913456
+          ],
+          "inbox": [
+            9.258099,
+            10.739969,
+            10.951743,
+            9.650637,
+            9.987609,
+            10.919148
+          ]
+        },
+        "inbox": {
+          "commit_max": 3.707677,
+          "commit_p95": 1.902789,
+          "commits_5ms": 0,
+          "wal_p95": 1.864467
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.058091,
+            "chunks": 6,
+            "dispatch_wait": 1.046743,
+            "finish": 0.046247,
+            "modem": 0.940819,
+            "notify": 0.042547,
+            "port": 0.016874,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.9373,
+            "receive_wait": 0.0,
+            "scheduler_wait": 1.716192,
+            "select": 1.193956,
+            "submit": 0.015516,
+            "total": 3.062017,
+            "wait": 2.748812,
+            "wake": 1.829527
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "callbacks": 1,
+            "modem": 2,
+            "select": 10,
+            "wake": 17
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 30,
+          "upper_wal_half": 0,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.042578,
+            "chunks": 6,
+            "dispatch_wait": 0.0,
+            "finish": 0.027386,
+            "largest": "wake",
+            "modem": 0.535263,
+            "notify": 0.035363,
+            "port": 0.013092,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.530789,
+            "receive_wait": 0.0,
+            "scheduler_wait": 4.934418,
+            "select": 0.155537,
+            "submit": 0.012777,
+            "total": 5.761828,
+            "wait": 5.465207,
+            "wake": 4.939832
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 1.809475,
+            "attempt_wait": 1.658458,
+            "attempt_wal": 1.779589,
+            "attempt_wal_wait": 1.658178,
+            "callbacks": 0.134276,
+            "chunks": 35,
+            "dispatch_wait": 1.671137,
+            "finish": 0.012107,
+            "modem": 0.974086,
+            "notify": 0.020846,
+            "port": 0.014756,
+            "port_wait": 0.0,
+            "prepare": 0.057847,
+            "prior_locks": 0.0,
+            "queue_wait": 0.968816,
+            "receive_wait": 0.0,
+            "scheduler_wait": 1.121413,
+            "select": 0.251624,
+            "submit": 0.006409,
+            "total": 4.160906,
+            "wait": 3.566869,
+            "wake": 1.151244
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 21,
+            "modem": 1,
+            "wake": 8
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 30,
+          "upper_wal_half": 11,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 4.833161,
+            "attempt_wait": 3.616664,
+            "attempt_wal": 1.800401,
+            "attempt_wal_wait": 1.671415,
+            "callbacks": 0.124045,
+            "chunks": 35,
+            "dispatch_wait": 5.336487,
+            "finish": 0.009813,
+            "largest": "attempt",
+            "modem": 0.197766,
+            "notify": 0.016697,
+            "port": 0.014689,
+            "port_wait": 0.0,
+            "prepare": 0.059831,
+            "prior_locks": 0.0,
+            "queue_wait": 0.19301,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.00182,
+            "select": 2.036443,
+            "submit": 0.006232,
+            "total": 7.333456,
+            "wait": 5.531317,
+            "wake": 0.034779
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.9845125,
+          "passed": 6,
+          "values": [
+            4.509846,
+            3.020699,
+            3.982173,
+            2.020936,
+            4.299348,
+            3.986852
+          ],
+          "worst": 4.509846
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 15.549562,
+          "passed": 6,
+          "values": [
+            24.382517,
+            14.964452,
+            14.826534,
+            15.500652,
+            16.980732,
+            15.598472
+          ],
+          "worst": 24.382517
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 10.991827,
+          "passed": 6,
+          "values": [
+            15.107961,
+            10.532114,
+            11.080166,
+            9.484357,
+            10.992997,
+            10.990657
+          ],
+          "worst": 15.107961
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.18920074999999997,
+          "passed": 6,
+          "values": [
+            0.18846,
+            0.192616,
+            0.1907605,
+            0.1782115,
+            0.18994149999999999,
+            0.188322
+          ],
+          "worst": 0.192616
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.9992515000000002,
+          "passed": 0,
+          "values": [
+            2.010002,
+            1.980118,
+            2.019012,
+            1.997667,
+            2.000836,
+            1.981254
+          ],
+          "worst": 2.019012
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 3.468048,
+          "commit_p95": 2.069396,
+          "commits_5ms": 0,
+          "wal_p95": 1.986945
+        },
+        "frame_ack": {
+          "commit_max": 4.427527,
+          "commit_p95": 1.890447,
+          "commits_5ms": 0,
+          "wal_p95": 1.860199
+        },
+        "gates": {
+          "enqueue": [
+            2.662675,
+            3.132985,
+            3.132223,
+            3.548969,
+            2.477528,
+            2.646494
+          ],
+          "frame_ack": [
+            14.894678,
+            11.929862,
+            14.871115,
+            14.244092,
+            13.095055,
+            14.561576
+          ],
+          "inbox": [
+            9.962104,
+            9.216708,
+            10.632628,
+            9.446206,
+            8.910976,
+            11.111664
+          ]
+        },
+        "inbox": {
+          "commit_max": 4.151893,
+          "commit_p95": 1.804574,
+          "commits_5ms": 0,
+          "wal_p95": 1.763282
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.054661,
+            "chunks": 6,
+            "dispatch_wait": 0.252934,
+            "finish": 0.041058,
+            "modem": 0.783968,
+            "notify": 0.041847,
+            "port": 0.016016,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.779151,
+            "receive_wait": 0.0,
+            "scheduler_wait": 1.117321,
+            "select": 0.606281,
+            "submit": 0.015369,
+            "total": 2.155282,
+            "wait": 1.756213,
+            "wake": 1.4486
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "callbacks": 2,
+            "modem": 3,
+            "port": 1,
+            "select": 16,
+            "wake": 8
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 24,
+          "upper_wal_half": 0,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.045502,
+            "chunks": 6,
+            "dispatch_wait": 0.0,
+            "finish": 0.039033,
+            "largest": "wake",
+            "modem": 0.760677,
+            "notify": 0.035234,
+            "port": 0.01611,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.754649,
+            "receive_wait": 0.0,
+            "scheduler_wait": 5.945558,
+            "select": 0.185824,
+            "submit": 0.01355,
+            "total": 7.052372,
+            "wait": 6.700207,
+            "wake": 5.956442
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 1.809328,
+            "attempt_wait": 1.663792,
+            "attempt_wal": 1.778679,
+            "attempt_wal_wait": 1.661295,
+            "callbacks": 0.133587,
+            "chunks": 35,
+            "dispatch_wait": 1.676433,
+            "finish": 0.012356,
+            "modem": 0.971605,
+            "notify": 0.016361,
+            "port": 0.014662,
+            "port_wait": 0.0,
+            "prepare": 0.056678,
+            "prior_locks": 0.0,
+            "queue_wait": 0.966325,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.969695,
+            "select": 0.264567,
+            "submit": 0.006409,
+            "total": 4.116888,
+            "wait": 3.536263,
+            "wake": 0.976558
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 27,
+            "select": 2,
+            "wake": 1
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 30,
+          "upper_wal_half": 7,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 1.753897,
+            "attempt_wait": 1.572277,
+            "attempt_wal": 1.721141,
+            "attempt_wal_wait": 1.572277,
+            "callbacks": 0.123816,
+            "chunks": 35,
+            "dispatch_wait": 3.491794,
+            "finish": 0.008924,
+            "largest": "select",
+            "modem": 0.972237,
+            "notify": 0.013273,
+            "port": 0.016873,
+            "port_wait": 0.0,
+            "prepare": 0.058769,
+            "prior_locks": 0.0,
+            "queue_wait": 0.967147,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.02804,
+            "select": 4.135588,
+            "submit": 0.005757,
+            "total": 7.121503,
+            "wait": 4.486981,
+            "wake": 0.032369
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.947659,
+          "passed": 6,
+          "values": [
+            3.960844,
+            2.813087,
+            4.080377,
+            3.934474,
+            3.989543,
+            3.827122
+          ],
+          "worst": 4.080377
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 14.1875175,
+          "passed": 6,
+          "values": [
+            14.987858,
+            13.863897,
+            14.426632,
+            15.147083,
+            13.948403,
+            13.837926
+          ],
+          "worst": 15.147083
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 10.8744245,
+          "passed": 6,
+          "values": [
+            9.5111,
+            9.393814,
+            10.211705,
+            11.698114,
+            11.985974,
+            11.537144
+          ],
+          "worst": 11.985974
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.17293125,
+          "passed": 6,
+          "values": [
+            0.173483,
+            0.16678900000000002,
+            0.175027,
+            0.17237950000000002,
+            0.174246,
+            0.17038599999999998
+          ],
+          "worst": 0.175027
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 1.7066525000000001,
+          "passed": 5,
+          "values": [
+            1.911583,
+            0.331453,
+            1.045989,
+            1.553855,
+            1.967637,
+            1.85945
+          ],
+          "worst": 1.967637
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 0.780918,
+          "commit_p95": 0.222573,
+          "commits_5ms": 0,
+          "wal_p95": 0.166582
+        },
+        "frame_ack": {
+          "commit_max": 1.121941,
+          "commit_p95": 0.807877,
+          "commits_5ms": 0,
+          "wal_p95": 0.772039
+        },
+        "gates": {
+          "enqueue": [
+            0.897807,
+            0.984327,
+            0.98182,
+            0.881285,
+            1.04278,
+            0.821186
+          ],
+          "frame_ack": [
+            6.302171,
+            6.461683,
+            5.00623,
+            4.423886,
+            4.302442,
+            4.717884
+          ],
+          "inbox": [
+            3.287804,
+            3.231045,
+            3.568031,
+            3.409123,
+            3.299098,
+            3.474081
+          ]
+        },
+        "inbox": {
+          "commit_max": 0.726343,
+          "commit_p95": 0.197721,
+          "commits_5ms": 0,
+          "wal_p95": 0.153014
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.075454,
+            "chunks": 6,
+            "dispatch_wait": 0.459286,
+            "finish": 0.194336,
+            "modem": 0.137437,
+            "notify": 0.057745,
+            "port": 0.014979,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.134465,
+            "receive_wait": 0.008126,
+            "scheduler_wait": 0.145021,
+            "select": 0.800354,
+            "submit": 0.019419,
+            "total": 1.21298,
+            "wait": 0.680858,
+            "wake": 0.193039
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "finish": 4,
+            "modem": 2,
+            "select": 19,
+            "submit": 3,
+            "wake": 2
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 27,
+          "upper_wal_half": 0,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.049516,
+            "chunks": 6,
+            "dispatch_wait": 0.796341,
+            "finish": 0.046333,
+            "largest": "select",
+            "modem": 0.736035,
+            "notify": 0.043822,
+            "port": 0.013356,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.729674,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.030887,
+            "select": 1.031917,
+            "submit": 0.018608,
+            "total": 2.050403,
+            "wait": 1.556902,
+            "wake": 0.110816
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.302929,
+            "attempt_wait": 0.042404,
+            "attempt_wal": 0.272168,
+            "attempt_wal_wait": 0.040835,
+            "callbacks": 0.20087,
+            "chunks": 35,
+            "dispatch_wait": 0.06588,
+            "finish": 0.014764,
+            "modem": 0.012531,
+            "notify": 0.021527,
+            "port": 0.014086,
+            "port_wait": 0.0,
+            "prepare": 0.086095,
+            "prior_locks": 0.0,
+            "queue_wait": 0.00823,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.037841,
+            "select": 0.310405,
+            "submit": 0.008027,
+            "total": 0.924397,
+            "wait": 0.130097,
+            "wake": 0.042702
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 16,
+            "prepare": 1,
+            "select": 12,
+            "wake": 1
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 2,
+          "upper_wal_half": 1,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 2.041629,
+            "attempt_wait": 1.849459,
+            "attempt_wal": 1.98706,
+            "attempt_wal_wait": 1.849459,
+            "callbacks": 0.18719,
+            "chunks": 35,
+            "dispatch_wait": 1.880816,
+            "finish": 0.01703,
+            "largest": "attempt",
+            "modem": 0.046315,
+            "notify": 0.020588,
+            "port": 0.00556,
+            "port_wait": 0.0,
+            "prepare": 0.074491,
+            "prior_locks": 0.0,
+            "queue_wait": 0.042533,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.0,
+            "select": 0.372959,
+            "submit": 0.008632,
+            "total": 2.787253,
+            "wait": 1.923349,
+            "wake": 0.012859
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 0.832278,
+          "passed": 6,
+          "values": [
+            0.736243,
+            0.796453,
+            0.935058,
+            0.868103,
+            0.911696,
+            0.763107
+          ],
+          "worst": 0.935058
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 4.2306805,
+          "passed": 6,
+          "values": [
+            3.908672,
+            4.366018,
+            4.15625,
+            4.305111,
+            6.183225,
+            3.927826
+          ],
+          "worst": 6.183225
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 3.071199,
+          "passed": 6,
+          "values": [
+            2.964881,
+            3.071687,
+            3.047101,
+            3.25371,
+            3.070711,
+            3.075224
+          ],
+          "worst": 3.25371
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.130963,
+          "passed": 6,
+          "values": [
+            0.13488899999999998,
+            0.1262185,
+            0.1305075,
+            0.1458465,
+            0.128885,
+            0.1314185
+          ],
+          "worst": 0.1458465
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.2430845,
+          "passed": 6,
+          "values": [
+            0.23386,
+            0.239213,
+            0.251385,
+            0.26436,
+            0.237555,
+            0.246956
+          ],
+          "worst": 0.26436
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "local": {
+    "batch": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 7.462231,
+          "commit_p95": 3.01993,
+          "commits_5ms": 10,
+          "wal_p95": 2.965769
+        },
+        "frame_ack": {
+          "commit_max": 21.407352,
+          "commit_p95": 2.245401,
+          "commits_5ms": 4,
+          "wal_p95": 2.185583
+        },
+        "gates": {
+          "enqueue": [
+            4.00766,
+            2.424717,
+            8.008983,
+            5.794169,
+            2.220281,
+            4.799458
+          ],
+          "frame_ack": [
+            18.09977,
+            15.52254,
+            15.377398,
+            19.544001,
+            12.337454,
+            16.422266
+          ],
+          "inbox": [
+            14.255403,
+            10.840088,
+            13.314987,
+            13.170898,
+            7.787889,
+            12.598127
+          ]
+        },
+        "inbox": {
+          "commit_max": 12.55175,
+          "commit_p95": 1.647934,
+          "commits_5ms": 3,
+          "wal_p95": 1.521884
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {},
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.196127,
+            "chunks": 6,
+            "dispatch_wait": 0.097826,
+            "finish": 0.153133,
+            "modem": 0.971873,
+            "notify": 0.087168,
+            "port": 0.051447,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 1.097806,
+            "receive_wait": 0.022734,
+            "scheduler_wait": 1.89027,
+            "select": 0.883713,
+            "submit": 0.044285,
+            "total": 3.579056,
+            "wait": 2.231025,
+            "wake": 2.140586
+          },
+          "tails": 0,
+          "upper_count": 30,
+          "upper_leaders": {
+            "finish": 1,
+            "modem": 3,
+            "port": 1,
+            "select": 5,
+            "wake": 20
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 15,
+          "upper_wal_half": 0,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.095785,
+            "chunks": 6,
+            "dispatch_wait": 0.0,
+            "finish": 0.051388,
+            "largest": "wake",
+            "modem": 2.475248,
+            "notify": 0.046209,
+            "port": 0.045308,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 2.470179,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.953122,
+            "select": 0.17924,
+            "submit": 0.016785,
+            "total": 8.916564,
+            "wait": 3.423301,
+            "wake": 6.006601
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {
+            "port": 1,
+            "prepare": 1,
+            "wake": 1
+          },
+          "p95": {
+            "attempt": 2.738964,
+            "attempt_wait": 0.372502,
+            "attempt_wal": 2.660828,
+            "attempt_wal_wait": 0.372502,
+            "callbacks": 0.386956,
+            "chunks": 35,
+            "dispatch_wait": 0.699968,
+            "finish": 0.021602,
+            "modem": 0.090222,
+            "notify": 0.041603,
+            "port": 0.021573,
+            "port_wait": 0.0,
+            "prepare": 0.145611,
+            "prior_locks": 0.0,
+            "queue_wait": 0.01334,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.451259,
+            "select": 0.753566,
+            "submit": 0.015754,
+            "total": 5.659368,
+            "wait": 1.441196,
+            "wake": 2.185779
+          },
+          "tails": 3,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 11,
+            "port": 1,
+            "prepare": 1,
+            "select": 2,
+            "wake": 15
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 8,
+          "upper_wal_half": 7,
+          "wait_half": 1,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 6.346067,
+            "attempt_wait": 0.112777,
+            "attempt_wal": 6.033079,
+            "attempt_wal_wait": 0.112777,
+            "callbacks": 0.587451,
+            "chunks": 35,
+            "dispatch_wait": 9.230852,
+            "finish": 0.026109,
+            "largest": "prepare",
+            "modem": 0.090222,
+            "notify": 1.25611,
+            "port": 0.009354,
+            "port_wait": 0.0,
+            "prepare": 17.276565,
+            "prior_locks": 0.0,
+            "queue_wait": 0.0,
+            "receive_wait": 0.038327,
+            "scheduler_wait": 0.233086,
+            "select": 0.511349,
+            "submit": 0.060308,
+            "total": 26.408114,
+            "wait": 9.502265,
+            "wake": 0.244579
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 3.3869525,
+          "passed": 6,
+          "values": [
+            3.240455,
+            6.712705,
+            3.53345,
+            3.918337,
+            2.912919,
+            1.823619
+          ],
+          "worst": 6.712705
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 13.332024,
+          "passed": 6,
+          "values": [
+            11.574564,
+            18.014123,
+            13.960516,
+            12.703532,
+            15.265306,
+            12.015247
+          ],
+          "worst": 18.014123
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.596717,
+          "passed": 6,
+          "values": [
+            7.203969,
+            11.862225,
+            10.271408,
+            11.833749,
+            7.422369,
+            8.922026
+          ],
+          "worst": 11.862225
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.25388350000000004,
+          "passed": 6,
+          "values": [
+            0.246639,
+            0.271996,
+            0.2969,
+            0.20276149999999998,
+            0.261128,
+            0.234686
+          ],
+          "worst": 0.2969
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.5723849999999999,
+          "passed": 6,
+          "values": [
+            0.497444,
+            0.749546,
+            0.85312,
+            0.624984,
+            0.380467,
+            0.519786
+          ],
+          "worst": 0.85312
+        }
+      },
+      "throttles": 0
+    },
+    "idle": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 6.224208,
+          "commit_p95": 1.434953,
+          "commits_5ms": 1,
+          "wal_p95": 1.157991
+        },
+        "frame_ack": {
+          "commit_max": 10.183724,
+          "commit_p95": 1.782763,
+          "commits_5ms": 2,
+          "wal_p95": 1.704164
+        },
+        "gates": {
+          "enqueue": [
+            3.233716,
+            2.785931,
+            1.793045,
+            5.463968,
+            3.179702,
+            4.989656
+          ],
+          "frame_ack": [
+            10.886196,
+            11.316899,
+            13.351839,
+            11.268697,
+            11.427972,
+            13.589421
+          ],
+          "inbox": [
+            6.213026,
+            8.004061,
+            8.320866,
+            8.597831,
+            8.954832,
+            11.527046
+          ]
+        },
+        "inbox": {
+          "commit_max": 4.714727,
+          "commit_p95": 0.897725,
+          "commits_5ms": 0,
+          "wal_p95": 0.794012
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {
+            "port": 1,
+            "wake": 1
+          },
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.265893,
+            "chunks": 6,
+            "dispatch_wait": 0.321676,
+            "finish": 0.150002,
+            "modem": 0.436424,
+            "notify": 0.081971,
+            "port": 0.04725,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.417669,
+            "receive_wait": 0.032909,
+            "scheduler_wait": 1.837502,
+            "select": 0.882823,
+            "submit": 0.049223,
+            "total": 2.987908,
+            "wait": 2.211657,
+            "wake": 1.902157
+          },
+          "tails": 2,
+          "upper_count": 30,
+          "upper_leaders": {
+            "modem": 5,
+            "notify": 1,
+            "port": 1,
+            "select": 1,
+            "wake": 22
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 23,
+          "upper_wal_half": 0,
+          "wait_half": 1,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.491522,
+            "chunks": 6,
+            "dispatch_wait": 0.0,
+            "finish": 0.138854,
+            "largest": "port",
+            "modem": 0.007471,
+            "notify": 0.045647,
+            "port": 21.687808,
+            "port_wait": 0.969717,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.0,
+            "receive_wait": 0.353434,
+            "scheduler_wait": 1.047312,
+            "select": 0.235596,
+            "submit": 0.023064,
+            "total": 23.684301,
+            "wait": 2.370463,
+            "wake": 1.054339
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {
+            "modem": 1,
+            "wake": 1
+          },
+          "p95": {
+            "attempt": 0.920709,
+            "attempt_wait": 0.171302,
+            "attempt_wal": 0.835333,
+            "attempt_wal_wait": 0.153798,
+            "callbacks": 0.363596,
+            "chunks": 35,
+            "dispatch_wait": 0.205595,
+            "finish": 0.019589,
+            "modem": 0.048145,
+            "notify": 0.036735,
+            "port": 0.018948,
+            "port_wait": 0.0,
+            "prepare": 0.143401,
+            "prior_locks": 0.0,
+            "queue_wait": 0.010535,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.139556,
+            "select": 0.567343,
+            "submit": 0.011617,
+            "total": 3.744224,
+            "wait": 0.349126,
+            "wake": 0.389696
+          },
+          "tails": 2,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 6,
+            "modem": 1,
+            "select": 2,
+            "wake": 21
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 4,
+          "upper_wal_half": 5,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 2.81687,
+            "attempt_wait": 0.083183,
+            "attempt_wal": 2.736811,
+            "attempt_wal_wait": 0.083183,
+            "callbacks": 0.391287,
+            "chunks": 35,
+            "dispatch_wait": 0.083183,
+            "finish": 0.022012,
+            "largest": "wake",
+            "modem": 0.025387,
+            "notify": 0.018357,
+            "port": 0.022504,
+            "port_wait": 0.0,
+            "prepare": 0.100929,
+            "prior_locks": 0.0,
+            "queue_wait": 0.0,
+            "receive_wait": 0.134849,
+            "scheduler_wait": 0.069423,
+            "select": 0.61657,
+            "submit": 0.011117,
+            "total": 22.823183,
+            "wait": 0.287455,
+            "wake": 18.79815
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.5507655,
+          "passed": 6,
+          "values": [
+            5.204566,
+            2.47363,
+            2.627901,
+            3.284776,
+            2.070875,
+            2.449255
+          ],
+          "worst": 5.204566
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 12.671195,
+          "passed": 6,
+          "values": [
+            18.009415,
+            15.925819,
+            11.818426,
+            12.570366,
+            10.216474,
+            12.772024
+          ],
+          "worst": 18.009415
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 9.817895499999999,
+          "passed": 6,
+          "values": [
+            12.119297,
+            9.594156,
+            10.041635,
+            9.118302,
+            7.892884,
+            10.198295
+          ],
+          "worst": 12.119297
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.25029075,
+          "passed": 6,
+          "values": [
+            0.2974495,
+            0.2725625,
+            0.2848985,
+            0.228019,
+            0.208156,
+            0.224927
+          ],
+          "worst": 0.2974495
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.5900495,
+          "passed": 6,
+          "values": [
+            0.784969,
+            0.41371,
+            0.629915,
+            0.63882,
+            0.550184,
+            0.418768
+          ],
+          "worst": 0.784969
+        }
+      },
+      "throttles": 0
+    },
+    "shared": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 19.958136,
+          "commit_p95": 4.707696,
+          "commits_5ms": 26,
+          "wal_p95": 4.622801
+        },
+        "frame_ack": {
+          "commit_max": 9.322916,
+          "commit_p95": 4.341345,
+          "commits_5ms": 21,
+          "wal_p95": 4.279193
+        },
+        "gates": {
+          "enqueue": [
+            6.567554,
+            6.415273,
+            4.036678,
+            6.444886,
+            7.505764,
+            4.415447
+          ],
+          "frame_ack": [
+            20.524898,
+            20.152305,
+            18.448295,
+            19.605018,
+            27.225934,
+            18.549002
+          ],
+          "inbox": [
+            14.486545,
+            15.991822,
+            13.387826,
+            13.613487,
+            19.554805,
+            13.464697
+          ]
+        },
+        "inbox": {
+          "commit_max": 8.256704,
+          "commit_p95": 4.279578,
+          "commits_5ms": 23,
+          "wal_p95": 4.131927
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {
+            "select": 1,
+            "submit": 1
+          },
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.183589,
+            "chunks": 6,
+            "dispatch_wait": 0.893383,
+            "finish": 0.16287,
+            "modem": 1.363788,
+            "notify": 0.094551,
+            "port": 0.037785,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 1.31597,
+            "receive_wait": 0.02677,
+            "scheduler_wait": 2.648534,
+            "select": 1.06424,
+            "submit": 0.03396,
+            "total": 6.343407,
+            "wait": 4.635549,
+            "wake": 4.452787
+          },
+          "tails": 2,
+          "upper_count": 30,
+          "upper_leaders": {
+            "finish": 1,
+            "modem": 5,
+            "select": 5,
+            "submit": 1,
+            "wake": 18
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 18,
+          "upper_wal_half": 0,
+          "wait_half": 2,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.228317,
+            "chunks": 6,
+            "dispatch_wait": 9.119911,
+            "finish": 7.641382,
+            "largest": "select",
+            "modem": 0.049654,
+            "notify": 0.368264,
+            "port": 0.008432,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.0,
+            "receive_wait": 0.0,
+            "scheduler_wait": 2.885975,
+            "select": 10.386026,
+            "submit": 0.042843,
+            "total": 21.645283,
+            "wait": 12.005886,
+            "wake": 2.920365
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {
+            "attempt": 1,
+            "modem": 1,
+            "wake": 1
+          },
+          "p95": {
+            "attempt": 3.725961,
+            "attempt_wait": 2.814229,
+            "attempt_wal": 3.388937,
+            "attempt_wal_wait": 2.567975,
+            "callbacks": 0.394511,
+            "chunks": 35,
+            "dispatch_wait": 3.50288,
+            "finish": 0.024026,
+            "modem": 0.079842,
+            "notify": 0.039364,
+            "port": 0.019749,
+            "port_wait": 0.0,
+            "prepare": 0.139396,
+            "prior_locks": 0.0,
+            "queue_wait": 0.034691,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.54645,
+            "select": 0.715439,
+            "submit": 0.02061,
+            "total": 6.63797,
+            "wait": 4.275965,
+            "wake": 2.945004
+          },
+          "tails": 3,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 13,
+            "callbacks": 1,
+            "modem": 1,
+            "notify": 2,
+            "select": 2,
+            "wake": 11
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 20,
+          "upper_wal_half": 12,
+          "wait_half": 2,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 5.568788,
+            "attempt_wait": 1.827938,
+            "attempt_wal": 5.494969,
+            "attempt_wal_wait": 1.827938,
+            "callbacks": 0.308756,
+            "chunks": 35,
+            "dispatch_wait": 1.827938,
+            "finish": 0.022624,
+            "largest": "wake",
+            "modem": 0.020901,
+            "notify": 0.045407,
+            "port": 0.009484,
+            "port_wait": 0.0,
+            "prepare": 0.102342,
+            "prior_locks": 0.0,
+            "queue_wait": 0.014361,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.076644,
+            "select": 0.592916,
+            "submit": 0.011687,
+            "total": 12.538863,
+            "wait": 1.918943,
+            "wake": 5.855958
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 6.421024,
+          "passed": 6,
+          "values": [
+            6.972586,
+            6.410944,
+            6.735617,
+            6.431104,
+            5.407969,
+            6.258813
+          ],
+          "worst": 6.972586
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 20.443500999999998,
+          "passed": 4,
+          "values": [
+            18.042599,
+            22.844403,
+            17.06111,
+            28.842078,
+            35.891204,
+            16.252074
+          ],
+          "worst": 35.891204
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 16.288829,
+          "passed": 4,
+          "values": [
+            11.709282,
+            18.719585,
+            13.858073,
+            27.118919,
+            21.052081,
+            11.05659
+          ],
+          "worst": 27.118919
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.26884874999999997,
+          "passed": 6,
+          "values": [
+            0.225718,
+            0.2782755,
+            0.2802115,
+            0.259422,
+            0.24051,
+            0.2838235
+          ],
+          "worst": 0.2838235
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.6698399999999998,
+          "passed": 2,
+          "values": [
+            1.112843,
+            2.534688,
+            3.171901,
+            2.804992,
+            1.110759,
+            5.600582
+          ],
+          "worst": 5.600582
+        }
+      },
+      "throttles": 0
+    },
+    "split": {
+      "diagnostic": {
+        "enqueue": {
+          "commit_max": 31.57985,
+          "commit_p95": 1.951088,
+          "commits_5ms": 2,
+          "wal_p95": 1.653516
+        },
+        "frame_ack": {
+          "commit_max": 36.330897,
+          "commit_p95": 2.118597,
+          "commits_5ms": 5,
+          "wal_p95": 2.070015
+        },
+        "gates": {
+          "enqueue": [
+            3.059759,
+            3.41111,
+            2.64793,
+            7.971598,
+            3.797835,
+            1.374015
+          ],
+          "frame_ack": [
+            10.685652,
+            13.852561,
+            19.125979,
+            15.248404,
+            15.7951,
+            8.223125
+          ],
+          "inbox": [
+            8.855461,
+            10.201826,
+            16.008388,
+            11.323129,
+            13.128098,
+            6.783585
+          ]
+        },
+        "inbox": {
+          "commit_max": 6.611568,
+          "commit_p95": 1.253105,
+          "commits_5ms": 2,
+          "wal_p95": 1.061243
+        }
+      },
+      "legs": {
+        "frame_ack": {
+          "count": 600,
+          "leaders": {
+            "modem": 1,
+            "select": 1
+          },
+          "p95": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.263337,
+            "chunks": 6,
+            "dispatch_wait": 0.353373,
+            "finish": 0.269166,
+            "modem": 0.40096,
+            "notify": 0.128739,
+            "port": 0.036704,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.352132,
+            "receive_wait": 0.027351,
+            "scheduler_wait": 0.813496,
+            "select": 0.852816,
+            "submit": 0.0546,
+            "total": 2.05345,
+            "wait": 1.089244,
+            "wake": 0.947535
+          },
+          "tails": 2,
+          "upper_count": 30,
+          "upper_leaders": {
+            "callbacks": 1,
+            "finish": 2,
+            "modem": 6,
+            "notify": 1,
+            "select": 8,
+            "wake": 12
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 18,
+          "upper_wal_half": 0,
+          "wait_half": 1,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 0.0,
+            "attempt_wait": 0.0,
+            "attempt_wal": 0.0,
+            "attempt_wal_wait": 0.0,
+            "callbacks": 0.11575,
+            "chunks": 6,
+            "dispatch_wait": 0.800726,
+            "finish": 0.149319,
+            "largest": "select",
+            "modem": 0.107017,
+            "notify": 0.071855,
+            "port": 0.009884,
+            "port_wait": 0.0,
+            "prepare": 0.0,
+            "prior_locks": 0.0,
+            "queue_wait": 0.096313,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.0,
+            "select": 31.58296,
+            "submit": 0.057674,
+            "total": 32.128179,
+            "wait": 0.897039,
+            "wake": 0.03372
+          }
+        },
+        "inbox": {
+          "count": 600,
+          "leaders": {
+            "callbacks": 1,
+            "notify": 1,
+            "select": 1
+          },
+          "p95": {
+            "attempt": 1.733228,
+            "attempt_wait": 0.239154,
+            "attempt_wal": 1.572862,
+            "attempt_wal_wait": 0.228799,
+            "callbacks": 0.429913,
+            "chunks": 35,
+            "dispatch_wait": 0.286595,
+            "finish": 0.02101,
+            "modem": 0.057739,
+            "notify": 0.038837,
+            "port": 0.027621,
+            "port_wait": 0.0,
+            "prepare": 0.205562,
+            "prior_locks": 0.0,
+            "queue_wait": 0.008593,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.198854,
+            "select": 0.759342,
+            "submit": 0.012929,
+            "total": 3.116771,
+            "wait": 0.35706,
+            "wake": 0.199028
+          },
+          "tails": 3,
+          "upper_count": 30,
+          "upper_leaders": {
+            "attempt": 19,
+            "callbacks": 1,
+            "modem": 1,
+            "notify": 1,
+            "prepare": 1,
+            "select": 4,
+            "wake": 3
+          },
+          "upper_lock_half": 0,
+          "upper_wait_half": 3,
+          "upper_wal_half": 17,
+          "wait_half": 0,
+          "wal_half": 0,
+          "worst": {
+            "attempt": 6.506533,
+            "attempt_wait": 0.0473,
+            "attempt_wal": 6.424172,
+            "attempt_wal_wait": 0.0473,
+            "callbacks": 29.721304,
+            "chunks": 35,
+            "dispatch_wait": 0.0473,
+            "finish": 0.02034,
+            "largest": "callbacks",
+            "modem": 0.034696,
+            "notify": 0.042993,
+            "port": 0.022193,
+            "port_wait": 0.0,
+            "prepare": 0.071635,
+            "prior_locks": 0.0,
+            "queue_wait": 0.0,
+            "receive_wait": 0.0,
+            "scheduler_wait": 0.0,
+            "select": 0.271701,
+            "submit": 0.015783,
+            "total": 36.738399,
+            "wait": 0.0473,
+            "wake": 0.031221
+          }
+        }
+      },
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.776304,
+          "passed": 6,
+          "values": [
+            2.181244,
+            2.014062,
+            1.538546,
+            2.014851,
+            1.436473,
+            1.515343
+          ],
+          "worst": 2.181244
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 10.8691355,
+          "passed": 6,
+          "values": [
+            11.182354,
+            8.976518,
+            10.555917,
+            13.01336,
+            8.71125,
+            12.489857
+          ],
+          "worst": 13.01336
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 7.382502000000001,
+          "passed": 6,
+          "values": [
+            8.879411,
+            7.038819,
+            7.277078,
+            10.621796,
+            7.23143,
+            7.487926
+          ],
+          "worst": 10.621796
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.28283725000000004,
+          "passed": 6,
+          "values": [
+            0.2918865,
+            0.2400545,
+            0.27378800000000003,
+            0.268784,
+            0.3149095,
+            0.2950325
+          ],
+          "worst": 0.3149095
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.716154,
+          "passed": 6,
+          "values": [
+            0.790508,
+            0.408113,
+            0.494659,
+            0.82586,
+            0.856553,
+            0.6418
+          ],
+          "worst": 0.856553
+        }
+      },
+      "throttles": 0
+    }
+  },
+  "two-hosted": {
+    "compact": {
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 1.824544,
+          "passed": 6,
+          "values": [
+            1.730703,
+            1.942081,
+            1.646859,
+            7.974566,
+            1.712135,
+            1.918385
+          ],
+          "worst": 7.974566
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 20.158259,
+          "passed": 5,
+          "values": [
+            7.198558,
+            24.27924,
+            20.291325,
+            20.025193,
+            62.623226,
+            12.495624
+          ],
+          "worst": 62.623226
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 15.018487,
+          "passed": 4,
+          "values": [
+            5.180783,
+            22.55038,
+            18.711037,
+            11.325937,
+            61.527208,
+            8.74301
+          ],
+          "worst": 61.527208
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.3369845,
+          "passed": 6,
+          "values": [
+            0.327903,
+            0.3367565,
+            0.3372125,
+            0.3442425,
+            0.335129,
+            0.3416185
+          ],
+          "worst": 0.3442425
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.44368300000000005,
+          "passed": 6,
+          "values": [
+            0.459411,
+            0.454714,
+            0.424679,
+            0.441184,
+            0.446182,
+            0.429346
+          ],
+          "worst": 0.459411
+        }
+      },
+      "syncs": 911,
+      "throttles": 0
+    },
+    "shared": {
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 4.700297,
+          "passed": 5,
+          "values": [
+            6.470283,
+            4.383634,
+            4.961877,
+            4.438717,
+            13.678452,
+            4.385876
+          ],
+          "worst": 13.678452
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 30.053948,
+          "passed": 3,
+          "values": [
+            35.331931,
+            26.982837,
+            33.125059,
+            54.727182,
+            25.974206,
+            20.905774
+          ],
+          "worst": 54.727182
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 18.716783,
+          "passed": 3,
+          "values": [
+            28.765929,
+            15.021215,
+            14.021881,
+            21.289805,
+            23.844813,
+            16.143761
+          ],
+          "worst": 28.765929
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.345885,
+          "passed": 6,
+          "values": [
+            0.3509375,
+            0.3555655,
+            0.3404475,
+            0.345094,
+            0.343006,
+            0.346676
+          ],
+          "worst": 0.3555655
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.6833875000000003,
+          "passed": 0,
+          "values": [
+            2.596185,
+            3.119783,
+            2.682487,
+            2.965861,
+            2.595384,
+            2.684288
+          ],
+          "worst": 3.119783
+        }
+      },
+      "syncs": 1720,
+      "throttles": 0
+    }
+  },
+  "two-local": {
+    "compact": {
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 2.4705649999999997,
+          "passed": 6,
+          "values": [
+            2.379479,
+            1.828019,
+            2.489225,
+            2.451905,
+            3.827513,
+            3.551304
+          ],
+          "worst": 3.827513
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 12.2772495,
+          "passed": 6,
+          "values": [
+            10.394268,
+            13.199347,
+            11.355152,
+            15.463293,
+            15.124309,
+            11.351197
+          ],
+          "worst": 15.463293
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 8.626972,
+          "passed": 6,
+          "values": [
+            7.532548,
+            7.379485,
+            7.589325,
+            9.664619,
+            11.641341,
+            10.283421
+          ],
+          "worst": 11.641341
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.262878,
+          "passed": 6,
+          "values": [
+            0.29035299999999997,
+            0.2508205,
+            0.2620715,
+            0.2636845,
+            0.2874995,
+            0.23251850000000002
+          ],
+          "worst": 0.29035299999999997
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 0.584052,
+          "passed": 6,
+          "values": [
+            0.804766,
+            0.755435,
+            0.578263,
+            0.473139,
+            0.589841,
+            0.4404
+          ],
+          "worst": 0.804766
+        }
+      },
+      "syncs": 895,
+      "throttles": 0
+    },
+    "shared": {
+      "release": {
+        "enqueue": {
+          "limit": 9.309444,
+          "median": 5.319568500000001,
+          "passed": 6,
+          "values": [
+            7.615103,
+            7.173411,
+            4.105814,
+            4.295603,
+            4.394936,
+            6.244201
+          ],
+          "worst": 7.615103
+        },
+        "frame_ack": {
+          "limit": 27.85116,
+          "median": 17.750614499999998,
+          "passed": 6,
+          "values": [
+            21.217658,
+            17.923,
+            14.765952,
+            15.230805,
+            17.960679,
+            17.578229
+          ],
+          "worst": 21.217658
+        },
+        "inbox": {
+          "limit": 20.819561,
+          "median": 15.2629755,
+          "passed": 6,
+          "values": [
+            18.286695,
+            16.842745,
+            10.215943,
+            10.211615,
+            14.558261,
+            15.96769
+          ],
+          "worst": 18.286695
+        },
+        "status_median_ms": {
+          "limit": 1.6435,
+          "median": 0.24977299999999997,
+          "passed": 6,
+          "values": [
+            0.2415715,
+            0.326737,
+            0.276528,
+            0.242262,
+            0.25728399999999996,
+            0.241296
+          ],
+          "worst": 0.326737
+        },
+        "status_p95_ms": {
+          "limit": 1.946039,
+          "median": 2.4036665,
+          "passed": 2,
+          "values": [
+            2.661099,
+            4.383391,
+            1.090057,
+            2.146234,
+            0.582349,
+            3.829625
+          ],
+          "worst": 4.383391
+        }
+      },
+      "syncs": 1401,
+      "throttles": 0
+    }
+  }
+}

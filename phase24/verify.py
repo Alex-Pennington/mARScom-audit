@@ -98,7 +98,7 @@ def verify(e, build_report=report):
                 print(host,name,metric,g['passed'],'/6',g['median'],g['worst'])
                 if host!='before' and name!='shared':
                     misses += 6-g['passed']
-    print('Replay, split and batch timing reviews',misses)
+    print('Replay and non-control timing reviews',misses)
     return misses
 
 

@@ -105,7 +105,7 @@ def overlap(row):
     return max(0,min(row['inbox'],ack['end'])-ack['begin'])/1e6
 
 
-def analyze(e, transform=None):
+def analyze(e, transform=None, layouts=None):
     data={}
     lines=[]
     priority=[]
@@ -117,7 +117,7 @@ def analyze(e, transform=None):
                     ['binaries']['bP/appliance-core'],'release identity')
         if transform is not None:
             raw=transform(host,raw)
-        data[host]=compare(raw,order,summarize)
+        data[host]=compare(raw,order if layouts is None else layouts,summarize)
         for batch in raw:
             for trial,r in enumerate(batch['samples'][1::4],1):
                 times={s:batch['delivery'][s][4*(trial-1)+1] for s in STAGES}

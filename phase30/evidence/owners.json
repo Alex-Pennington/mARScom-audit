@@ -1,0 +1,358 @@
+{
+  "hosted": {
+    "batch": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.052233,
+          "other": 7.2e-05,
+          "through_lock": 2.596098,
+          "tick": 0.206767,
+          "tx_done": 1.096812,
+          "unattributed": 1.510933,
+          "wait": 2.554169
+        },
+        "total_ms": {
+          "message_view": 5.30484,
+          "other": 0.005245,
+          "through_lock": 418.152329,
+          "tick": 55.725535,
+          "tx_done": 158.185913,
+          "unattributed": 167.997374,
+          "wait": 387.218907
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.052484,
+          "other": 9.1e-05,
+          "through_lock": 2.66693,
+          "tick": 0.165848,
+          "tx_done": 1.131742,
+          "unattributed": 1.282514,
+          "wait": 2.229162
+        },
+        "total_ms": {
+          "message_view": 5.30603,
+          "other": 0.006429,
+          "through_lock": 452.115881,
+          "tick": 49.238778,
+          "tx_done": 160.188707,
+          "unattributed": 163.595257,
+          "wait": 378.335201
+        }
+      }
+    },
+    "idle": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.058165,
+          "other": 9.9e-05,
+          "through_lock": 3.715815,
+          "tick": 0.169512,
+          "tx_done": 1.22038,
+          "unattributed": 1.843529,
+          "wait": 3.662094
+        },
+        "total_ms": {
+          "message_view": 8.424717,
+          "other": 0.008835,
+          "through_lock": 525.554073,
+          "tick": 52.805483,
+          "tx_done": 137.25152,
+          "unattributed": 294.239056,
+          "wait": 492.729611
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.053835,
+          "other": 9.8e-05,
+          "through_lock": 3.815075,
+          "tick": 0.166419,
+          "tx_done": 1.965873,
+          "unattributed": 1.833202,
+          "wait": 3.736492
+        },
+        "total_ms": {
+          "message_view": 7.190186,
+          "other": 0.007812,
+          "through_lock": 624.990829,
+          "tick": 45.908241,
+          "tx_done": 161.198913,
+          "unattributed": 285.783167,
+          "wait": 500.088319
+        }
+      }
+    },
+    "shared": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.055455,
+          "other": 7.2e-05,
+          "through_lock": 1.985937,
+          "tick": 0.157228,
+          "tx_done": 1.088404,
+          "unattributed": 1.25573,
+          "wait": 1.945887
+        },
+        "total_ms": {
+          "message_view": 4.086775,
+          "other": 0.004683,
+          "through_lock": 344.366577,
+          "tick": 42.290221,
+          "tx_done": 121.516972,
+          "unattributed": 143.874104,
+          "wait": 311.772755
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.053711,
+          "other": 5.8e-05,
+          "through_lock": 2.34993,
+          "tick": 0.160517,
+          "tx_done": 1.131602,
+          "unattributed": 0.981852,
+          "wait": 2.1352
+        },
+        "total_ms": {
+          "message_view": 3.522236,
+          "other": 0.004357,
+          "through_lock": 401.337591,
+          "tick": 51.786112,
+          "tx_done": 140.859954,
+          "unattributed": 149.220108,
+          "wait": 345.392767
+        }
+      }
+    },
+    "split": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.0,
+          "other": 0.0,
+          "through_lock": 0.846389,
+          "tick": 0.393204,
+          "tx_done": 0.095896,
+          "unattributed": 0.037783,
+          "wait": 0.796317
+        },
+        "total_ms": {
+          "message_view": 0.543608,
+          "other": 0.000495,
+          "through_lock": 113.383358,
+          "tick": 55.233181,
+          "tx_done": 12.697187,
+          "unattributed": 11.762454,
+          "wait": 80.236925
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.0,
+          "other": 0.0,
+          "through_lock": 0.978063,
+          "tick": 0.392955,
+          "tx_done": 0.122307,
+          "unattributed": 0.037628,
+          "wait": 0.872482
+        },
+        "total_ms": {
+          "message_view": 1.208228,
+          "other": 0.00078,
+          "through_lock": 158.057371,
+          "tick": 63.398089,
+          "tx_done": 19.730461,
+          "unattributed": 15.214443,
+          "wait": 99.552001
+        }
+      }
+    }
+  },
+  "local": {
+    "batch": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.073259,
+          "other": 0.00016,
+          "through_lock": 2.269536,
+          "tick": 0.392168,
+          "tx_done": 1.59415,
+          "unattributed": 0.712056,
+          "wait": 2.132344
+        },
+        "total_ms": {
+          "message_view": 5.950829,
+          "other": 0.009765,
+          "through_lock": 442.27034,
+          "tick": 77.289772,
+          "tx_done": 225.320947,
+          "unattributed": 72.412297,
+          "wait": 380.98361
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.090604,
+          "other": 7e-05,
+          "through_lock": 2.206955,
+          "tick": 0.342507,
+          "tx_done": 1.281949,
+          "unattributed": 0.582726,
+          "wait": 1.940534
+        },
+        "total_ms": {
+          "message_view": 10.530529,
+          "other": 0.00689,
+          "through_lock": 388.789573,
+          "tick": 73.877289,
+          "tx_done": 161.106421,
+          "unattributed": 52.869472,
+          "wait": 298.390601
+        }
+      }
+    },
+    "idle": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.072767,
+          "other": 5e-05,
+          "through_lock": 1.492334,
+          "tick": 0.324349,
+          "tx_done": 0.950577,
+          "unattributed": 0.104804,
+          "wait": 1.38183
+        },
+        "total_ms": {
+          "message_view": 5.052561,
+          "other": 0.006497,
+          "through_lock": 238.804501,
+          "tick": 53.210091,
+          "tx_done": 97.668517,
+          "unattributed": 24.250153,
+          "wait": 180.187819
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.066677,
+          "other": 5e-05,
+          "through_lock": 1.780958,
+          "tick": 0.315065,
+          "tx_done": 1.14937,
+          "unattributed": 0.066568,
+          "wait": 1.62861
+        },
+        "total_ms": {
+          "message_view": 4.245809,
+          "other": 0.004403,
+          "through_lock": 301.334555,
+          "tick": 70.581273,
+          "tx_done": 124.870749,
+          "unattributed": 20.144742,
+          "wait": 219.846976
+        }
+      }
+    },
+    "shared": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.091807,
+          "other": 0.00016,
+          "through_lock": 3.088714,
+          "tick": 0.40596,
+          "tx_done": 2.104986,
+          "unattributed": 0.852489,
+          "wait": 2.98048
+        },
+        "total_ms": {
+          "message_view": 8.181334,
+          "other": 0.010315,
+          "through_lock": 530.296323,
+          "tick": 84.579755,
+          "tx_done": 259.54013,
+          "unattributed": 110.830878,
+          "wait": 463.142412
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.089583,
+          "other": 0.00014,
+          "through_lock": 4.034512,
+          "tick": 0.315225,
+          "tx_done": 2.532798,
+          "unattributed": 0.764886,
+          "wait": 3.851076
+        },
+        "total_ms": {
+          "message_view": 15.487561,
+          "other": 0.009729,
+          "through_lock": 555.120052,
+          "tick": 72.762284,
+          "tx_done": 295.034531,
+          "unattributed": 79.357621,
+          "wait": 462.651726
+        }
+      }
+    },
+    "split": {
+      "candidate": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.0,
+          "other": 0.0,
+          "through_lock": 2.016539,
+          "tick": 0.50025,
+          "tx_done": 1.058436,
+          "unattributed": 0.701003,
+          "wait": 1.907179
+        },
+        "total_ms": {
+          "message_view": 2.708416,
+          "other": 0.003245,
+          "through_lock": 409.949406,
+          "tick": 119.627025,
+          "tx_done": 163.700357,
+          "unattributed": 55.144364,
+          "wait": 341.183407
+        }
+      },
+      "prior": {
+        "n": 600,
+        "p95_ms": {
+          "message_view": 0.072877,
+          "other": 0.0,
+          "through_lock": 2.230368,
+          "tick": 0.53245,
+          "tx_done": 1.194889,
+          "unattributed": 0.777045,
+          "wait": 1.898526
+        },
+        "total_ms": {
+          "message_view": 3.732848,
+          "other": 0.003103,
+          "through_lock": 558.896772,
+          "tick": 130.170689,
+          "tx_done": 190.742531,
+          "unattributed": 81.924463,
+          "wait": 406.573634
+        }
+      }
+    }
+  }
+}
