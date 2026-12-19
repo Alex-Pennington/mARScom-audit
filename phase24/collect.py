@@ -146,7 +146,7 @@ def release(root, progress):
     return dict(status=samples,delivery=deliveries,progress=snapshots+[progress()])
 
 
-def run(plan,root,probe,timing=False):
+def run(plan,root,probe,timing=False,trial_script=__file__):
     # Same clients, same pair, same writer code, two independent writers.
     # Only the competing processes move between comparisons.
     import hashlib
@@ -176,7 +176,7 @@ def run(plan,root,probe,timing=False):
                 def progress():
                     return [(Path(tmp)/str(i)).stat().st_size for i in range(2)]
                 start = progress()
-                output = subprocess.check_output([*command,'foreground','--',sys.executable,'-B',__file__,
+                output = subprocess.check_output([*command,'foreground','--',sys.executable,'-B',trial_script,
                                                   'trial',root,probe,str(counts[name]),tmp,*(['--timing'] if timing else [])],text=True)
                 after = read_stats()
                 syncs = [b-a for a,b in zip(start,progress())]

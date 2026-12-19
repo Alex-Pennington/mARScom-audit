@@ -7,6 +7,7 @@
 namespace timing {
 struct Trace {
     bool active=false;
+    const char* wal_path="/A.db-wal";
     long long commit_wait=0, wal=0, wal_wait=0, wal_cpu=0, calls=0, other=0;
 };
 inline thread_local Trace trace;
@@ -32,7 +33,7 @@ inline int sync(int fd, long number) {
     if (n<=0 || n>=4095 || rc) std::abort();
     name[n]=0;
     auto base=strrchr(name,'/');
-    if (base && !strcmp(base,"/A.db-wal")) {
+    if (base && !strcmp(base,trace.wal_path)) {
         ++trace.calls;
         trace.wal+=b.wall-a.wall;
         trace.wal_cpu+=b.cpu-a.cpu;
