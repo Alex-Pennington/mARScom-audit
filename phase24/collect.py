@@ -146,7 +146,7 @@ def release(root, progress):
     return dict(status=samples,delivery=deliveries,progress=snapshots+[progress()])
 
 
-def run(plan,root,probe,timing=False,trial_script=__file__):
+def run(plan,root,probe,timing=False,trial_script=__file__,layouts=None):
     # Same clients, same pair, same writer code, two independent writers.
     # Only the competing processes move between comparisons.
     import hashlib
@@ -156,11 +156,13 @@ def run(plan,root,probe,timing=False,trial_script=__file__):
     counts = dict(shared=0,split=0,batch=0)
     if not {0,1,2,3} <= os.sched_getaffinity(0):
         raise ValueError('requires logical CPUs 0..3')
-    for name in (v for group in permutations(counts) for v in group):
+    sequence=layouts or [v for group in permutations(counts) for v in group]
+    for name in sequence:
+        counts.setdefault(name,0)
         role = 'foreground' if name=='shared' else 'background'
         counts[name]+=1
         command = [sys.executable,plan,'--foreground','0,1','--background','2,3']
-        writer = command if name!='batch' else [*command[:-1],'0,1','--batch']
+        writer = [*command[:-1],'0,1','--'+name] if name in ('batch','idle') else command
         jobs = []
         with tempfile.TemporaryDirectory() as tmp:
             try:
@@ -195,6 +197,8 @@ if __name__=='__main__':
         name = sys.argv[2]
         if os.sched_getaffinity(0) != ({2,3} if name=='split' else {0,1}):
             raise ValueError('writer moved')
+        if name=='idle' and os.sched_getscheduler(0)!=os.SCHED_IDLE:
+            raise ValueError('missing idle scheduling')
         if name=='batch' and (os.sched_getscheduler(0)!=os.SCHED_BATCH or os.nice(0)<10):
             raise ValueError('missing batch scheduling')
         cpu = sorted(os.sched_getaffinity(0))[int(sys.argv[3])]

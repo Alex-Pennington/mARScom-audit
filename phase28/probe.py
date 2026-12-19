@@ -4,6 +4,8 @@ import os
 import subprocess
 import sys
 
+owners=sys.argv[-1]=="--owners"
+if owners: sys.argv.pop()
 handoff=sys.argv[-1]=='--handoff'
 if handoff: sys.argv.pop()
 root,out=(Path(x).resolve() for x in sys.argv[1:])
@@ -39,6 +41,9 @@ if handoff:
     sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
     from phase29.instrument import inject
     code,extra=inject(code,src,out)
+    if owners:
+        from phase30.instrument import inject as holders
+        code=holders(code)
 (out/'core.cpp').write_text(code)
 includes=['-I',os.environ['SQLITE_INCLUDE']] if 'SQLITE_INCLUDE' in os.environ else []
 subprocess.run(['c++','-std=c++17','-O3','-DNDEBUG','-fPIC','-I',src,*includes,
