@@ -1,0 +1,121 @@
+{
+  "case": "pair",
+  "passed": 2,
+  "elapsed_ms": 66527.209,
+  "keys": [
+    {
+      "standing": null,
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 7.73
+    },
+    {
+      "standing": null,
+      "service": "afmars",
+      "channel": "QAF2",
+      "seconds": 3.53
+    }
+  ],
+  "steps": [
+    {
+      "name": "leg 1: both stations up",
+      "ms": 635,
+      "ok": true
+    },
+    {
+      "name": "leg 1: each station in the other's book",
+      "ms": 20,
+      "ok": true
+    },
+    {
+      "name": "leg 1: A sends to B",
+      "ms": 1853,
+      "ok": true
+    },
+    {
+      "name": "leg 1: A's outbox follows the core",
+      "ms": 11382,
+      "ok": true
+    },
+    {
+      "name": "leg 1: B's inbox shows it",
+      "ms": 104,
+      "ok": true
+    },
+    {
+      "name": "leg 1: B opens it (MSG-VIEW)",
+      "ms": 240,
+      "ok": true
+    },
+    {
+      "name": "leg 1: MSG-VIEW shows how it was heard, as get gives it",
+      "ms": 113,
+      "ok": true
+    },
+    {
+      "name": "leg 1: B sends the receipt",
+      "ms": 5847,
+      "ok": true
+    },
+    {
+      "name": "leg 1: B's core has the receipt out",
+      "ms": 7119,
+      "ok": true
+    },
+    {
+      "name": "leg 1: A's outbox shows the receipt",
+      "ms": 780,
+      "ok": true
+    },
+    {
+      "name": "leg 2: both stations up",
+      "ms": 132,
+      "ok": true
+    },
+    {
+      "name": "leg 2: each station in the other's book",
+      "ms": 0,
+      "ok": true
+    },
+    {
+      "name": "leg 2: A sends to B",
+      "ms": 4216,
+      "ok": true
+    },
+    {
+      "name": "leg 2: A's outbox follows the core",
+      "ms": 10827,
+      "ok": true
+    },
+    {
+      "name": "leg 2: B's inbox shows it",
+      "ms": 72,
+      "ok": true
+    },
+    {
+      "name": "leg 2: B opens it (MSG-VIEW)",
+      "ms": 60,
+      "ok": true
+    },
+    {
+      "name": "leg 2: MSG-VIEW shows how it was heard, as get gives it",
+      "ms": 62,
+      "ok": true
+    },
+    {
+      "name": "leg 2: B sends the receipt",
+      "ms": 6038,
+      "ok": true
+    },
+    {
+      "name": "leg 2: B's core has the receipt out",
+      "ms": 6381,
+      "ok": true
+    },
+    {
+      "name": "leg 2: A's outbox shows the receipt",
+      "ms": 486,
+      "ok": true
+    }
+  ]
+}

@@ -13,11 +13,11 @@ limits = dict(enqueue=9.309444, inbox=20.819561, frame_ack=27.851160,
               priority_P_enqueue=11.793427, status_median_ms=1.643500, status_p95_ms=1.946039)
 
 
-def check(folder):
+def check(folder, *, expected_source=source, expected_digest=digest):
     path = folder / 'measurements.jsonl'
-    require(hashlib.sha256(path.read_bytes()).hexdigest() == source, 'unexpected input')
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == expected_source, 'unexpected input')
     rows = lines(path)
-    official = score('local', rows, digest)
+    official = score('local', rows, expected_digest)
     decisions = []
     passes = []
     for i, trial in enumerate(official['trials'], 1):
@@ -53,7 +53,7 @@ def check(folder):
     passed = all(p['passed'] for p in passes)
     decisions.append('Consecutive release qualification ' + ('PASS' if passed else 'FAIL'))
     require((folder / 'decisions.txt').read_text().splitlines() == decisions, 'decisions mismatch')
-    return dict(measurements_sha256=source, reported_binary_sha256=digest, limits_ms=limits,
+    return dict(measurements_sha256=expected_source, reported_binary_sha256=expected_digest, limits_ms=limits,
                 trials=passes, passed=passed)
 
 

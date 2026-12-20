@@ -5,3 +5,20 @@ Run `python3 -B phase47/reconstruct.py HANDOFF_DIR` from the audit root with the
 The separate pilot runs eight adjacent pairs in both orders, split evenly across the two clients. It changes only writer I/O class between the two arms, preserving CPU placement, writer loop, scheduling slice and durable commits. Linux may accept idle I/O priority without enforcing it on the underlying device. Record the device scheduler. The pilot records client endpoints using the same monotonic clock as the client, before status schema validation. It reconstructs each measured interval from that endpoint and its duration. Enqueue, inbox and ACK times all start at submission. A writer operation still in progress at the final sample can be missing from the log. Overlap means temporal coincidence only.
 
 Use `python3 -B phase47/score.py pilot.jsonl` to inspect the diagnostic. Delivery records show the rank that missed, indexed from one in the 100-message batch. Compare writer cycles and hash work per active second alongside the misses. A successful diagnostic exit means the report was generated. Only the original consecutive release scorer can qualify a candidate. It rejects diagnostic records.
+
+## Verification
+
+Run from the audit repository root with Python and jsonschema installed.
+
+```sh
+python3 -B phase16/test_window.py
+python3 -B phase46confirm/test_confirm.py
+python3 -B phase47/test_host.py
+python3 -B phase47/test_pilot.py
+python3 -B phase47/check_local.py
+python3 -B phase47/check_local.py --strict
+```
+
+The local evidence contains the development VM results only. The paired pilot ran first on this VM. On Gangleri the two release passes run first. The two types of measurement never share samples. The archive check verifies consistency. Strict mode also requires every release check to pass.
+
+For a new handoff, use `python3 -B phase47/handoff.py HANDOFF_DIR MEASUREMENTS_SHA256 BINARY_SHA256`. Supply the SHA-256 of the raw measurements and the independently reported executable digest. This checks the handoff against the release verifier, recalculates all six metrics from the sorted observations, compares decisions and exit status, and regenerates the diagnostic report. The executable digest is checked for consistency only unless the executable is separately supplied and hashed. A complete report with exit 1 indicates a release failure. Invalid inputs cannot qualify.

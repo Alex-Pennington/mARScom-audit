@@ -1,0 +1,1 @@
+no controller blocks a protected send before confirmation or queue mutation (1.1s)
