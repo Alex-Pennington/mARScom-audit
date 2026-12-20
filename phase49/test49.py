@@ -1,6 +1,7 @@
 """Use synthetic device IDs only for parser tests, never for host qualification."""
 from pathlib import Path
 import unittest
+from compare49 import compare
 from storage49 import audit, lines, plan, report, validate, distinct, ledger
 
 pair = dict(dev=10,disk='8:0',fs='ext4')
@@ -35,6 +36,10 @@ class Placement(unittest.TestCase):
         arms = report(rows,storage=True)
         self.assertEqual([arms[a]['messages'] for a in ('same','split')],[3200,3200])
         self.assertEqual(len(ledger(arms)),29)
+        metrics = compare(rows)
+        for name in arms:
+            self.assertEqual(sum(v["ms"][name+"_over_limit"] for v in metrics.values()),
+                             len(arms[name]["delivery_misses"]))
         rows[0]['writer_devices'] = rows[1]['writer_devices']
         with self.assertRaises(ValueError):
             validate(rows,devices,True)
