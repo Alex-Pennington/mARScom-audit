@@ -9,17 +9,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'phase46confirm'))
 from gangleri import limits, require, lines
 
 
-def analyze(rows, *, schedule=plan):
+def analyze(rows, *, schedule=plan, storage=False):
     require(len(rows) == len(schedule) and len({b['binary'] for b in rows}) == 1, 'incomplete or mixed')
     result = {}
     for i, (b, (mode, idle)) in enumerate(zip(rows, schedule), 1):
         require(b['probe'] == dict(mode=mode, position=i, diagnostic=True), 'wrong order')
-        require(b.get('writer_io') == ('idle' if idle else None), 'wrong IO policy')
+        if storage:
+            require('writer_io' not in b and b['storage'] == ('split' if idle else 'same'),
+                    'wrong storage arm or IO policy')
+        else:
+            require('storage' not in b and b.get('writer_io') == ('idle' if idle else None), 'wrong IO policy')
         require(b['cpus'] == [2,3] and b['slice_ns'] == 100000 and
                 sorted((w['cpu'], w['policy'], w['nice']) for w in b['writers']) ==
                 [(0,3,19),(1,3,19)], 'placement')
         left, middle, right = b['times']
-        group = result.setdefault('idle' if idle else 'default', dict(
+        group = result.setdefault(b['storage'] if storage else ('idle' if idle else 'default'), dict(
             batch_misses=0, status_spikes=[], delivery_misses=[], cycles=0,
             seconds=0, throttles=0, hashes=0))
         group['seconds'] += (right-left)/1e9

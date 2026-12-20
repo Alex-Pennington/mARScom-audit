@@ -37,15 +37,15 @@ def messages(b):
                    client_cpu_ns=cpu, operations=operations)
 
 
-def report(rows, schedule=plan*4):
-    result = analyze(rows,schedule=schedule)
+def report(rows, schedule=plan*4, *, storage=False):
+    result = analyze(rows,schedule=schedule,storage=storage)
     for arm in result.values():
         arm['messages'] = 0
         arm['slowest_wal_ns'] = 0
         arm['slowest_db_ns'] = 0
         arm['slowest_tx_wait_ns'] = 0
     for b in rows:
-        arm = result[b.get('writer_io','default')]
+        arm = result[b['storage'] if storage else b.get('writer_io','default')]
         samples = list(messages(b))
         arm['messages'] += len(samples)
         for m in samples:

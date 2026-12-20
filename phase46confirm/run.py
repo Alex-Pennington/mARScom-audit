@@ -18,7 +18,7 @@ def ticks():
         return [int(line.split()[8]) for line in f if line.startswith(('cpu2 ','cpu3 '))]
 
 
-def collect(root,apps,launcher,tool,*,idle_io=False):
+def collect(root,apps,launcher,tool,*,idle_io=False,writer_dir=None):
     if not set(range(4)).issubset(os.sched_getaffinity(0)):
         raise ValueError('need CPUs 0 through 3')
     session=secrets.token_hex(16)
@@ -33,7 +33,7 @@ def collect(root,apps,launcher,tool,*,idle_io=False):
             begin=ticks()
             start=time.monotonic_ns()
             run(root,apps,launcher,sequence=['idle'],slice_tool=tool,batch_idle=True,
-                lowest=True,foreground_cpu='2,3',diagnose=label,idle_io=idle_io,
+                lowest=True,foreground_cpu='2,3',diagnose=label,idle_io=idle_io,writer_dir=writer_dir,
                 trial_script=audit/'phase38/direct.py' if mode=='direct' else None)
 
 

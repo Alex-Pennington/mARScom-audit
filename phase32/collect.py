@@ -20,12 +20,17 @@ wider=[{"reserve":"split3","compact":"split"}.get(k,k) for k in order]
 now=time.monotonic_ns
 
 
-def writer(path,cpu,budget=None):
+def writer(path,cpu,budget=None,*,folder=None):
     if cpu not in os.sched_getaffinity(0):
         raise ValueError('writer mask')
     os.sched_setaffinity(0,{cpu})
     block=bytes(65536)
-    with tempfile.TemporaryFile() as f, path.open('w',buffering=1) as log:
+    with tempfile.TemporaryFile(dir=folder) as f, path.open('w',buffering=1) as log:
+        if folder is not None:
+            dev = os.fstat(f.fileno()).st_dev
+            if dev != folder.stat().st_dev:
+                raise RuntimeError('writer file on wrong device')
+            path.with_suffix('.device').write_text(str(dev))
         print(cpu,os.sched_getscheduler(0),os.nice(0),file=log)
         while True:
             n=0
@@ -59,7 +64,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None,trial_script=None,*,idle_io=False):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None,trial_script=None,*,idle_io=False,writer_dir=None):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -87,7 +92,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                     "idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1)
                 if idle_io:
                     background[:0]=['ionice','-c','3']
-                p=subprocess.Popen([*background,'writer',path,str(cpu)])
+                extra = [] if writer_dir is None else [writer_dir]
+                p=subprocess.Popen([*background,'writer',path,str(cpu),*extra])
                 stack.callback(stop,p)
                 jobs.append(p)
             for _ in range(200):
@@ -113,6 +119,9 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             if slice_tool:
                 foreground.insert(-3, slice_tool)
             result=json.loads(subprocess.check_output([*foreground,'trial',root,*paths]))
+            if writer_dir is not None:
+                result['writer_devices'] = [int(p.with_suffix('.device').read_text()) for p in paths]
+                result['pair_device'] = Path(tmp).stat().st_dev
             if idle_io:
                 result['writer_io']='idle'
             for event in result.get('sync48', []):
@@ -145,7 +154,7 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
 
 if __name__=='__main__':
     if sys.argv[1]=='writer':
-        writer(Path(sys.argv[2]),int(sys.argv[3]))
+        writer(Path(sys.argv[2]),int(sys.argv[3]),folder=Path(sys.argv[4]) if len(sys.argv)>4 else None)
     elif sys.argv[1]=='trial':
         trial(Path(sys.argv[2]),list(map(Path,sys.argv[3:])))
     else:

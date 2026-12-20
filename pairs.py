@@ -61,6 +61,8 @@ def stop(p):
 def stations(root, sim, linked):
     with tempfile.TemporaryDirectory() as tmp, contextlib.ExitStack() as stack:
         base = Path(tmp)
+        if 'MARS49_PAIR_DEV' in os.environ and base.stat().st_dev != int(os.environ['MARS49_PAIR_DEV']):
+            raise RuntimeError('unexpected station scratch device')
         fixture = root/'P/src/appliance-core/tests/fixtures/services'
         args = [root/'bP/appliance-core', '--services-dir', fixture, '--services-unlocked',
                 '--rx-service', 'mars', '--tx-gap', '0']
