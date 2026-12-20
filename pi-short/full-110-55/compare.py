@@ -109,11 +109,16 @@ def main():
     parser.add_argument('attempts', type=Path)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--workers', nargs=2, type=Path)
+    mode.add_argument('--peak-workers', nargs=2, type=Path,
+                      help='compare both workers using just the five qualification tasks')
     mode.add_argument('--peak', action='store_true', help='Pi qualification without primary smoke')
     mode.add_argument('--campaign', action='store_true')
     mode.add_argument('--reference', choices=['aarch64', 'x86_64'])
     parser.add_argument('--worker-cap', type=int, help='reviewed x86 cap in MiB')
     args = parser.parse_args()
+    if args.peak_workers:
+        args.peak = True
+        args.workers = args.peak_workers
     plan = plans(args.workloads, peak_only=args.peak)
     tasks = plan['short'] if args.campaign else dict(plan['peak'])
     if not args.campaign and not args.peak:
@@ -128,9 +133,17 @@ def main():
     differences = []
     if args.workers:
         require(not args.workers[0].samefile(args.workers[1]), 'duplicate worker directory')
+        workers = []
+        report['worker_decoded_sha256'] = []
+        report['differences_from_pi'] = []
         for root in args.workers:
             other = collect(args.workloads, tasks, root, 'x86_64', worker_cap=args.worker_cap)
-            differences.append(len(compare(records, other)))
+            workers.append(other)
+            delta = compare(records, other)
+            differences.append(len(delta))
+            report['worker_decoded_sha256'].append(summary(other)['decoded_sha256'])
+            report['differences_from_pi'].append(delta)
+        report['differences_between_workers'] = compare(*workers)
         report['different_tasks_per_worker'] = differences
     print(json.dumps(report, indent=2))
     return int(any(differences))

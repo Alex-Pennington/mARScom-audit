@@ -36,10 +36,16 @@ def main(workloads):
                 Attempt(tmp, group, r).dir.rename(dest)
         args = [sys.executable, '-B', str(here / 'compare.py'), str(workloads),
                 str(arm), '--workers', str(a), str(b)]
-        def verify(expected):
+        def verify(expected, between=None):
             run = subprocess.run(args, text=True, capture_output=True)
             compare.require(run.returncode == int(any(expected)), run.stderr)
-            compare.require(json.loads(run.stdout)['different_tasks_per_worker'] == expected, run.stdout)
+            report = json.loads(run.stdout)
+            compare.require(report['different_tasks_per_worker'] == expected, run.stdout)
+            compare.require(report['differences_between_workers'] == (between or {}), run.stdout)
+            compare.require(report['differences_from_pi'] == [
+                {smoke: ['received_sha256']} if count else {} for count in expected], run.stdout)
+            left, right = report['worker_decoded_sha256']
+            compare.require((left != right) == bool(between), run.stdout)
         verify([0, 0])
         # The peak job runs before the main smoke is available.
         from shutil import copytree
@@ -57,8 +63,19 @@ def main(workloads):
         data = json.loads(file.read_text())
         data['received_sha256'] = 'c'*64
         file.write_text(json.dumps(data))
-        verify([0, 1])
-        print('synthetic agreement and single-worker divergence detected')
+        changed = {smoke: ['received_sha256']}
+        verify([0, 1], changed)
+        other, = (a / smoke / 'records').glob('*.json')
+        other.write_text(file.read_text())
+        verify([1, 1])
+        data['received_sha256'] = 'd'*64
+        other.write_text(json.dumps(data))
+        verify([1, 1], changed)
+        for root in (a, b):
+            (root / smoke).rename(Path(tmp) / ('excluded-' + root.name))
+        args[-4:-2] = [str(peak), '--peak-workers']
+        verify([0, 0])
+        print('synthetic pairwise agreement, shared and distinct mismatches, peak-only comparison passed')
 
 
 if __name__ == '__main__':

@@ -38,6 +38,7 @@ python3 -B test_workers.py "$W"
 python3 -B bundle.py "$ARM_ZIP"
 python3 -B compare.py "$W" "$PI_PEAK" --peak
 python3 -B compare.py "$W" "$PI_REFERENCE" --reference aarch64
+python3 -B compare.py "$W" "$PI_PEAK" --peak-workers "$X86_PEAK_A" "$X86_PEAK_B"
 python3 -B compare.py "$W" "$PI_REFERENCE" --workers "$X86_A" "$X86_B"
 python3 -B compare.py "$W" "$PI_PRIMARY" --campaign
 ```
@@ -48,13 +49,15 @@ Use --peak before primary smoke is available. It requires four measurement recor
 
 For each task, place the selected attempt’s exit file, runner.log and records directory directly under ROOT/GROUP/ROW/d1c1. Use a separate root for each worker. Preserve retries separately. The reference set combines the five peak tasks including selfcheck with the primary smoke task. Use one accepted primary smoke for comparison after both board receipts are reviewed. The primary set contains all 274 unique tasks. The tool rejects missing or extra attempt IDs and runs the pinned verifier on each. For a different reviewed x86 guard specify --worker-cap in MiB, up to 512. Never change recorded limits to fit this tool.
 
+Use `--peak-workers` once all five qualification tasks are available on each host. This excludes the primary smoke and does not credit any campaign work. Use `--workers` for the full comparison including that smoke. Both modes emit two ordered worker digests, task IDs and differing field names against the Pi, plus a direct comparison between the workers. Equal mismatch counts against the Pi can conceal distinct x86 results. Keep the worker order stable when comparing reports. The selfcheck is verified separately and excluded from decoded digests.
+
 The comparison covers input and received digests, seeds, mode, channel, bits, errors, alignment, scoring, verdict and control history. Each architecture must pass its own serial IQ check. Timings and peak RSS are assessed separately. A valid exploratory failure contributes to the failure count without invalidating the record. Cross-worker differences return a nonzero status. The operator must separately establish distinct worker identities, bundle provenance, admission memory, CPU allocation, swap, retries and smoke board identities from controller receipts. A passing digest comparison alone cannot certify those checks.
 
 ## Independent local comparison
 
 The archived local summary retains the earlier manifest hashes and 512 MiB peak guard. A development x86-64 host ran NumPy 2.1.3 on Python 3.12 with one CPU per task. The modem checkout was 740c967. The seven native tool hashes matched the previous build. The local harness used the registered task arguments with local interpreter and path substitutions. No cluster slots were used. The selfcheck passed 10/10. The verifier accepted all five [local outcomes](local-outcomes.json), including the expected decoding failures at offsets of 20 and 30 dB. The [summary](local-summary.json) is a development reference, separate from the two requested worker qualifications.
 
-Six unit tests passed. A synthetic campaign accepted 274 attempts including one valid exploratory failure, then rejected a missing attempt. Synthetic worker tests detected one changed receive digest on one worker and accepted identical sets. The staged ZIP was unavailable here, so the bundle checker awaits controller evidence.
+Six unit tests passed. A synthetic campaign accepted 274 attempts including one valid exploratory failure, then rejected a missing attempt. Synthetic worker tests covered identical sets, a single changed receive digest, both workers differing from the Pi in the same way, distinct differences on the same task and the five-task comparison. The staged ZIP was unavailable here, so the bundle checker awaits controller evidence.
 
 ## Physical evidence reported by Tyr
 
