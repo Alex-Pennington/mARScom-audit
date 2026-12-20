@@ -2,7 +2,17 @@
 
 [Modem 740c967](https://github.com/Alex-Pennington/mARScom-modem/tree/740c967b4dd440868e94ef1a6abdf7fb9bcecabb) · [Registered workloads](https://github.com/Alex-Pennington/greybeard-pi-cluster/tree/8680fe759573b92adea23b9ea084b8f16b1b3007/workloads/mars-suite) · [Tyr coordination](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7892840662)
 
-## Physical retry and architecture discrepancy
+## Physical qualification and primary results
+
+The [post-fix qualification](https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7893707564) verified 5/5 on three boards. Peak RSS was 300,692 KiB. Rounding up 1.5 times that figure gives 441 MiB, below the 675 MiB admission floor.
+
+The [single primary](https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7894567493) accepted 274 records across 80 boards in nine waves over 55 minutes. Tyr reported zero failed attempts, refusals, invalid or missing results, no swap and 305.5 MiB peak RSS under the 448 MiB cap. One smoke and 91 zero checks passed. All 91 negative controls failed decoding as expected. Of 91 exploratory runs, 79 passed and 12 failed. [Tyr mapped all failures to modem issues](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7894590983). Soak passes are excluded.
+
+Run `python3 -B review_primary.py "$W"` to reproduce [the comparison](primary.json). The pinned manifests have the expected groups. All 12 named failures map to distinct short tasks. Reported manifest and bundle prefixes agree. The public totals cannot establish receipt uniqueness or verify the full job digests. Controller-side verification remains pending.
+
+The [110B control](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7893709797) scored 72,000 errors on Pi. At the 30 dB offset Tyr cites 34,223 on x86 while the [local replay](local-outcomes.json) recorded 33,793. The 430-error reference difference needs matching builds, seeds and step histories before attributing it to architecture. The Pi step history is unavailable. The 110A difference remains 349 errors.
+
+## Earlier incomplete retry and architecture discrepancy
 
 [Cluster report](https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7893299775) · [Tyr’s assessment](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7893311083) · [Modem #32](https://github.com/Alex-Pennington/mARScom-modem/issues/32)
 
@@ -16,7 +26,7 @@ Request 1797794786814277716-dce1d581d5ab verified four of five tasks. The [aggre
 | ARM64 selfcheck | Passed | Architecture-specific IQ reference, no claim of identical IQ across architectures |
 | 110B 2400L, 5 ms / 1 Hz | Not run | Admission refused before execution |
 
-Peak RSS was 293.7 MiB across measured cases. The 1.5 multiplier rounds up to 441 MiB, below the 675 MiB minimum. Repeat this calculation after the missing control. The cluster merged the [cache accounting fix](https://github.com/Alex-Pennington/greybeard-pi-cluster/commit/c1927d36c231cc6fac72746724e973a383761450). The incomplete request cannot qualify the primary campaign.
+Peak RSS was 293.7 MiB across measured cases. The 1.5 multiplier rounds up to 441 MiB, below the 675 MiB minimum. The cluster merged the [cache accounting fix](https://github.com/Alex-Pennington/greybeard-pi-cluster/commit/c1927d36c231cc6fac72746724e973a383761450). The incomplete request cannot qualify the primary campaign.
 
 ## Intake review
 

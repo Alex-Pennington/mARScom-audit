@@ -1,0 +1,122 @@
+{
+  "peak_request": "1797796402787754250-3a583896ee9d",
+  "primary_request": "1797797441279300986-e8bc8f95e0a5",
+  "scope": "Published totals and named cases only. Controller receipt verification pending.",
+  "expected_unique_ids": 274,
+  "registered": {
+    "smoke": 1,
+    "zero": 91,
+    "knownbad": 91,
+    "short": 91
+  },
+  "reported_accepted": 274,
+  "reported_short_pass": 79,
+  "short_failures": {
+    "short/110A-300L-2f-5ms-5hz/d1c1": {
+      "errors": 5038,
+      "bits": 18000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110B-300L-2f-5ms-5hz/d1c1": {
+      "errors": 6078,
+      "bits": 18000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110D-300L-2f-5ms-5hz/d1c1": {
+      "errors": 5038,
+      "bits": 18000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110A-150L-2f-5ms-5hz/d1c1": {
+      "errors": 2364,
+      "bits": 9000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110B-150L-2f-5ms-5hz/d1c1": {
+      "errors": 2428,
+      "bits": 9000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110D-150L-2f-5ms-5hz/d1c1": {
+      "errors": 2364,
+      "bits": 9000,
+      "modem_issues": [
+        31,
+        33
+      ]
+    },
+    "short/110A-4800Z-2f-2ms-0p5hz/d1c1": {
+      "errors": 42440,
+      "bits": 288000,
+      "modem_issues": [
+        34
+      ]
+    },
+    "short/110B-4800Z-2f-2ms-0p5hz/d1c1": {
+      "errors": 38120,
+      "bits": 288000,
+      "modem_issues": [
+        34
+      ]
+    },
+    "short/110D-4800Z-2f-2ms-0p5hz/d1c1": {
+      "errors": 42440,
+      "bits": 288000,
+      "modem_issues": [
+        34
+      ]
+    },
+    "short/110B-C-9600VL-doppler-sweep/d1c1": {
+      "errors": 2824701,
+      "bits": 2880000,
+      "modem_issues": [
+        30
+      ]
+    },
+    "short/110D-C-9600VL-doppler-sweep/d1c1": {
+      "errors": 2838450,
+      "bits": 2880000,
+      "modem_issues": [
+        30
+      ]
+    },
+    "short/110D-D-static-3k-wid2L/d1c1": {
+      "errors": 912,
+      "bits": 90000,
+      "modem_issues": [
+        35
+      ]
+    }
+  },
+  "qualification_controls": {
+    "knownbad/110A-2400L-2f-2ms-5hz/d1c1": {
+      "pi_errors": 2692,
+      "local_x86_errors": 3041,
+      "tyr_x86_errors": 3041,
+      "local_minus_tyr": 0,
+      "pi_minus_local": -349
+    },
+    "knownbad/110B-2400L-2f-5ms-1hz/d1c1": {
+      "pi_errors": 72000,
+      "local_x86_errors": 33793,
+      "tyr_x86_errors": 34223,
+      "local_minus_tyr": -430,
+      "pi_minus_local": 38207
+    }
+  }
+}
