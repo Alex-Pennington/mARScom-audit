@@ -1,0 +1,36 @@
+{
+  "knownbad/110A-2400L-2f-2ms-5hz/d1c1": [
+    {
+      "offset_db": 10,
+      "snr_db": 20,
+      "bit_errors": 0,
+      "result": "pass"
+    },
+    {
+      "offset_db": 20,
+      "snr_db": 10,
+      "bit_errors": 3041,
+      "result": "fail"
+    }
+  ],
+  "knownbad/110B-2400L-2f-5ms-1hz/d1c1": [
+    {
+      "offset_db": 10,
+      "snr_db": 20,
+      "bit_errors": 0,
+      "result": "pass"
+    },
+    {
+      "offset_db": 20,
+      "snr_db": 10,
+      "bit_errors": 0,
+      "result": "pass"
+    },
+    {
+      "offset_db": 30,
+      "snr_db": 0,
+      "bit_errors": 33793,
+      "result": "fail"
+    }
+  ]
+}

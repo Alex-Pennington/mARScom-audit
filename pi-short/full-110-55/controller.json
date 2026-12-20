@@ -1,0 +1,65 @@
+{
+  "source": "https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7894855250",
+  "primary": "1797797441279300986-e8bc8f95e0a5",
+  "table_sha256": "dc25ee09030177801eb7d3ccefe392b1980ba17b673148ccd4cb86f33a565e53",
+  "unique_ids": 274,
+  "totals": {
+    "knownbad_fail": 91,
+    "short_pass": 79,
+    "short_fail": 12,
+    "smoke_pass": 1,
+    "zero_pass": 91
+  },
+  "identical_smoke_boards": 2,
+  "matching_x86": [
+    "short/110A-2400L-1fixed/d1c1",
+    "short/110A-2400L-2f-2ms-1hz/d1c1",
+    "smoke/110B-C-3200VL-awgn/d1c1"
+  ],
+  "controls": {
+    "knownbad/110A-2400L-2f-2ms-5hz/d1c1": {
+      "pi_steps": [
+        {
+          "offset_db": 10,
+          "snr_db": 20,
+          "bit_errors": 0,
+          "result": "pass"
+        },
+        {
+          "offset_db": 20,
+          "snr_db": 10,
+          "bit_errors": 2692,
+          "result": "fail"
+        }
+      ],
+      "pi_received_sha256": "9df7786dd87062a404bb52082f69c10d00dedd15b33724a6c1610679344ab009",
+      "same_digest": false,
+      "pi_minus_x86": -349
+    },
+    "knownbad/110B-2400L-2f-5ms-1hz/d1c1": {
+      "pi_steps": [
+        {
+          "offset_db": 10,
+          "snr_db": 20,
+          "bit_errors": 0,
+          "result": "pass"
+        },
+        {
+          "offset_db": 20,
+          "snr_db": 10,
+          "bit_errors": 0,
+          "result": "pass"
+        },
+        {
+          "offset_db": 30,
+          "snr_db": 0,
+          "bit_errors": 72000,
+          "result": "fail"
+        }
+      ],
+      "pi_received_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "same_digest": false,
+      "pi_minus_x86": 38207
+    }
+  }
+}

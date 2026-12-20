@@ -31,10 +31,10 @@ for row, arm, tyr in [('110A-2400L-2f-2ms-5hz',2692,3041), ('110B-2400L-2f-5ms-1
     require(key in plan['peak'], key)
     x = local[key]['bit_errors']
     controls[key] = dict(pi_errors=arm, local_x86_errors=x, tyr_x86_errors=tyr,
-                         local_minus_tyr=x-tyr, pi_minus_local=arm-x)
+                         tyr_revision="91095e1" if row.startswith("110B") else "unspecified", pi_minus_local=arm-x)
 print(json.dumps(dict(peak_request='1797796402787754250-3a583896ee9d',
     primary_request='1797797441279300986-e8bc8f95e0a5',
-    scope='Published totals and named cases only. Controller receipt verification pending.',
+    scope='Published totals and named cases only. See controller.json for the subsequent public TSV review.',
     expected_unique_ids=sum(counts.values()), registered=counts,
     reported_accepted=274, reported_short_pass=79, short_failures=failures,
     qualification_controls=controls), indent=2))

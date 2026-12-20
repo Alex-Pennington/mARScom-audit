@@ -1,7 +1,7 @@
 {
   "peak_request": "1797796402787754250-3a583896ee9d",
   "primary_request": "1797797441279300986-e8bc8f95e0a5",
-  "scope": "Published totals and named cases only. Controller receipt verification pending.",
+  "scope": "Published totals and named cases only. See controller.json for the subsequent public TSV review.",
   "expected_unique_ids": 274,
   "registered": {
     "smoke": 1,
@@ -108,14 +108,14 @@
       "pi_errors": 2692,
       "local_x86_errors": 3041,
       "tyr_x86_errors": 3041,
-      "local_minus_tyr": 0,
+      "tyr_revision": "unspecified",
       "pi_minus_local": -349
     },
     "knownbad/110B-2400L-2f-5ms-1hz/d1c1": {
       "pi_errors": 72000,
       "local_x86_errors": 33793,
       "tyr_x86_errors": 34223,
-      "local_minus_tyr": -430,
+      "tyr_revision": "91095e1",
       "pi_minus_local": 38207
     }
   }

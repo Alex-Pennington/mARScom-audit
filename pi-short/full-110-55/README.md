@@ -8,9 +8,24 @@ The [post-fix qualification](https://github.com/Alex-Pennington/greybeard-pi-clu
 
 The [single primary](https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7894567493) accepted 274 records across 80 boards in nine waves over 55 minutes. Tyr reported zero failed attempts, refusals, invalid or missing results, no swap and 305.5 MiB peak RSS under the 448 MiB cap. One smoke and 91 zero checks passed. All 91 negative controls failed decoding as expected. Of 91 exploratory runs, 79 passed and 12 failed. [Tyr mapped all failures to modem issues](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7894590983). Soak passes are excluded.
 
-Run `python3 -B review_primary.py "$W"` to reproduce [the comparison](primary.json). The pinned manifests have the expected groups. All 12 named failures map to distinct short tasks. Reported manifest and bundle prefixes agree. The public totals cannot establish receipt uniqueness or verify the full job digests. Controller-side verification remains pending.
+Run `python3 -B review_primary.py "$W"` to reproduce [the comparison](primary.json). The pinned manifests have the expected groups. All 12 named failures map to distinct short tasks. Reported manifest and bundle prefixes agree. The [controller comparison](controller.json) independently confirms the exact 274-ID set, full manifest and bundle pins reported by the controller, two identical smoke results on distinct board indices, all 12 short failures and all 91 control ladders. The TSV omits acquisition, EOM and alignment fields, so synchronization verdicts remain reported. Raw receipts stay on the controller.
 
-The [110B control](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7893709797) scored 72,000 errors on Pi. At the 30 dB offset Tyr cites 34,223 on x86 while the [local replay](local-outcomes.json) recorded 33,793. The 430-error reference difference needs matching builds, seeds and step histories before attributing it to architecture. The Pi step history is unavailable. The 110A difference remains 349 errors.
+```sh
+gh api repos/Alex-Pennington/greybeard-pi-cluster/issues/comments/7894855250 --jq .body > aggregate.md
+python3 -B controller.py "$W" aggregate.md
+```
+
+### Matching the x86 revision
+
+The [34,223 figure came from 91095e1](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7894813223). Exclude it from the 740c967 comparison. The 430-error difference across revisions cannot establish a repeatability defect. Rechecking the [development x86 records](local-outcomes.json) with the pinned verifier and their original memory guards reproduced the archived decoded digest. The [x86 steps](x86-steps.json) and Pi primary use seeds 1/1.
+
+| Case | Pi errors | x86 errors | Received digest |
+|---|---:|---:|---|
+| Primary smoke and both clean 110A cases | 0 each | 0 each | All three match |
+| 110A 5 Hz, offset 20 dB | 2,692 | 3,041 | Different |
+| 110B 1 Hz, offset 30 dB | 72,000 | 33,793 | Different |
+
+Earlier steps agreed on error counts and verdicts. The 110B Pi digest equals SHA-256 of the empty byte string. Both controls met their expected failure criterion. The first differing processing stage remains unknown. Neither physical x86 worker is qualified by this development replay.
 
 ## Earlier incomplete retry and architecture discrepancy
 
