@@ -1,0 +1,43 @@
+{
+  "cases": {
+    "smoke": 1,
+    "short": 91,
+    "zero": 91,
+    "knownbad-1": 91,
+    "knownbad-2": 91,
+    "knownbad-3": 91,
+    "omitted-middle": 91,
+    "prior-failure": 91,
+    "wrong-offset": 91,
+    "different-errors": 91,
+    "boolean": 91
+  },
+  "disagreements": 182,
+  "examples": [
+    [
+      "knownbad-2",
+      "110A-4800Z-1fixed",
+      "known-bad SNR -3 is not 7"
+    ],
+    [
+      "knownbad-3",
+      "110A-4800Z-1fixed",
+      "known-bad SNR -13 is not 7"
+    ],
+    [
+      "knownbad-2",
+      "110A-4800Z-2f-2ms-0p5hz",
+      "known-bad SNR 7 is not 17"
+    ],
+    [
+      "knownbad-3",
+      "110A-4800Z-2f-2ms-0p5hz",
+      "known-bad SNR -3 is not 17"
+    ],
+    [
+      "knownbad-2",
+      "110A-2400L-1fixed",
+      "known-bad SNR -10 is not 0"
+    ]
+  ]
+}
