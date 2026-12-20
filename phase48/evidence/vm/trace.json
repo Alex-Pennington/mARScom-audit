@@ -1,0 +1,2129 @@
+{
+  "default": {
+    "batch_misses": 21,
+    "status_spikes": [
+      {
+        "batch": 1,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 2.308222,
+        "max_overlapping_writer_ms": 0.595665
+      },
+      {
+        "batch": 5,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 2.008022,
+        "max_overlapping_writer_ms": 6.006444
+      },
+      {
+        "batch": 5,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 7,
+        "ms": 2.165134,
+        "max_overlapping_writer_ms": 6.006444
+      },
+      {
+        "batch": 5,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 14,
+        "ms": 2.825448,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 20,
+        "ms": 3.449585,
+        "max_overlapping_writer_ms": 0.545876
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 23,
+        "ms": 4.411365,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 17,
+        "ms": 5.625428,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 15,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 72,
+        "ms": 2.604486,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 15,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 64,
+        "ms": 2.867985,
+        "max_overlapping_writer_ms": 5.353305
+      },
+      {
+        "batch": 15,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 74,
+        "ms": 3.31829,
+        "max_overlapping_writer_ms": 0.862118
+      },
+      {
+        "batch": 26,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 9,
+        "ms": 2.476489,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 26,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 62,
+        "ms": 5.944106,
+        "max_overlapping_writer_ms": 7.014995
+      },
+      {
+        "batch": 33,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 2.254121,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 99,
+        "ms": 5.758396,
+        "max_overlapping_writer_ms": 4.420389
+      },
+      {
+        "batch": 52,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 83,
+        "ms": 2.049077,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 2.675812,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 59,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 6,
+        "ms": 2.129267,
+        "max_overlapping_writer_ms": 0.835943
+      },
+      {
+        "batch": 59,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 26,
+        "ms": 4.35955,
+        "max_overlapping_writer_ms": 3.472545
+      },
+      {
+        "batch": 59,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 7,
+        "ms": 5.008873,
+        "max_overlapping_writer_ms": null
+      }
+    ],
+    "delivery_misses": [
+      {
+        "batch": 4,
+        "client": "direct",
+        "metric": "enqueue",
+        "sample": 6,
+        "ms": 10.209557,
+        "max_overlapping_writer_ms": 0.938523,
+        "client_wait_to_ack_ns": 539479,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 3684580,
+            "wall_ns": 6067232,
+            "cpu_ns": 153047,
+            "wait_ns": 583144,
+            "transaction_before_sync_ns": 1013954,
+            "transaction_wait_ns": 583144,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 4,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 98,
+        "ms": 33.291701,
+        "max_overlapping_writer_ms": 7.891399,
+        "client_wait_to_ack_ns": 1425036,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 4982987,
+            "wall_ns": 2988248,
+            "cpu_ns": 70393,
+            "wait_ns": 193726,
+            "transaction_before_sync_ns": 235906,
+            "transaction_wait_ns": 193726,
+            "overlapping_writer_ns": 7891399
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10368301,
+            "wall_ns": 6835992,
+            "cpu_ns": 2509028,
+            "wait_ns": 923538,
+            "transaction_before_sync_ns": 682249,
+            "transaction_wait_ns": 923538,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 21739104,
+            "wall_ns": 3612549,
+            "cpu_ns": 171144,
+            "wait_ns": 70725,
+            "transaction_before_sync_ns": 116386,
+            "transaction_wait_ns": 70725,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 25783465,
+            "wall_ns": 1209534,
+            "cpu_ns": 466290,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 107603,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 26142646,
+            "wall_ns": 1906056,
+            "cpu_ns": 758433,
+            "wait_ns": 275338,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 1579668
+          }
+        ]
+      },
+      {
+        "batch": 4,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 98,
+        "ms": 40.596424,
+        "max_overlapping_writer_ms": 7.891399,
+        "client_wait_to_ack_ns": 1425036,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 4982987,
+            "wall_ns": 2988248,
+            "cpu_ns": 70393,
+            "wait_ns": 193726,
+            "transaction_before_sync_ns": 235906,
+            "transaction_wait_ns": 193726,
+            "overlapping_writer_ns": 7891399
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10368301,
+            "wall_ns": 6835992,
+            "cpu_ns": 2509028,
+            "wait_ns": 923538,
+            "transaction_before_sync_ns": 682249,
+            "transaction_wait_ns": 923538,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 21739104,
+            "wall_ns": 3612549,
+            "cpu_ns": 171144,
+            "wait_ns": 70725,
+            "transaction_before_sync_ns": 116386,
+            "transaction_wait_ns": 70725,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 25783465,
+            "wall_ns": 1209534,
+            "cpu_ns": 466290,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 107603,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 26142646,
+            "wall_ns": 1906056,
+            "cpu_ns": 758433,
+            "wait_ns": 275338,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 1579668
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 33352793,
+            "wall_ns": 2766117,
+            "cpu_ns": 302150,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 91348,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 37164583,
+            "wall_ns": 792475,
+            "cpu_ns": 227708,
+            "wait_ns": 5688,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "enqueue",
+        "sample": 42,
+        "ms": 9.881165,
+        "max_overlapping_writer_ms": 4.412603,
+        "client_wait_to_ack_ns": 2521135,
+        "operations_started_before_observation": [
+          {
+            "stage": "BW",
+            "offset_ns": 3306674,
+            "wall_ns": 6106140,
+            "cpu_ns": 87269,
+            "wait_ns": 2010459,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4412603
+          },
+          {
+            "stage": "enqueue",
+            "offset_ns": 3377870,
+            "wall_ns": 6214008,
+            "cpu_ns": 28472,
+            "wait_ns": 2189293,
+            "transaction_before_sync_ns": 3088383,
+            "transaction_wait_ns": 2526803,
+            "overlapping_writer_ns": 4412603
+          }
+        ]
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 42,
+        "ms": 24.177232,
+        "max_overlapping_writer_ms": 4.412603,
+        "client_wait_to_ack_ns": 2521135,
+        "operations_started_before_observation": [
+          {
+            "stage": "BW",
+            "offset_ns": 3306674,
+            "wall_ns": 6106140,
+            "cpu_ns": 87269,
+            "wait_ns": 2010459,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4412603
+          },
+          {
+            "stage": "enqueue",
+            "offset_ns": 3377870,
+            "wall_ns": 6214008,
+            "cpu_ns": 28472,
+            "wait_ns": 2189293,
+            "transaction_before_sync_ns": 3088383,
+            "transaction_wait_ns": 2526803,
+            "overlapping_writer_ns": 4412603
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10515507,
+            "wall_ns": 952998,
+            "cpu_ns": 195659,
+            "wait_ns": 14191,
+            "transaction_before_sync_ns": 97514,
+            "transaction_wait_ns": 14191,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 13369528,
+            "wall_ns": 5596246,
+            "cpu_ns": 133898,
+            "wait_ns": 311072,
+            "transaction_before_sync_ns": 93398,
+            "transaction_wait_ns": 311072,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 19755736,
+            "wall_ns": 733043,
+            "cpu_ns": 107940,
+            "wait_ns": 18808,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 23938449,
+            "wall_ns": 3859907,
+            "cpu_ns": 153898,
+            "wait_ns": 84014,
+            "transaction_before_sync_ns": 146987,
+            "transaction_wait_ns": 84014,
+            "overlapping_writer_ns": 2190695
+          }
+        ]
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 42,
+        "ms": 40.285571,
+        "max_overlapping_writer_ms": 5.6287,
+        "client_wait_to_ack_ns": 2521135,
+        "operations_started_before_observation": [
+          {
+            "stage": "BW",
+            "offset_ns": 3306674,
+            "wall_ns": 6106140,
+            "cpu_ns": 87269,
+            "wait_ns": 2010459,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4412603
+          },
+          {
+            "stage": "enqueue",
+            "offset_ns": 3377870,
+            "wall_ns": 6214008,
+            "cpu_ns": 28472,
+            "wait_ns": 2189293,
+            "transaction_before_sync_ns": 3088383,
+            "transaction_wait_ns": 2526803,
+            "overlapping_writer_ns": 4412603
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10515507,
+            "wall_ns": 952998,
+            "cpu_ns": 195659,
+            "wait_ns": 14191,
+            "transaction_before_sync_ns": 97514,
+            "transaction_wait_ns": 14191,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 13369528,
+            "wall_ns": 5596246,
+            "cpu_ns": 133898,
+            "wait_ns": 311072,
+            "transaction_before_sync_ns": 93398,
+            "transaction_wait_ns": 311072,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 19755736,
+            "wall_ns": 733043,
+            "cpu_ns": 107940,
+            "wait_ns": 18808,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 23938449,
+            "wall_ns": 3859907,
+            "cpu_ns": 153898,
+            "wait_ns": 84014,
+            "transaction_before_sync_ns": 146987,
+            "transaction_wait_ns": 84014,
+            "overlapping_writer_ns": 2190695
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 28709742,
+            "wall_ns": 5620127,
+            "cpu_ns": 123804,
+            "wait_ns": 362522,
+            "transaction_before_sync_ns": 89312,
+            "transaction_wait_ns": 362522,
+            "overlapping_writer_ns": 5628700
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 37329204,
+            "wall_ns": 3439601,
+            "cpu_ns": 1837021,
+            "wait_ns": 480082,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 10,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 30,
+        "ms": 33.455372,
+        "max_overlapping_writer_ms": 9.355322,
+        "client_wait_to_ack_ns": 2810711,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 561840,
+            "wall_ns": 1028984,
+            "cpu_ns": 107609,
+            "wait_ns": 278783,
+            "transaction_before_sync_ns": 267796,
+            "transaction_wait_ns": 278783,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 2176715,
+            "wall_ns": 1337269,
+            "cpu_ns": 354465,
+            "wait_ns": 14482,
+            "transaction_before_sync_ns": 53519,
+            "transaction_wait_ns": 14482,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 4580600,
+            "wall_ns": 614508,
+            "cpu_ns": 89353,
+            "wait_ns": 5428,
+            "transaction_before_sync_ns": 164653,
+            "transaction_wait_ns": 5428,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 5533608,
+            "wall_ns": 8408394,
+            "cpu_ns": 174539,
+            "wait_ns": 17767,
+            "transaction_before_sync_ns": 190522,
+            "transaction_wait_ns": 17767,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 5723063,
+            "wall_ns": 4191550,
+            "cpu_ns": 82794,
+            "wait_ns": 39178,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 16638044,
+            "wall_ns": 14852286,
+            "cpu_ns": 150112,
+            "wait_ns": 93749,
+            "transaction_before_sync_ns": 132596,
+            "transaction_wait_ns": 93749,
+            "overlapping_writer_ns": 9355322
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 31842070,
+            "wall_ns": 1637348,
+            "cpu_ns": 114569,
+            "wait_ns": 997517,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 10,
+        "client": "control",
+        "metric": "priority_P_enqueue",
+        "sample": 31,
+        "ms": 13.477997,
+        "max_overlapping_writer_ms": 0.795645,
+        "client_wait_to_ack_ns": 1037449,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 7797457,
+            "wall_ns": 5313508,
+            "cpu_ns": 157132,
+            "wait_ns": 33399,
+            "transaction_before_sync_ns": 7547528,
+            "transaction_wait_ns": 69302,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 18,
+        "ms": 22.113674,
+        "max_overlapping_writer_ms": 0.550798,
+        "client_wait_to_ack_ns": 458359,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 2309896,
+            "wall_ns": 2001957,
+            "cpu_ns": 91696,
+            "wait_ns": 14401,
+            "transaction_before_sync_ns": 195148,
+            "transaction_wait_ns": 59588,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 5129145,
+            "wall_ns": 664862,
+            "cpu_ns": 95242,
+            "wait_ns": 255848,
+            "transaction_before_sync_ns": 419049,
+            "transaction_wait_ns": 255848,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 7624796,
+            "wall_ns": 4504843,
+            "cpu_ns": 104455,
+            "wait_ns": 114771,
+            "transaction_before_sync_ns": 239674,
+            "transaction_wait_ns": 114771,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 13726868,
+            "wall_ns": 668968,
+            "cpu_ns": 82924,
+            "wait_ns": 112166,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 20086830,
+            "wall_ns": 768685,
+            "cpu_ns": 122583,
+            "wait_ns": 6455033,
+            "transaction_before_sync_ns": 7642246,
+            "transaction_wait_ns": 6455033,
+            "overlapping_writer_ns": 428573
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 21705901,
+            "wall_ns": 10246042,
+            "cpu_ns": 145334,
+            "wait_ns": 27180,
+            "transaction_before_sync_ns": 139676,
+            "transaction_wait_ns": 27180,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 6,
+        "ms": 32.645552,
+        "max_overlapping_writer_ms": 5.235783,
+        "client_wait_to_ack_ns": 708018,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 442028,
+            "wall_ns": 679574,
+            "cpu_ns": 83163,
+            "wait_ns": 10135,
+            "transaction_before_sync_ns": 234857,
+            "transaction_wait_ns": 37716,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 2313256,
+            "wall_ns": 722924,
+            "cpu_ns": 80560,
+            "wait_ns": 270662,
+            "transaction_before_sync_ns": 303829,
+            "transaction_wait_ns": 270662,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 7217414,
+            "wall_ns": 1886897,
+            "cpu_ns": 1198997,
+            "wait_ns": 18107,
+            "transaction_before_sync_ns": 146366,
+            "transaction_wait_ns": 18107,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 15943731,
+            "wall_ns": 6659996,
+            "cpu_ns": 117276,
+            "wait_ns": 6786303,
+            "transaction_before_sync_ns": 6682098,
+            "transaction_wait_ns": 6786303,
+            "overlapping_writer_ns": 5235783
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 18686272,
+            "wall_ns": 4091793,
+            "cpu_ns": 58236,
+            "wait_ns": 39939,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 5235783
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 27402935,
+            "wall_ns": 3255748,
+            "cpu_ns": 97554,
+            "wait_ns": 16334,
+            "transaction_before_sync_ns": 3350989,
+            "transaction_wait_ns": 921555,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 32315700,
+            "wall_ns": 1086886,
+            "cpu_ns": 94169,
+            "wait_ns": 1490909,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 15,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 90,
+        "ms": 22.294083,
+        "max_overlapping_writer_ms": 0.573567,
+        "client_wait_to_ack_ns": 299803,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 568570,
+            "wall_ns": 717409,
+            "cpu_ns": 291051,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 205593,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 1978242,
+            "wall_ns": 365920,
+            "cpu_ns": 24075,
+            "wait_ns": 110203,
+            "transaction_before_sync_ns": 243510,
+            "transaction_wait_ns": 110203,
+            "overlapping_writer_ns": 493899
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 3138034,
+            "wall_ns": 3616141,
+            "cpu_ns": 106298,
+            "wait_ns": 138314,
+            "transaction_before_sync_ns": 82722,
+            "transaction_wait_ns": 138314,
+            "overlapping_writer_ns": 573567
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 7294132,
+            "wall_ns": 2696352,
+            "cpu_ns": 65027,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 141970,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 7932394,
+            "wall_ns": 2633500,
+            "cpu_ns": 70814,
+            "wait_ns": 69413,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 15961071,
+            "wall_ns": 2996635,
+            "cpu_ns": 109553,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 98946,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 19124883,
+            "wall_ns": 726072,
+            "cpu_ns": 117194,
+            "wait_ns": 24226,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 17,
+        "client": "control",
+        "metric": "enqueue",
+        "sample": 38,
+        "ms": 13.444173,
+        "max_overlapping_writer_ms": 2.496277,
+        "client_wait_to_ack_ns": 6669628,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 2159890,
+            "wall_ns": 9834102,
+            "cpu_ns": 190953,
+            "wait_ns": 58256,
+            "transaction_before_sync_ns": 148420,
+            "transaction_wait_ns": 58256,
+            "overlapping_writer_ns": 2496277
+          }
+        ]
+      },
+      {
+        "batch": 17,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 38,
+        "ms": 46.034191,
+        "max_overlapping_writer_ms": 6.852705,
+        "client_wait_to_ack_ns": 6669628,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 2159890,
+            "wall_ns": 9834102,
+            "cpu_ns": 190953,
+            "wait_ns": 58256,
+            "transaction_before_sync_ns": 148420,
+            "transaction_wait_ns": 58256,
+            "overlapping_writer_ns": 2496277
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 15460521,
+            "wall_ns": 3127789,
+            "cpu_ns": 1025711,
+            "wait_ns": 339011,
+            "transaction_before_sync_ns": 399590,
+            "transaction_wait_ns": 7674230,
+            "overlapping_writer_ns": 6852705
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 32270136,
+            "wall_ns": 7741957,
+            "cpu_ns": 1388778,
+            "wait_ns": 28643,
+            "transaction_before_sync_ns": 109291,
+            "transaction_wait_ns": 28643,
+            "overlapping_writer_ns": 1481242
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 41824660,
+            "wall_ns": 2968949,
+            "cpu_ns": 265604,
+            "wait_ns": 19519,
+            "transaction_before_sync_ns": 1544892,
+            "transaction_wait_ns": 19519,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 42547627,
+            "wall_ns": 1065028,
+            "cpu_ns": 86678,
+            "wait_ns": 32688,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 17,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 38,
+        "ms": 50.260853,
+        "max_overlapping_writer_ms": 6.852705,
+        "client_wait_to_ack_ns": 6669628,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 2159890,
+            "wall_ns": 9834102,
+            "cpu_ns": 190953,
+            "wait_ns": 58256,
+            "transaction_before_sync_ns": 148420,
+            "transaction_wait_ns": 58256,
+            "overlapping_writer_ns": 2496277
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 15460521,
+            "wall_ns": 3127789,
+            "cpu_ns": 1025711,
+            "wait_ns": 339011,
+            "transaction_before_sync_ns": 399590,
+            "transaction_wait_ns": 7674230,
+            "overlapping_writer_ns": 6852705
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 32270136,
+            "wall_ns": 7741957,
+            "cpu_ns": 1388778,
+            "wait_ns": 28643,
+            "transaction_before_sync_ns": 109291,
+            "transaction_wait_ns": 28643,
+            "overlapping_writer_ns": 1481242
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 41824660,
+            "wall_ns": 2968949,
+            "cpu_ns": 265604,
+            "wait_ns": 19519,
+            "transaction_before_sync_ns": 1544892,
+            "transaction_wait_ns": 19519,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 42547627,
+            "wall_ns": 1065028,
+            "cpu_ns": 86678,
+            "wait_ns": 32688,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 46178004,
+            "wall_ns": 1720550,
+            "cpu_ns": 106099,
+            "wait_ns": 15082,
+            "transaction_before_sync_ns": 1053346,
+            "transaction_wait_ns": 15082,
+            "overlapping_writer_ns": 2409619
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 48211727,
+            "wall_ns": 2865382,
+            "cpu_ns": 116343,
+            "wait_ns": 914075,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 17,
+        "client": "control",
+        "metric": "priority_P_enqueue",
+        "sample": 43,
+        "ms": 13.884434,
+        "max_overlapping_writer_ms": 4.241834,
+        "client_wait_to_ack_ns": 3256074,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 6757970,
+            "wall_ns": 6073620,
+            "cpu_ns": 235860,
+            "wait_ns": 90214,
+            "transaction_before_sync_ns": 3437026,
+            "transaction_wait_ns": 90214,
+            "overlapping_writer_ns": 4241834
+          }
+        ]
+      },
+      {
+        "batch": 30,
+        "client": "direct",
+        "metric": "enqueue",
+        "sample": 6,
+        "ms": 9.429068,
+        "max_overlapping_writer_ms": null,
+        "client_wait_to_ack_ns": 2564742,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 987540,
+            "wall_ns": 7974128,
+            "cpu_ns": 127880,
+            "wait_ns": 367004,
+            "transaction_before_sync_ns": 500780,
+            "transaction_wait_ns": 367004,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 46,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 6,
+        "ms": 43.255415,
+        "max_overlapping_writer_ms": 2.270224,
+        "client_wait_to_ack_ns": 3935091,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 23643376,
+            "wall_ns": 2002209,
+            "cpu_ns": 667096,
+            "wait_ns": 191083,
+            "transaction_before_sync_ns": 13294715,
+            "transaction_wait_ns": 718074,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 28854456,
+            "wall_ns": 857827,
+            "cpu_ns": 149983,
+            "wait_ns": 85918,
+            "transaction_before_sync_ns": 240465,
+            "transaction_wait_ns": 85918,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 33103134,
+            "wall_ns": 771234,
+            "cpu_ns": 115420,
+            "wait_ns": 989326,
+            "transaction_before_sync_ns": 1336836,
+            "transaction_wait_ns": 989326,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 34499021,
+            "wall_ns": 577023,
+            "cpu_ns": 56704,
+            "wait_ns": 13370,
+            "transaction_before_sync_ns": 158724,
+            "transaction_wait_ns": 13370,
+            "overlapping_writer_ns": 861332
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 35736114,
+            "wall_ns": 2290214,
+            "cpu_ns": 78366,
+            "wait_ns": 18287,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 36242628,
+            "wall_ns": 4691542,
+            "cpu_ns": 161049,
+            "wait_ns": 1955457,
+            "transaction_before_sync_ns": 132146,
+            "transaction_wait_ns": 1955457,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 41059445,
+            "wall_ns": 593873,
+            "cpu_ns": 91235,
+            "wait_ns": 4316,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "enqueue",
+        "sample": 74,
+        "ms": 9.31519,
+        "max_overlapping_writer_ms": 7.712618,
+        "client_wait_to_ack_ns": 1630843,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 449324,
+            "wall_ns": 7967909,
+            "cpu_ns": 130033,
+            "wait_ns": 15853,
+            "transaction_before_sync_ns": 143593,
+            "transaction_wait_ns": 15853,
+            "overlapping_writer_ns": 7712618
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 9164317,
+            "wall_ns": 490464,
+            "cpu_ns": 74880,
+            "wait_ns": 111937,
+            "transaction_before_sync_ns": 127048,
+            "transaction_wait_ns": 111937,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 42,
+        "ms": 27.044669,
+        "max_overlapping_writer_ms": 3.519099,
+        "client_wait_to_ack_ns": 836939,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 623632,
+            "wall_ns": 4702386,
+            "cpu_ns": 85147,
+            "wait_ns": 16254,
+            "transaction_before_sync_ns": 168009,
+            "transaction_wait_ns": 48642,
+            "overlapping_writer_ns": 3519099
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 6600060,
+            "wall_ns": 4411376,
+            "cpu_ns": 104416,
+            "wait_ns": 14362,
+            "transaction_before_sync_ns": 69052,
+            "transaction_wait_ns": 14362,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 11629734,
+            "wall_ns": 618870,
+            "cpu_ns": 89842,
+            "wait_ns": 42122,
+            "transaction_before_sync_ns": 140537,
+            "transaction_wait_ns": 42122,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 12844624,
+            "wall_ns": 788875,
+            "cpu_ns": 76915,
+            "wait_ns": 216020,
+            "transaction_before_sync_ns": 304319,
+            "transaction_wait_ns": 216020,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 2,
+        "ms": 37.868042,
+        "max_overlapping_writer_ms": 13.816535,
+        "client_wait_to_ack_ns": 3969731,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 2129616,
+            "wall_ns": 856421,
+            "cpu_ns": 126800,
+            "wait_ns": 72347,
+            "transaction_before_sync_ns": 1133524,
+            "transaction_wait_ns": 72347,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 5187569,
+            "wall_ns": 2859574,
+            "cpu_ns": 297791,
+            "wait_ns": 141520,
+            "transaction_before_sync_ns": 63464,
+            "transaction_wait_ns": 141520,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 10005475,
+            "wall_ns": 16453765,
+            "cpu_ns": 248067,
+            "wait_ns": 48992,
+            "transaction_before_sync_ns": 208668,
+            "transaction_wait_ns": 48992,
+            "overlapping_writer_ns": 13816535
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 27847240,
+            "wall_ns": 1189517,
+            "cpu_ns": 137673,
+            "wait_ns": 5508,
+            "transaction_before_sync_ns": 293544,
+            "transaction_wait_ns": 8467,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 30108125,
+            "wall_ns": 606515,
+            "cpu_ns": 97105,
+            "wait_ns": 21472,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 30608449,
+            "wall_ns": 1877693,
+            "cpu_ns": 121551,
+            "wait_ns": 573569,
+            "transaction_before_sync_ns": 135541,
+            "transaction_wait_ns": 573569,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 32659909,
+            "wall_ns": 509873,
+            "cpu_ns": 77265,
+            "wait_ns": 4307,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "priority_P_enqueue",
+        "sample": 7,
+        "ms": 14.207691,
+        "max_overlapping_writer_ms": 12.485017,
+        "client_wait_to_ack_ns": 10155,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 381102,
+            "wall_ns": 12851950,
+            "cpu_ns": 76855,
+            "wait_ns": 60049,
+            "transaction_before_sync_ns": 137413,
+            "transaction_wait_ns": 60049,
+            "overlapping_writer_ns": 12485017
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 14039673,
+            "wall_ns": 1083611,
+            "cpu_ns": 371228,
+            "wait_ns": 236461,
+            "transaction_before_sync_ns": 153186,
+            "transaction_wait_ns": 236461,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      }
+    ],
+    "cycles": 5871,
+    "seconds": 63.062211207999994,
+    "throttles": 0,
+    "hashes": 2528550,
+    "messages": 3200,
+    "slowest_wal_ns": 108371024,
+    "slowest_db_ns": 11161272,
+    "slowest_tx_wait_ns": 25864861
+  },
+  "idle": {
+    "batch_misses": 8,
+    "status_spikes": [
+      {
+        "batch": 3,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 26,
+        "ms": 1.953184,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 35,
+        "ms": 1.977537,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 66,
+        "ms": 3.000976,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 67,
+        "ms": 3.966802,
+        "max_overlapping_writer_ms": 0.86089
+      },
+      {
+        "batch": 12,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 2.139851,
+        "max_overlapping_writer_ms": 2.740637
+      },
+      {
+        "batch": 12,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 7.444886,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 16,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 61,
+        "ms": 2.074619,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 16,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 66,
+        "ms": 3.20258,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 18,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 3.098295,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 18,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 95,
+        "ms": 4.555898,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 18,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 99,
+        "ms": 5.954614,
+        "max_overlapping_writer_ms": 2.206469
+      },
+      {
+        "batch": 18,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 11,
+        "ms": 5.986986,
+        "max_overlapping_writer_ms": 8.005679
+      },
+      {
+        "batch": 18,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 2,
+        "ms": 11.823331,
+        "max_overlapping_writer_ms": 6.550324
+      },
+      {
+        "batch": 19,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 2.651996,
+        "max_overlapping_writer_ms": 1.486446
+      },
+      {
+        "batch": 19,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 26,
+        "ms": 54.494372,
+        "max_overlapping_writer_ms": 55.397304
+      },
+      {
+        "batch": 22,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 71,
+        "ms": 2.539822,
+        "max_overlapping_writer_ms": 3.418841
+      },
+      {
+        "batch": 22,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 75,
+        "ms": 3.639386,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 22,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 57,
+        "ms": 4.041409,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 23,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 48,
+        "ms": 4.021826,
+        "max_overlapping_writer_ms": 2.829695
+      },
+      {
+        "batch": 25,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 32,
+        "ms": 2.854971,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 25,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 61,
+        "ms": 5.156681,
+        "max_overlapping_writer_ms": 2.357912
+      },
+      {
+        "batch": 29,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 3.280902,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 32,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 15,
+        "ms": 3.009235,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 35,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 6,
+        "ms": 2.779447,
+        "max_overlapping_writer_ms": 5.268374
+      },
+      {
+        "batch": 35,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 4,
+        "ms": 3.285915,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 44,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 7,
+        "ms": 6.090345,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 44,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 8,
+        "ms": 8.808804,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 48,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 50,
+        "ms": 2.305467,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 48,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 51,
+        "ms": 5.477804,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 50,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 14,
+        "ms": 2.993142,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 57,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 5,
+        "ms": 2.245373,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 57,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 8,
+        "ms": 3.747224,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 60,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 81,
+        "ms": 3.571612,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 64,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 77,
+        "ms": 2.294105,
+        "max_overlapping_writer_ms": 9.100306
+      },
+      {
+        "batch": 64,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 86,
+        "ms": 2.446401,
+        "max_overlapping_writer_ms": 9.100306
+      },
+      {
+        "batch": 64,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 75,
+        "ms": 3.882519,
+        "max_overlapping_writer_ms": null
+      },
+      {
+        "batch": 64,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 63,
+        "ms": 88.418458,
+        "max_overlapping_writer_ms": 82.328338
+      }
+    ],
+    "delivery_misses": [
+      {
+        "batch": 12,
+        "client": "direct",
+        "metric": "priority_P_enqueue",
+        "sample": 43,
+        "ms": 13.48726,
+        "max_overlapping_writer_ms": 4.716968,
+        "client_wait_to_ack_ns": 927448,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 7699469,
+            "wall_ns": 4426717,
+            "cpu_ns": 1035836,
+            "wait_ns": 31036,
+            "transaction_before_sync_ns": 2630043,
+            "transaction_wait_ns": 31036,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 16,
+        "client": "control",
+        "metric": "enqueue",
+        "sample": 66,
+        "ms": 11.644306,
+        "max_overlapping_writer_ms": 4.066756,
+        "client_wait_to_ack_ns": 4281111,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 469774,
+            "wall_ns": 3651933,
+            "cpu_ns": 88681,
+            "wait_ns": 11287,
+            "transaction_before_sync_ns": 191943,
+            "transaction_wait_ns": 11287,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 4724994,
+            "wall_ns": 1247041,
+            "cpu_ns": 739976,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 43585,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4066756
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 11528836,
+            "wall_ns": 8300809,
+            "cpu_ns": 149512,
+            "wait_ns": 32808,
+            "transaction_before_sync_ns": 86148,
+            "transaction_wait_ns": 32808,
+            "overlapping_writer_ns": 1220503
+          }
+        ]
+      },
+      {
+        "batch": 16,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 66,
+        "ms": 24.642102,
+        "max_overlapping_writer_ms": 4.066756,
+        "client_wait_to_ack_ns": 4281111,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 469774,
+            "wall_ns": 3651933,
+            "cpu_ns": 88681,
+            "wait_ns": 11287,
+            "transaction_before_sync_ns": 191943,
+            "transaction_wait_ns": 11287,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 4724994,
+            "wall_ns": 1247041,
+            "cpu_ns": 739976,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 43585,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4066756
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 11528836,
+            "wall_ns": 8300809,
+            "cpu_ns": 149512,
+            "wait_ns": 32808,
+            "transaction_before_sync_ns": 86148,
+            "transaction_wait_ns": 32808,
+            "overlapping_writer_ns": 1220503
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 22692653,
+            "wall_ns": 1190628,
+            "cpu_ns": 68462,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 311110,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 23498242,
+            "wall_ns": 553407,
+            "cpu_ns": 84125,
+            "wait_ns": 110994,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 16,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 66,
+        "ms": 30.447474,
+        "max_overlapping_writer_ms": 4.066756,
+        "client_wait_to_ack_ns": 4281111,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 469774,
+            "wall_ns": 3651933,
+            "cpu_ns": 88681,
+            "wait_ns": 11287,
+            "transaction_before_sync_ns": 191943,
+            "transaction_wait_ns": 11287,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 4724994,
+            "wall_ns": 1247041,
+            "cpu_ns": 739976,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 43585,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 4066756
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 11528836,
+            "wall_ns": 8300809,
+            "cpu_ns": 149512,
+            "wait_ns": 32808,
+            "transaction_before_sync_ns": 86148,
+            "transaction_wait_ns": 32808,
+            "overlapping_writer_ns": 1220503
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 22692653,
+            "wall_ns": 1190628,
+            "cpu_ns": 68462,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 311110,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 23498242,
+            "wall_ns": 553407,
+            "cpu_ns": 84125,
+            "wait_ns": 110994,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 24893102,
+            "wall_ns": 2381802,
+            "cpu_ns": 235359,
+            "wait_ns": 3014,
+            "transaction_before_sync_ns": 130984,
+            "transaction_wait_ns": 3014,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 27476972,
+            "wall_ns": 483524,
+            "cpu_ns": 77296,
+            "wait_ns": 20170,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 19,
+        "client": "direct",
+        "metric": "enqueue",
+        "sample": 74,
+        "ms": 10.723917,
+        "max_overlapping_writer_ms": 5.875471,
+        "client_wait_to_ack_ns": 1968568,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 3334059,
+            "wall_ns": 3393531,
+            "cpu_ns": 82763,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 307434,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 5875471
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10042330,
+            "wall_ns": 6878628,
+            "cpu_ns": 132025,
+            "wait_ns": 175951,
+            "transaction_before_sync_ns": 66879,
+            "transaction_wait_ns": 175951,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 19,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 74,
+        "ms": 24.987551,
+        "max_overlapping_writer_ms": 5.875471,
+        "client_wait_to_ack_ns": 1968568,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 3334059,
+            "wall_ns": 3393531,
+            "cpu_ns": 82763,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 307434,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 5875471
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 10042330,
+            "wall_ns": 6878628,
+            "cpu_ns": 132025,
+            "wait_ns": 175951,
+            "transaction_before_sync_ns": 66879,
+            "transaction_wait_ns": 175951,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 17906193,
+            "wall_ns": 2282341,
+            "cpu_ns": 451771,
+            "wait_ns": 21923,
+            "transaction_before_sync_ns": 103132,
+            "transaction_wait_ns": 21923,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 21160439,
+            "wall_ns": 1036511,
+            "cpu_ns": 334827,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 164903,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 21585417,
+            "wall_ns": 1884192,
+            "cpu_ns": 186736,
+            "wait_ns": 89743,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 22661466,
+            "wall_ns": 1741171,
+            "cpu_ns": 48171,
+            "wait_ns": 764352,
+            "transaction_before_sync_ns": 40259,
+            "transaction_wait_ns": 764352,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 24552158,
+            "wall_ns": 1035890,
+            "cpu_ns": 141050,
+            "wait_ns": 15172,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 29,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 30,
+        "ms": 35.930158,
+        "max_overlapping_writer_ms": 14.658127,
+        "client_wait_to_ack_ns": 159667,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 843026,
+            "wall_ns": 1513306,
+            "cpu_ns": 145325,
+            "wait_ns": 93098,
+            "transaction_before_sync_ns": 491226,
+            "transaction_wait_ns": 93098,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 4166667,
+            "wall_ns": 2200551,
+            "cpu_ns": 283500,
+            "wait_ns": 529695,
+            "transaction_before_sync_ns": 506699,
+            "transaction_wait_ns": 529695,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 7324823,
+            "wall_ns": 2299868,
+            "cpu_ns": 236451,
+            "wait_ns": 220316,
+            "transaction_before_sync_ns": 117133,
+            "transaction_wait_ns": 220316,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 11619488,
+            "wall_ns": 1758739,
+            "cpu_ns": 83804,
+            "wait_ns": 779184,
+            "transaction_before_sync_ns": 598454,
+            "transaction_wait_ns": 779184,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 12100970,
+            "wall_ns": 10526423,
+            "cpu_ns": 88642,
+            "wait_ns": 8280468,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 14658127
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 26275674,
+            "wall_ns": 3458479,
+            "cpu_ns": 124214,
+            "wait_ns": 23155,
+            "transaction_before_sync_ns": 121059,
+            "transaction_wait_ns": 23155,
+            "overlapping_writer_ns": 14658127
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 30050851,
+            "wall_ns": 1297928,
+            "cpu_ns": 670164,
+            "wait_ns": 2143,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      },
+      {
+        "batch": 35,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 78,
+        "ms": 21.126407,
+        "max_overlapping_writer_ms": 3.926103,
+        "client_wait_to_ack_ns": 2689555,
+        "operations_started_before_observation": [
+          {
+            "stage": "enqueue",
+            "offset_ns": 581528,
+            "wall_ns": 3083384,
+            "cpu_ns": 103363,
+            "wait_ns": 57686,
+            "transaction_before_sync_ns": 235718,
+            "transaction_wait_ns": 57686,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "dispatch",
+            "offset_ns": 5863446,
+            "wall_ns": 4306860,
+            "cpu_ns": 138765,
+            "wait_ns": 31817,
+            "transaction_before_sync_ns": 60008,
+            "transaction_wait_ns": 31817,
+            "overlapping_writer_ns": 3926103
+          },
+          {
+            "stage": "receive",
+            "offset_ns": 11957537,
+            "wall_ns": 2103945,
+            "cpu_ns": 195161,
+            "wait_ns": 162921,
+            "transaction_before_sync_ns": 256488,
+            "transaction_wait_ns": 162921,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "sent",
+            "offset_ns": 15302353,
+            "wall_ns": 1486273,
+            "cpu_ns": 206153,
+            "wait_ns": 280566,
+            "transaction_before_sync_ns": 105917,
+            "transaction_wait_ns": 280566,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 15370904,
+            "wall_ns": 1388939,
+            "cpu_ns": 253545,
+            "wait_ns": 37947,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "ack",
+            "offset_ns": 18392472,
+            "wall_ns": 491045,
+            "cpu_ns": 82952,
+            "wait_ns": 0,
+            "transaction_before_sync_ns": 172935,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          },
+          {
+            "stage": "BW",
+            "offset_ns": 19006528,
+            "wall_ns": 915501,
+            "cpu_ns": 91635,
+            "wait_ns": 13620,
+            "transaction_before_sync_ns": 0,
+            "transaction_wait_ns": 0,
+            "overlapping_writer_ns": 0
+          }
+        ]
+      }
+    ],
+    "cycles": 6049,
+    "seconds": 65.131925645,
+    "throttles": 0,
+    "hashes": 2553487,
+    "messages": 3200,
+    "slowest_wal_ns": 63054788,
+    "slowest_db_ns": 4066909,
+    "slowest_tx_wait_ns": 20420053
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "sha256": {
+    "measurements.jsonl": "89ff12f6d721d508428e36900638e9d28a2a203a01794e225a05664d1a886310",
+    "decisions.txt": "c85f83785c2109a7b44dd315319f68ead9626c8d183b8834065a08be571c82e3",
+    "qualification.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "trace.jsonl": "1fe1c2d302eaae690d43f8ee5aa42d8cc0d8928edc53ed7d5785a568f9780d15",
+    "trace.json": "0288627640663a25c7f7f4b1f5161ebb8bd719834163db9eb42255a7dd408ef7"
+  },
+  "release": {
+    "measurements_sha256": "89ff12f6d721d508428e36900638e9d28a2a203a01794e225a05664d1a886310",
+    "reported_binary_sha256": "50447bd10eb95b56685eb811a4f89ecade650d7e0c15df4ddf32885ad417cbeb",
+    "limits_ms": {
+      "enqueue": 9.309444,
+      "inbox": 20.819561,
+      "frame_ack": 27.85116,
+      "priority_P_enqueue": 11.793427,
+      "status_median_ms": 1.6435,
+      "status_p95_ms": 1.946039
+    },
+    "trials": [
+      {
+        "trial": 1,
+        "batch_misses": {
+          "enqueue": 4,
+          "inbox": 6,
+          "frame_ack": 5,
+          "priority_P_enqueue": 0,
+          "status_median_ms": 0,
+          "status_p95_ms": 2
+        },
+        "worst_ms": {
+          "enqueue": 11.395577,
+          "inbox": 25.480539,
+          "frame_ack": 58.538659,
+          "priority_P_enqueue": 10.26602,
+          "status_median_ms": 0.30299699999999996,
+          "status_p95_ms": 4.260023
+        },
+        "individual_misses": 34,
+        "peak_status_ms": 11.584381,
+        "passed": false
+      },
+      {
+        "trial": 2,
+        "batch_misses": {
+          "enqueue": 1,
+          "inbox": 1,
+          "frame_ack": 2,
+          "priority_P_enqueue": 0,
+          "status_median_ms": 0,
+          "status_p95_ms": 1
+        },
+        "worst_ms": {
+          "enqueue": 9.343928,
+          "inbox": 34.618393,
+          "frame_ack": 46.335253,
+          "priority_P_enqueue": 11.466761,
+          "status_median_ms": 0.326319,
+          "status_p95_ms": 2.020255
+        },
+        "individual_misses": 24,
+        "peak_status_ms": 16.02377,
+        "passed": false
+      }
+    ],
+    "passed": false
+  },
+  "diagnostic": {
+    "default": {
+      "sync_by_stage": {
+        "AD": {
+          "n": 32,
+          "p95_ms": 3.308869,
+          "max_ms": 11.161272,
+          "over_5ms": 1
+        },
+        "AW": {
+          "n": 123,
+          "p95_ms": 4.729175,
+          "max_ms": 9.694867,
+          "over_5ms": 6
+        },
+        "BW": {
+          "n": 6334,
+          "p95_ms": 3.354313,
+          "max_ms": 91.192347,
+          "over_5ms": 140
+        },
+        "ack": {
+          "n": 3205,
+          "p95_ms": 2.926152,
+          "max_ms": 108.371024,
+          "over_5ms": 52
+        },
+        "dispatch": {
+          "n": 3228,
+          "p95_ms": 2.4713,
+          "max_ms": 28.915581,
+          "over_5ms": 38
+        },
+        "enqueue": {
+          "n": 3224,
+          "p95_ms": 2.858249,
+          "max_ms": 38.614415,
+          "over_5ms": 62
+        },
+        "receive": {
+          "n": 3200,
+          "p95_ms": 2.378778,
+          "max_ms": 16.453765,
+          "over_5ms": 29
+        },
+        "sent": {
+          "n": 3111,
+          "p95_ms": 3.376618,
+          "max_ms": 32.113035,
+          "over_5ms": 65
+        }
+      },
+      "delivery_client_wait": {
+        "n": 3200,
+        "p95_ms": 2.141261,
+        "max_ms": 11.757699,
+        "over_5ms": 18
+      },
+      "wal_cpu": {
+        "n": 22425,
+        "p95_ms": 0.263191,
+        "max_ms": 33.435187,
+        "over_5ms": 9
+      },
+      "wal_scheduler": {
+        "n": 22425,
+        "p95_ms": 0.794297,
+        "max_ms": 25.864861,
+        "over_5ms": 18
+      },
+      "tx_wait_to_sync": {
+        "n": 15968,
+        "p95_ms": 0.80201,
+        "max_ms": 25.864861,
+        "over_5ms": 14
+      }
+    },
+    "idle": {
+      "sync_by_stage": {
+        "AD": {
+          "n": 34,
+          "p95_ms": 3.479,
+          "max_ms": 4.066909,
+          "over_5ms": 0
+        },
+        "AW": {
+          "n": 152,
+          "p95_ms": 4.144681,
+          "max_ms": 10.021454,
+          "over_5ms": 3
+        },
+        "BW": {
+          "n": 6337,
+          "p95_ms": 3.505129,
+          "max_ms": 59.81525,
+          "over_5ms": 145
+        },
+        "ack": {
+          "n": 3208,
+          "p95_ms": 3.25053,
+          "max_ms": 63.054788,
+          "over_5ms": 50
+        },
+        "dispatch": {
+          "n": 3225,
+          "p95_ms": 2.739205,
+          "max_ms": 22.278252,
+          "over_5ms": 46
+        },
+        "enqueue": {
+          "n": 3222,
+          "p95_ms": 2.915166,
+          "max_ms": 23.197287,
+          "over_5ms": 45
+        },
+        "receive": {
+          "n": 3200,
+          "p95_ms": 2.59897,
+          "max_ms": 17.014129,
+          "over_5ms": 32
+        },
+        "sent": {
+          "n": 3085,
+          "p95_ms": 3.417426,
+          "max_ms": 19.282695,
+          "over_5ms": 53
+        }
+      },
+      "delivery_client_wait": {
+        "n": 3200,
+        "p95_ms": 2.205887,
+        "max_ms": 29.184628,
+        "over_5ms": 13
+      },
+      "wal_cpu": {
+        "n": 22429,
+        "p95_ms": 0.305803,
+        "max_ms": 56.705006,
+        "over_5ms": 6
+      },
+      "wal_scheduler": {
+        "n": 22429,
+        "p95_ms": 0.847775,
+        "max_ms": 20.420053,
+        "over_5ms": 17
+      },
+      "tx_wait_to_sync": {
+        "n": 15940,
+        "p95_ms": 0.831553,
+        "max_ms": 20.420053,
+        "over_5ms": 9
+      }
+    }
+  },
+  "arms": {
+    "default": {
+      "batch_misses": 21,
+      "status_spikes": 19,
+      "delivery_misses": 21,
+      "messages": 3200,
+      "cycles_s": 93.099,
+      "hashes_s": 40096.12
+    },
+    "idle": {
+      "batch_misses": 8,
+      "status_spikes": 37,
+      "delivery_misses": 8,
+      "messages": 3200,
+      "cycles_s": 92.873,
+      "hashes_s": 39204.844
+    }
+  }
+}

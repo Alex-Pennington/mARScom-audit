@@ -2,6 +2,7 @@ from pathlib import Path
 import unittest
 from analyze import messages, lines
 from verify import score
+from ledger import union
 
 class Guard(unittest.TestCase):
     @classmethod
@@ -18,6 +19,10 @@ class Guard(unittest.TestCase):
         for k in ('sync48','client_ns','endpoints'):
             with self.assertRaisesRegex(ValueError,'diagnostic'):
                 score('local',[dict(b,**{k:[]}) for b in rows],idle_io=True)
+
+    def test_union(self):
+        self.assertEqual(union([(40,60),(0,20),(10,25),(15,18),(60,65)]),50)
+        self.assertEqual(union([]),0)
 
     def test_transaction_bounds(self):
         b = dict(times=[0,1,5001],delivery_client_ns=[[0,0]]*100,
