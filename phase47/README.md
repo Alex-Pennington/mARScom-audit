@@ -34,3 +34,9 @@ test "$rc" = 1 && cmp checked.json phase47/gangleri-summary.json
 ```
 
 Both uninstrumented passes failed. All five diagnostic delivery misses overlapped a logged competing write operation, four in batch 4. None of the three diagnostic status spikes overlapped one. This distinction does not identify a cause for any particular release miss.
+
+## Extended diagnostic
+
+The extended pilot uses four complete copies of the balanced plan, 32 batches per I/O policy. It records Linux thread scheduler wait and thread CPU counters around each of the 100 status intervals. The counter reads bracket the timer and include their own overhead. Counter deltas can exceed the measured interval and must not be subtracted to infer server time. Zero scheduler wait may also reflect unavailable scheduler accounting. The client timestamps, policy and order remain checked, and any record containing diagnostic fields is ineligible for release scoring.
+
+`python3 -B phase47/extended.py extended.jsonl` regenerates the diagnostic summary. Checks on the unmodified release still use phase46confirm/verify.py.

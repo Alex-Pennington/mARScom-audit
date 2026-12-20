@@ -1,6 +1,8 @@
 """Diagnostic only. Retain the monotonic clock readings used by the real clients."""
 from pathlib import Path
 import sys
+import os
+import time
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -16,20 +18,43 @@ def observe(root, mark):
     clock = pairs.clock
     phoenix = pairs.phoenix
     last = None
+    scheduling = os.environ.get('MARS47_CLIENT_TIMING') == '1'
+    counters = []
+    before = None
+
+    def snapshot():
+        wait = int(Path('/proc/thread-self/schedstat').read_text().split()[1])
+        return wait, time.thread_time_ns()
 
     def timed():
-        nonlocal last
-        last = clock()
+        nonlocal last, before
+        # Only the initial 100 status calls use exactly two clock reads.
+        if scheduling and len(counters) < 100:
+            if before is None:
+                before = snapshot()
+                last = clock()
+            else:
+                last = clock()
+                after = snapshot()
+                counters.append([after[i]-before[i] for i in (0,1)])
+                before = None
+        else:
+            last = clock()
         return last
 
     def measured(root, sim, linked, record, repeats):
         def capture(stage, *args, **kwargs):
+            if scheduling and stage == 'status':
+                if len(counters) != len(ends[stage])+1 or before is not None:
+                    raise RuntimeError('status clock pairing changed')
             ends[stage].append(round(last*1e9))
             record(stage, *args, **kwargs)
         return phoenix(root, sim, linked, capture, repeats)
 
     with patch.object(pairs, 'clock', timed), patch.object(pairs, 'phoenix', measured):
         result = release(root, mark)
+    if scheduling:
+        result['client_ns'] = counters
     result['endpoints'] = ends
     return result
 

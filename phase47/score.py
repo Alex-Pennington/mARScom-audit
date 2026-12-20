@@ -9,10 +9,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'phase46confirm'))
 from gangleri import limits, require, lines
 
 
-def analyze(rows):
-    require(len(rows) == len(plan) and len({b['binary'] for b in rows}) == 1, 'incomplete or mixed')
+def analyze(rows, *, schedule=plan):
+    require(len(rows) == len(schedule) and len({b['binary'] for b in rows}) == 1, 'incomplete or mixed')
     result = {}
-    for i, (b, (mode, idle)) in enumerate(zip(rows, plan), 1):
+    for i, (b, (mode, idle)) in enumerate(zip(rows, schedule), 1):
         require(b['probe'] == dict(mode=mode, position=i, diagnostic=True), 'wrong order')
         require(b.get('writer_io') == ('idle' if idle else None), 'wrong IO policy')
         require(b['cpus'] == [2,3] and b['slice_ns'] == 100000 and
