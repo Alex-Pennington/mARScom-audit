@@ -13,11 +13,11 @@ limits = dict(enqueue=9.309444, inbox=20.819561, frame_ack=27.851160,
               priority_P_enqueue=11.793427, status_median_ms=1.643500, status_p95_ms=1.946039)
 
 
-def check(folder, *, expected_source=source, expected_digest=digest):
+def check(folder, *, expected_source=source, expected_digest=digest, idle_io=False):
     path = folder / 'measurements.jsonl'
     require(hashlib.sha256(path.read_bytes()).hexdigest() == expected_source, 'unexpected input')
     rows = lines(path)
-    official = score('local', rows, expected_digest)
+    official = score('local', rows, expected_digest, idle_io=idle_io)
     decisions = []
     passes = []
     for i, trial in enumerate(official['trials'], 1):

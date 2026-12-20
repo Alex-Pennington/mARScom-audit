@@ -12,7 +12,7 @@ from phase43.verify import hosts, lines, misses, release, require, spikes
 from phase43.collect import order
 
 
-def score(host, rows, digest=None):
+def score(host, rows, digest=None, *, idle_io=False):
     require(len(rows)==2*len(order)==64,'two complete trials required')
     binary=rows[0]['binary']
     require(bool(re.fullmatch('[a-f0-9]{64}',binary)) and
@@ -23,7 +23,12 @@ def score(host, rows, digest=None):
     hz=rows[0]['probe']['hz']
     require(type(hz) is int and hz>0,'clock rate')
     for i,row in enumerate(rows):
-        require('endpoints' not in row and 'writer_io' not in row, 'diagnostic batch')
+        require(not {'endpoints','sync48','client_ns'}.intersection(row)
+                and not row['probe'].get('diagnostic'), 'diagnostic batch')
+        if idle_io:
+            require(row.get('writer_io') == 'idle', 'expected idle writer IO')
+        else:
+            require('writer_io' not in row, 'diagnostic batch')
         p=row['probe']
         require(row['binary']==binary and p['session']==session,'mixed session or build')
         require((p['trial'],p['position'],p['mode'])==(i//32+1,i%32+1,order[i%32]),'batch order')

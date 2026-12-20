@@ -1,0 +1,44 @@
+"""Instrument only the synthetic pair. Record timestamps, never messages or paths."""
+import os
+from pathlib import Path
+import subprocess
+import sys
+from unittest.mock import patch
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from phase47 import observe
+
+original = observe.observe
+spawn = subprocess.Popen
+
+
+def traced(root, mark):
+    with os.fdopen(os.memfd_create('sync48'), 'w+b') as log:
+        def station(argv, **kw):
+            if argv[0] != root/'bP/appliance-core' or '--loopback-pair' not in argv:
+                raise RuntimeError('expected synthetic pair')
+            kw['env'] = dict(kw['env'], LD_PRELOAD=os.environ['TRACE48_LIBRARY'])
+            return spawn(argv, stderr=log, **kw)
+        with patch.object(subprocess, 'Popen', station):
+            result = original(root, mark)
+        log.seek(0)
+        events = []
+        for line in log:
+            if line.startswith(b'SYNC48 '):
+                _, side, kind, a, b, cpu, wait, rc, tag, pre, total = line.decode().split()
+                if int(rc) or int(wait)<0:
+                    raise RuntimeError('failed sync or missing scheduler data')
+                events.append([side+kind, int(a), int(b), int(cpu), int(wait), tag, int(pre), int(total)])
+        if not events:
+            raise RuntimeError('no SQLite sync events')
+        result['sync48'] = sorted(events,key=lambda e:e[1])
+        return result
+
+
+def main(direct=False):
+    with patch.object(observe,'observe',traced):
+        observe.main(direct)
+
+
+if __name__ == '__main__':
+    main()

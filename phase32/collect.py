@@ -115,6 +115,9 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             result=json.loads(subprocess.check_output([*foreground,'trial',root,*paths]))
             if idle_io:
                 result['writer_io']='idle'
+            for event in result.get('sync48', []):
+                event[1] -= start
+                event[2] -= start
             if 'endpoints' in result:
                 result['endpoints']={k:[v-start for v in seq] for k,seq in result['endpoints'].items()}
             if slice_tool:

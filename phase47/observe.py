@@ -21,13 +21,15 @@ def observe(root, mark):
     scheduling = os.environ.get('MARS47_CLIENT_TIMING') == '1'
     counters = []
     before = None
+    delivery = [] if scheduling and 'TRACE48_LIBRARY' in os.environ else None
+    start_counters = None
 
     def snapshot():
         wait = int(Path('/proc/thread-self/schedstat').read_text().split()[1])
         return wait, time.thread_time_ns()
 
     def timed():
-        nonlocal last, before
+        nonlocal last, before, start_counters
         # Only the initial 100 status calls use exactly two clock reads.
         if scheduling and len(counters) < 100:
             if before is None:
@@ -39,11 +41,18 @@ def observe(root, mark):
                 counters.append([after[i]-before[i] for i in (0,1)])
                 before = None
         else:
+            if delivery is not None and start_counters is None:
+                start_counters = snapshot()
             last = clock()
         return last
 
     def measured(root, sim, linked, record, repeats):
         def capture(stage, *args, **kwargs):
+            nonlocal start_counters
+            if delivery is not None and stage == 'frame_ack':
+                final = snapshot()
+                delivery.append([final[i]-start_counters[i] for i in (0,1)])
+                start_counters = None
             if scheduling and stage == 'status':
                 if len(counters) != len(ends[stage])+1 or before is not None:
                     raise RuntimeError('status clock pairing changed')
@@ -55,6 +64,8 @@ def observe(root, mark):
         result = release(root, mark)
     if scheduling:
         result['client_ns'] = counters
+    if delivery is not None:
+        result['delivery_client_ns'] = delivery
     result['endpoints'] = ends
     return result
 
