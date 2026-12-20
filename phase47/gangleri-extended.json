@@ -1,0 +1,248 @@
+{
+  "default": {
+    "batch_misses": 17,
+    "status_spikes": [
+      {
+        "batch": 37,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 11,
+        "ms": 2.003264,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 1896323,
+        "client_cpu_ns": 155519
+      },
+      {
+        "batch": 40,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 65,
+        "ms": 2.230683,
+        "max_overlapping_writer_ms": 0.844662,
+        "client_wait_ns": 2091918,
+        "client_cpu_ns": 189502
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 46,
+        "ms": 2.675064,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 4007585,
+        "client_cpu_ns": 296787
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 40,
+        "ms": 2.341629,
+        "max_overlapping_writer_ms": 1.613401,
+        "client_wait_ns": 2069448,
+        "client_cpu_ns": 192857
+      }
+    ],
+    "delivery_misses": [
+      {
+        "batch": 4,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 10,
+        "ms": 23.883211,
+        "max_overlapping_writer_ms": 7.02172
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 82,
+        "ms": 24.763175,
+        "max_overlapping_writer_ms": 8.025543
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 42,
+        "ms": 30.874336,
+        "max_overlapping_writer_ms": 1.70224
+      },
+      {
+        "batch": 11,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 10,
+        "ms": 27.857181,
+        "max_overlapping_writer_ms": 1.387885
+      },
+      {
+        "batch": 14,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 18,
+        "ms": 20.83764,
+        "max_overlapping_writer_ms": 8.897716
+      },
+      {
+        "batch": 30,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 26,
+        "ms": 21.010071,
+        "max_overlapping_writer_ms": 2.112262
+      },
+      {
+        "batch": 40,
+        "client": "control",
+        "metric": "enqueue",
+        "sample": 26,
+        "ms": 13.960276,
+        "max_overlapping_writer_ms": 7.71806
+      },
+      {
+        "batch": 40,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 22,
+        "ms": 54.76606,
+        "max_overlapping_writer_ms": 13.347488
+      },
+      {
+        "batch": 40,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 34,
+        "ms": 60.076584,
+        "max_overlapping_writer_ms": 11.072946
+      },
+      {
+        "batch": 40,
+        "client": "control",
+        "metric": "priority_P_enqueue",
+        "sample": 27,
+        "ms": 14.028156,
+        "max_overlapping_writer_ms": 8.677629
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "enqueue",
+        "sample": 42,
+        "ms": 14.93404,
+        "max_overlapping_writer_ms": 6.787386
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 54,
+        "ms": 43.216351,
+        "max_overlapping_writer_ms": 7.658274
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 50,
+        "ms": 57.095735,
+        "max_overlapping_writer_ms": 9.776111
+      },
+      {
+        "batch": 53,
+        "client": "direct",
+        "metric": "priority_P_enqueue",
+        "sample": 43,
+        "ms": 16.400845,
+        "max_overlapping_writer_ms": 8.087582
+      },
+      {
+        "batch": 62,
+        "client": "direct",
+        "metric": "inbox",
+        "sample": 38,
+        "ms": 21.597216,
+        "max_overlapping_writer_ms": 1.528793
+      },
+      {
+        "batch": 62,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 54,
+        "ms": 29.62546,
+        "max_overlapping_writer_ms": 1.681907
+      },
+      {
+        "batch": 62,
+        "client": "direct",
+        "metric": "priority_P_enqueue",
+        "sample": 27,
+        "ms": 12.322631,
+        "max_overlapping_writer_ms": null
+      }
+    ],
+    "cycles": 7325,
+    "seconds": 82.391778447,
+    "throttles": 0,
+    "hashes": 1102855,
+    "nonzero_wait_calls": 2040
+  },
+  "idle": {
+    "batch_misses": 2,
+    "status_spikes": [
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 62,
+        "ms": 2.020698,
+        "max_overlapping_writer_ms": 1.565156,
+        "client_wait_ns": 2680567,
+        "client_cpu_ns": 159861
+      },
+      {
+        "batch": 57,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 10.181528,
+        "max_overlapping_writer_ms": 0.826754,
+        "client_wait_ns": 13674,
+        "client_cpu_ns": 240061
+      },
+      {
+        "batch": 61,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 2.14401,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 0,
+        "client_cpu_ns": 168968
+      }
+    ],
+    "delivery_misses": [
+      {
+        "batch": 22,
+        "client": "direct",
+        "metric": "frame_ack",
+        "sample": 66,
+        "ms": 33.940298,
+        "max_overlapping_writer_ms": 6.172605
+      },
+      {
+        "batch": 57,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 94,
+        "ms": 20.987997,
+        "max_overlapping_writer_ms": 2.261104
+      }
+    ],
+    "cycles": 7169,
+    "seconds": 79.50269883099999,
+    "throttles": 0,
+    "hashes": 1068246,
+    "nonzero_wait_calls": 1852
+  }
+}

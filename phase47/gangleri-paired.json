@@ -1,0 +1,51 @@
+{
+  "arms": {
+    "default": {
+      "batch_misses": 17,
+      "delivery_misses": 17,
+      "passing": {
+        "total": 3196,
+        "control": 1598,
+        "wait_ge_1ms": 29,
+        "cpu_ge_1ms": 0,
+        "counters_exceed_elapsed": 1922
+      },
+      "spikes": {
+        "total": 4,
+        "control": 2,
+        "wait_ge_1ms": 4,
+        "cpu_ge_1ms": 0,
+        "counters_exceed_elapsed": 3
+      },
+      "spikes_without_logged_overlap": 2,
+      "writer_cycles_s": 88.905,
+      "writer_hashes_s": 13385.498
+    },
+    "idle": {
+      "batch_misses": 2,
+      "delivery_misses": 2,
+      "passing": {
+        "total": 3197,
+        "control": 1599,
+        "wait_ge_1ms": 26,
+        "cpu_ge_1ms": 0,
+        "counters_exceed_elapsed": 1732
+      },
+      "spikes": {
+        "total": 3,
+        "control": 1,
+        "wait_ge_1ms": 1,
+        "cpu_ge_1ms": 0,
+        "counters_exceed_elapsed": 1
+      },
+      "spikes_without_logged_overlap": 1,
+      "writer_cycles_s": 90.173,
+      "writer_hashes_s": 13436.6
+    }
+  },
+  "status_pairs": {
+    "default_fewer": 3,
+    "idle_fewer": 4,
+    "equal": 25
+  }
+}

@@ -42,3 +42,15 @@ The extended pilot uses four complete copies of the balanced plan, 32 batches pe
 `python3 -B phase47/extended.py extended.jsonl` regenerates the diagnostic summary. Checks on the unmodified release still use phase46confirm/verify.py.
 
 For the local VM run, execute `python3 -B phase47/paired.py phase47/evidence/extended.jsonl phase47/evidence/extended.json` and compare to [paired.json](evidence/paired.json). This verifies the complete diagnostic summary before counting which arm had fewer status spikes in each adjacent pair. The 1 ms counter breakdown is descriptive only. Pass and fail decisions use the original 1.946039 ms status limit. Use `python3 -B phase47/test_extended.py` for malformed counters, incomplete input and rotation checks.
+
+## Gangleri extended check
+
+The [extended run](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7885593217) used the same reported executable digest as the two qualification passes. Against the restricted handoff, verify both hashes then regenerate the paired summary.
+
+```sh
+printf '%s  %s\n' de062ef286da6b2f41ab36d45a534eb8ddfd3985cfe79276fa223ecf91d3eba5 extended.jsonl 6bc6c9356521cd63c33dfba4179542da8ecaf7a716a3e57ed90e8bbcf9a1da08 extended.json | sha256sum -c -
+python3 -B /path/to/mARScom-audit/phase47/paired.py extended.jsonl extended.json > comparison.json
+cmp comparison.json /path/to/mARScom-audit/phase47/gangleri-paired.json
+```
+
+The derived files contain aggregate counters and missed observations only. The raw run remains restricted. Five of seven status spikes had at least 1 ms of client wait in the surrounding counter interval. Four intervals had CPU plus scheduler time greater than call latency, so these counters cannot partition the measured call exactly. The two remaining spikes under idle I/O were early in the batch (indices 1 and 3) with little measured client wait. Additional server-side evidence would be required for attribution.
