@@ -1,0 +1,51 @@
+{
+  "arms": {
+    "default": {
+      "batch_misses": 3,
+      "delivery_misses": 2,
+      "passing": {
+        "total": 3181,
+        "control": 1585,
+        "wait_ge_1ms": 3,
+        "cpu_ge_1ms": 6,
+        "counters_exceed_elapsed": 2375
+      },
+      "spikes": {
+        "total": 19,
+        "control": 15,
+        "wait_ge_1ms": 5,
+        "cpu_ge_1ms": 9,
+        "counters_exceed_elapsed": 5
+      },
+      "spikes_without_logged_overlap": 11,
+      "writer_cycles_s": 94.358,
+      "writer_hashes_s": 42068.275
+    },
+    "idle": {
+      "batch_misses": 0,
+      "delivery_misses": 0,
+      "passing": {
+        "total": 3184,
+        "control": 1590,
+        "wait_ge_1ms": 5,
+        "cpu_ge_1ms": 8,
+        "counters_exceed_elapsed": 2359
+      },
+      "spikes": {
+        "total": 16,
+        "control": 10,
+        "wait_ge_1ms": 6,
+        "cpu_ge_1ms": 10,
+        "counters_exceed_elapsed": 6
+      },
+      "spikes_without_logged_overlap": 9,
+      "writer_cycles_s": 94.559,
+      "writer_hashes_s": 42169.697
+    }
+  },
+  "status_pairs": {
+    "default_fewer": 11,
+    "idle_fewer": 8,
+    "equal": 13
+  }
+}

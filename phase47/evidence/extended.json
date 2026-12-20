@@ -1,0 +1,391 @@
+{
+  "default": {
+    "batch_misses": 3,
+    "status_spikes": [
+      {
+        "batch": 5,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 90,
+        "ms": 2.364662,
+        "max_overlapping_writer_ms": 0.75459,
+        "client_wait_ns": 125485,
+        "client_cpu_ns": 2384654
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 37,
+        "ms": 1.966564,
+        "max_overlapping_writer_ms": 6.487335,
+        "client_wait_ns": 1315639,
+        "client_cpu_ns": 625577
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 2,
+        "ms": 2.050758,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 286376,
+        "client_cpu_ns": 1828457
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 28,
+        "ms": 2.700609,
+        "max_overlapping_writer_ms": 0.708,
+        "client_wait_ns": 2506963,
+        "client_cpu_ns": 175832
+      },
+      {
+        "batch": 8,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 30,
+        "ms": 5.47739,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 3096608,
+        "client_cpu_ns": 822889
+      },
+      {
+        "batch": 11,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 5,
+        "ms": 2.150022,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 44827,
+        "client_cpu_ns": 2008584
+      },
+      {
+        "batch": 20,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 67,
+        "ms": 4.09373,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 0,
+        "client_cpu_ns": 3442080
+      },
+      {
+        "batch": 27,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 50,
+        "ms": 2.47187,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 22984,
+        "client_cpu_ns": 279965
+      },
+      {
+        "batch": 31,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 31,
+        "ms": 3.709761,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 16614,
+        "client_cpu_ns": 3715946
+      },
+      {
+        "batch": 42,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 29,
+        "ms": 2.026059,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 8853,
+        "client_cpu_ns": 339112
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 12,
+        "ms": 3.81758,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 61451,
+        "client_cpu_ns": 3856874
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 8,
+        "ms": 8.436767,
+        "max_overlapping_writer_ms": 0.650983,
+        "client_wait_ns": 0,
+        "client_cpu_ns": 264332
+      },
+      {
+        "batch": 49,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 4,
+        "ms": 9.604305,
+        "max_overlapping_writer_ms": 0.764271,
+        "client_wait_ns": 9251857,
+        "client_cpu_ns": 299002
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 25,
+        "ms": 2.27193,
+        "max_overlapping_writer_ms": 2.236203,
+        "client_wait_ns": 1919018,
+        "client_cpu_ns": 292633
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 45,
+        "ms": 2.702286,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 30214,
+        "client_cpu_ns": 1025640
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 73,
+        "ms": 2.70419,
+        "max_overlapping_writer_ms": 1.133715,
+        "client_wait_ns": 757958,
+        "client_cpu_ns": 1853846
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 15,
+        "ms": 2.728806,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 9263,
+        "client_cpu_ns": 346970
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 26,
+        "ms": 2.928114,
+        "max_overlapping_writer_ms": 2.236203,
+        "client_wait_ns": 31968,
+        "client_cpu_ns": 348676
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 30,
+        "ms": 5.657301,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 114379,
+        "client_cpu_ns": 5755703
+      }
+    ],
+    "delivery_misses": [
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "inbox",
+        "sample": 46,
+        "ms": 22.32715,
+        "max_overlapping_writer_ms": 1.585112
+      },
+      {
+        "batch": 63,
+        "client": "control",
+        "metric": "frame_ack",
+        "sample": 42,
+        "ms": 35.28891,
+        "max_overlapping_writer_ms": 5.362431
+      }
+    ],
+    "cycles": 5110,
+    "seconds": 54.155322117,
+    "throttles": 0,
+    "hashes": 2278221,
+    "nonzero_wait_calls": 2802
+  },
+  "idle": {
+    "batch_misses": 0,
+    "status_spikes": [
+      {
+        "batch": 2,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 53,
+        "ms": 2.864375,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 281957,
+        "client_cpu_ns": 1399825
+      },
+      {
+        "batch": 2,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 52,
+        "ms": 8.956612,
+        "max_overlapping_writer_ms": 4.283093,
+        "client_wait_ns": 2130796,
+        "client_cpu_ns": 8647363
+      },
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 27,
+        "ms": 2.275891,
+        "max_overlapping_writer_ms": 7.363148,
+        "client_wait_ns": 8002,
+        "client_cpu_ns": 206676
+      },
+      {
+        "batch": 6,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 6,
+        "ms": 2.291053,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 961996,
+        "client_cpu_ns": 196240
+      },
+      {
+        "batch": 9,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 84,
+        "ms": 2.514171,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 4757,
+        "client_cpu_ns": 2489388
+      },
+      {
+        "batch": 29,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 63,
+        "ms": 4.640066,
+        "max_overlapping_writer_ms": 6.838756,
+        "client_wait_ns": 0,
+        "client_cpu_ns": 654514
+      },
+      {
+        "batch": 34,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 63,
+        "ms": 2.327053,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 51186,
+        "client_cpu_ns": 2251626
+      },
+      {
+        "batch": 38,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 96,
+        "ms": 2.456198,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 2365324,
+        "client_cpu_ns": 171955
+      },
+      {
+        "batch": 39,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 84,
+        "ms": 2.350783,
+        "max_overlapping_writer_ms": 2.639388,
+        "client_wait_ns": 1856481,
+        "client_cpu_ns": 586588
+      },
+      {
+        "batch": 44,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 4,
+        "ms": 10.200594,
+        "max_overlapping_writer_ms": 2.848067,
+        "client_wait_ns": 5390765,
+        "client_cpu_ns": 6453192
+      },
+      {
+        "batch": 44,
+        "client": "direct",
+        "metric": "status_p95_ms",
+        "sample": 1,
+        "ms": 12.345673,
+        "max_overlapping_writer_ms": 3.930715,
+        "client_wait_ns": 1426504,
+        "client_cpu_ns": 5797248
+      },
+      {
+        "batch": 48,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 61,
+        "ms": 2.682491,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 178645,
+        "client_cpu_ns": 2479072
+      },
+      {
+        "batch": 48,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 3,
+        "ms": 3.119277,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 229309,
+        "client_cpu_ns": 2536027
+      },
+      {
+        "batch": 55,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 10,
+        "ms": 2.168062,
+        "max_overlapping_writer_ms": 0.720614,
+        "client_wait_ns": 55332,
+        "client_cpu_ns": 1049905
+      },
+      {
+        "batch": 55,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 11,
+        "ms": 3.078562,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 296399,
+        "client_cpu_ns": 2941863
+      },
+      {
+        "batch": 57,
+        "client": "control",
+        "metric": "status_p95_ms",
+        "sample": 41,
+        "ms": 2.756793,
+        "max_overlapping_writer_ms": null,
+        "client_wait_ns": 2638298,
+        "client_cpu_ns": 165677
+      }
+    ],
+    "delivery_misses": [],
+    "cycles": 4962,
+    "seconds": 52.475098235000004,
+    "throttles": 0,
+    "hashes": 2212859,
+    "nonzero_wait_calls": 2758
+  }
+}
