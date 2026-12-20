@@ -1,0 +1,24 @@
+# Phase 50 · Device and host pressure timing
+
+The [launcher](https://github.com/Alex-Pennington/mARScom/blob/708f15266c6fda64479ae9522b6efd7c9b2d91ee/confirm50.sh) uses the same disposable application, placement, writer workload and thresholds as Phase 49. Release and trace each have their own CPU 4 sampler. Release never loads a syscall probe. Only the diagnostic synthetic pair loads the existing sync tracer. The sampler retains counters in memory until each stage ends. Compression runs after measurement.
+
+## Recheck a bench return
+
+Use the eight private files under one directory and a separate copy of the eight SHA-256 lines published in issue 1. Decode any base64 transfer wrapping before verifying. The two compressed files are hashed as gzip bytes.
+
+```sh
+python3 -B phase50/test50.py
+python3 -B phase50/review.py "$handoff" "$checksums" > checked.json
+```
+
+A successful verifier checks the evidence. The qualification result is release.passed. Check diagnostic.marker_gaps independently before interpreting the union of observed WAL calls. If a ranked observation is incomplete, its complete field is false. Its timing decision still counts. Do not infer missing sync durations.
+
+## Counters and alignment
+
+Each row starts with the monotonic timestamps before and after the four reads. Whole-device Linux block stat fields 9, 11, 7 and 5 record requests currently in flight, weighted I/O milliseconds, sectors written and completed writes for the station disk, then the writer disk. The last three fields are system PSI cumulative microseconds for I/O some, I/O full and CPU some. All samples in both conditions use the same physical devices. In the same-device diagnostic, the competing files reside on NVMe and the SATA observations describe background activity.
+
+The origin in each batch is the same monotonic reading used to convert endpoints and sync events into relative offsets. The release report associates device activity only with entire status and delivery intervals. The diagnostic associates host samples with observed sync calls and missed ranks. It merges overlapping WAL intervals within each observation. The complete per-thread wait counter can straddle the sync timestamps. Client wait runs through ACK. These measurements overlap.
+
+The sampler targets 2 ms. Each window uses the nearest sample midpoints enclosing the event and reports excess coverage and maximum gap. Short operations can share host samples. Queue peaks are sampled Linux in-flight requests, not controller queue occupancy. The pressure percentages divide the change in host totals by elapsed sample time. Accounting can be delayed or bursty. They are neither per-thread wait nor a breakdown of sync time.
+
+The three duration bands cover WAL calls starting in the delivery window below 5 ms, from 5 to under 20 ms, and at least 20 ms. The pre-flush comparison uses up to 10 ms of prior observations with reads completed before the call. It omits this auxiliary measurement when fewer than two usable samples exist. Each statistic reports its own count. The comparison mitigates the greater opportunity for a long operation to observe a high peak. It cannot establish causality.
