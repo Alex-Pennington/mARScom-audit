@@ -1,0 +1,4541 @@
+{
+  "sha256": {
+    "binary.sha256": "d7b9d1ae49d1549f4d61a51756383e03b22f4e1be02f3ef22003d0eb045a824f",
+    "devices.json": "e16a58f4a64e36b979bb5a92a6f18e5c1c187c0bc623467eba5b18040b34f489",
+    "measurements.jsonl": "9939f1eebf821a5a5613153133d83bf49ef7ea8203546d4a4e9f9b8045a5ec39",
+    "decisions.txt": "b7e20d6bb07f29d9e546bfc7cbbd07a3818272970c74a60bcdec67be860d1792",
+    "qualification.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "trace.jsonl": "da4874434225f571a3a4d7587e433ac0ee7cb8f048933905a1ef3d0198ce29b1",
+    "release.host.gz": "671ed6c1f42894ad96b3245b8e48685d406c8b90401199487742122c7fd20310",
+    "trace.host.gz": "e194624273fb72a66c83ca89e894966f6b6dad61739847a480485a9150dede7b"
+  },
+  "pair_disk": "SATA",
+  "release": {
+    "measurements_sha256": "9939f1eebf821a5a5613153133d83bf49ef7ea8203546d4a4e9f9b8045a5ec39",
+    "reported_binary_sha256": "e2b39ec694d8d828d8e6b59e6a0625aa4b247684218a12d251d19b17fca74cc6",
+    "limits_ms": {
+      "enqueue": 9.309444,
+      "inbox": 20.819561,
+      "frame_ack": 27.85116,
+      "priority_P_enqueue": 11.793427,
+      "status_median_ms": 1.6435,
+      "status_p95_ms": 1.946039
+    },
+    "trials": [
+      {
+        "trial": 1,
+        "batch_misses": {
+          "enqueue": 3,
+          "inbox": 1,
+          "frame_ack": 1,
+          "priority_P_enqueue": 2,
+          "status_median_ms": 0,
+          "status_p95_ms": 0
+        },
+        "worst_ms": {
+          "enqueue": 139.34543,
+          "inbox": 345.20275,
+          "frame_ack": 518.775039,
+          "priority_P_enqueue": 114.875806,
+          "status_median_ms": 0.2827,
+          "status_p95_ms": 0.335795
+        },
+        "individual_misses": 0,
+        "peak_status_ms": 1.085099,
+        "passed": false
+      },
+      {
+        "trial": 2,
+        "batch_misses": {
+          "enqueue": 4,
+          "inbox": 2,
+          "frame_ack": 2,
+          "priority_P_enqueue": 2,
+          "status_median_ms": 0,
+          "status_p95_ms": 0
+        },
+        "worst_ms": {
+          "enqueue": 126.383064,
+          "inbox": 371.751615,
+          "frame_ack": 536.428737,
+          "priority_P_enqueue": 136.29229,
+          "status_median_ms": 0.4119855,
+          "status_p95_ms": 1.1252
+        },
+        "individual_misses": 2,
+        "peak_status_ms": 2.424094,
+        "passed": false
+      }
+    ],
+    "passed": false
+  },
+  "windows": [
+    {
+      "trial": 1,
+      "batch": 1,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1501.433125,
+        "slack_ms": 3.263753,
+        "max_gap_ms": 4.976295,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8960.0,
+        "sata_kib": 27836.0,
+        "nvme_avg_depth": 0.2078,
+        "sata_avg_depth": 0.76061,
+        "nvme_weighted_ms": 312,
+        "sata_weighted_ms": 1142,
+        "io_pct": 9.624,
+        "full_pct": 8.467,
+        "cpu_pct": 6.19
+      },
+      "status": {
+        "span_ms": 244.685656,
+        "slack_ms": 0.232864,
+        "max_gap_ms": 2.804597,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5420.0,
+        "nvme_avg_depth": 0.19617,
+        "sata_avg_depth": 0.73564,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 180,
+        "io_pct": 9.321,
+        "full_pct": 8.765,
+        "cpu_pct": 4.252
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 2,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1496.334473,
+        "slack_ms": 2.406348,
+        "max_gap_ms": 4.024996,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9036.0,
+        "sata_kib": 28164.0,
+        "nvme_avg_depth": 0.21118,
+        "sata_avg_depth": 0.67699,
+        "nvme_weighted_ms": 316,
+        "sata_weighted_ms": 1013,
+        "io_pct": 8.467,
+        "full_pct": 7.327,
+        "cpu_pct": 7.46
+      },
+      "status": {
+        "span_ms": 239.868776,
+        "slack_ms": 2.006149,
+        "max_gap_ms": 4.4323,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1420.0,
+        "sata_kib": 5192.0,
+        "nvme_avg_depth": 0.20428,
+        "sata_avg_depth": 0.72123,
+        "nvme_weighted_ms": 49,
+        "sata_weighted_ms": 173,
+        "io_pct": 8.124,
+        "full_pct": 7.728,
+        "cpu_pct": 3.402
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 3,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1444.06101,
+        "slack_ms": 3.385325,
+        "max_gap_ms": 5.544282,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8608.0,
+        "sata_kib": 27848.0,
+        "nvme_avg_depth": 0.22575,
+        "sata_avg_depth": 0.70911,
+        "nvme_weighted_ms": 326,
+        "sata_weighted_ms": 1024,
+        "io_pct": 9.227,
+        "full_pct": 8.097,
+        "cpu_pct": 5.713
+      },
+      "status": {
+        "span_ms": 239.441335,
+        "slack_ms": 2.223506,
+        "max_gap_ms": 2.32894,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5168.0,
+        "nvme_avg_depth": 0.21717,
+        "sata_avg_depth": 0.89375,
+        "nvme_weighted_ms": 52,
+        "sata_weighted_ms": 214,
+        "io_pct": 10.96,
+        "full_pct": 10.486,
+        "cpu_pct": 3.864
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 4,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1499.068509,
+        "slack_ms": 2.011405,
+        "max_gap_ms": 4.736504,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9036.0,
+        "sata_kib": 27792.0,
+        "nvme_avg_depth": 0.21146,
+        "sata_avg_depth": 0.73512,
+        "nvme_weighted_ms": 317,
+        "sata_weighted_ms": 1102,
+        "io_pct": 9.091,
+        "full_pct": 7.812,
+        "cpu_pct": 6.057
+      },
+      "status": {
+        "span_ms": 246.607842,
+        "slack_ms": 2.504009,
+        "max_gap_ms": 5.319792,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5212.0,
+        "nvme_avg_depth": 0.1987,
+        "sata_avg_depth": 0.91238,
+        "nvme_weighted_ms": 49,
+        "sata_weighted_ms": 225,
+        "io_pct": 9.649,
+        "full_pct": 8.367,
+        "cpu_pct": 3.26
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 5,
+      "misses": {
+        "enqueue": 11.023202
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1491.090732,
+        "slack_ms": 2.569411,
+        "max_gap_ms": 3.445421,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8972.0,
+        "sata_kib": 40724.0,
+        "nvme_avg_depth": 0.21796,
+        "sata_avg_depth": 0.81752,
+        "nvme_weighted_ms": 325,
+        "sata_weighted_ms": 1219,
+        "io_pct": 9.714,
+        "full_pct": 8.619,
+        "cpu_pct": 5.707
+      },
+      "status": {
+        "span_ms": 246.69943,
+        "slack_ms": 2.395653,
+        "max_gap_ms": 5.302171,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5196.0,
+        "nvme_avg_depth": 0.20268,
+        "sata_avg_depth": 0.68504,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 169,
+        "io_pct": 8.418,
+        "full_pct": 7.617,
+        "cpu_pct": 5.299
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 6,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1495.966829,
+        "slack_ms": 0.632363,
+        "max_gap_ms": 5.0355,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8940.0,
+        "sata_kib": 27832.0,
+        "nvme_avg_depth": 0.21658,
+        "sata_avg_depth": 0.66378,
+        "nvme_weighted_ms": 324,
+        "sata_weighted_ms": 993,
+        "io_pct": 8.086,
+        "full_pct": 7.137,
+        "cpu_pct": 6.306
+      },
+      "status": {
+        "span_ms": 240.008576,
+        "slack_ms": 2.981388,
+        "max_gap_ms": 4.438494,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5156.0,
+        "nvme_avg_depth": 0.22499,
+        "sata_avg_depth": 0.73331,
+        "nvme_weighted_ms": 54,
+        "sata_weighted_ms": 176,
+        "io_pct": 9.089,
+        "full_pct": 8.317,
+        "cpu_pct": 4.055
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 7,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1520.646276,
+        "slack_ms": 2.833624,
+        "max_gap_ms": 5.341751,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9088.0,
+        "sata_kib": 27724.0,
+        "nvme_avg_depth": 0.21241,
+        "sata_avg_depth": 0.69707,
+        "nvme_weighted_ms": 323,
+        "sata_weighted_ms": 1060,
+        "io_pct": 8.77,
+        "full_pct": 7.66,
+        "cpu_pct": 6.137
+      },
+      "status": {
+        "span_ms": 239.989417,
+        "slack_ms": 1.027301,
+        "max_gap_ms": 2.567549,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5076.0,
+        "nvme_avg_depth": 0.21668,
+        "sata_avg_depth": 0.83337,
+        "nvme_weighted_ms": 52,
+        "sata_weighted_ms": 200,
+        "io_pct": 9.042,
+        "full_pct": 8.635,
+        "cpu_pct": 4.627
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 8,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1515.069676,
+        "slack_ms": 1.714464,
+        "max_gap_ms": 5.178444,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9088.0,
+        "sata_kib": 27720.0,
+        "nvme_avg_depth": 0.20593,
+        "sata_avg_depth": 0.69304,
+        "nvme_weighted_ms": 312,
+        "sata_weighted_ms": 1050,
+        "io_pct": 8.997,
+        "full_pct": 7.891,
+        "cpu_pct": 5.971
+      },
+      "status": {
+        "span_ms": 247.310862,
+        "slack_ms": 3.134598,
+        "max_gap_ms": 3.232693,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1548.0,
+        "sata_kib": 5224.0,
+        "nvme_avg_depth": 0.20217,
+        "sata_avg_depth": 0.80061,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 198,
+        "io_pct": 9.142,
+        "full_pct": 8.595,
+        "cpu_pct": 2.98
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 9,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1380.020739,
+        "slack_ms": 0.350868,
+        "max_gap_ms": 4.625774,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8264.0,
+        "sata_kib": 27888.0,
+        "nvme_avg_depth": 0.22029,
+        "sata_avg_depth": 0.70071,
+        "nvme_weighted_ms": 304,
+        "sata_weighted_ms": 967,
+        "io_pct": 8.689,
+        "full_pct": 7.568,
+        "cpu_pct": 6.248
+      },
+      "status": {
+        "span_ms": 247.547762,
+        "slack_ms": 2.385074,
+        "max_gap_ms": 3.588402,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 7228.0,
+        "nvme_avg_depth": 0.20602,
+        "sata_avg_depth": 0.93719,
+        "nvme_weighted_ms": 51,
+        "sata_weighted_ms": 232,
+        "io_pct": 8.914,
+        "full_pct": 8.311,
+        "cpu_pct": 4.187
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 10,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1787.119172,
+        "slack_ms": 2.087604,
+        "max_gap_ms": 5.414371,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 10724.0,
+        "sata_kib": 27808.0,
+        "nvme_avg_depth": 0.21599,
+        "sata_avg_depth": 0.93782,
+        "nvme_weighted_ms": 386,
+        "sata_weighted_ms": 1676,
+        "io_pct": 11.7,
+        "full_pct": 10.038,
+        "cpu_pct": 6.144
+      },
+      "status": {
+        "span_ms": 239.6567,
+        "slack_ms": 2.835472,
+        "max_gap_ms": 3.38131,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5196.0,
+        "nvme_avg_depth": 0.20863,
+        "sata_avg_depth": 0.78028,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 187,
+        "io_pct": 9.488,
+        "full_pct": 8.465,
+        "cpu_pct": 6.392
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 11,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1440.177327,
+        "slack_ms": 2.024229,
+        "max_gap_ms": 4.414267,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8660.0,
+        "sata_kib": 27856.0,
+        "nvme_avg_depth": 0.21109,
+        "sata_avg_depth": 0.69714,
+        "nvme_weighted_ms": 304,
+        "sata_weighted_ms": 1004,
+        "io_pct": 8.614,
+        "full_pct": 7.427,
+        "cpu_pct": 7.07
+      },
+      "status": {
+        "span_ms": 340.157784,
+        "slack_ms": 1.900211,
+        "max_gap_ms": 2.941693,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 2048.0,
+        "sata_kib": 5228.0,
+        "nvme_avg_depth": 0.22049,
+        "sata_avg_depth": 0.5909,
+        "nvme_weighted_ms": 75,
+        "sata_weighted_ms": 201,
+        "io_pct": 7.519,
+        "full_pct": 7.043,
+        "cpu_pct": 4.385
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 12,
+      "misses": {
+        "priority_P_enqueue": 12.261999
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1505.284506,
+        "slack_ms": 1.948009,
+        "max_gap_ms": 4.97995,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9044.0,
+        "sata_kib": 27888.0,
+        "nvme_avg_depth": 0.20926,
+        "sata_avg_depth": 0.73142,
+        "nvme_weighted_ms": 315,
+        "sata_weighted_ms": 1101,
+        "io_pct": 7.72,
+        "full_pct": 6.725,
+        "cpu_pct": 6.775
+      },
+      "status": {
+        "span_ms": 243.669116,
+        "slack_ms": 0.625326,
+        "max_gap_ms": 3.12025,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1488.0,
+        "sata_kib": 5128.0,
+        "nvme_avg_depth": 0.2052,
+        "sata_avg_depth": 0.73871,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 180,
+        "io_pct": 6.531,
+        "full_pct": 6.043,
+        "cpu_pct": 3.33
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 13,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1506.124802,
+        "slack_ms": 2.885551,
+        "max_gap_ms": 3.520914,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9464.0,
+        "sata_kib": 29760.0,
+        "nvme_avg_depth": 0.23438,
+        "sata_avg_depth": 0.71043,
+        "nvme_weighted_ms": 353,
+        "sata_weighted_ms": 1070,
+        "io_pct": 8.286,
+        "full_pct": 7.18,
+        "cpu_pct": 5.587
+      },
+      "status": {
+        "span_ms": 247.12698,
+        "slack_ms": 2.553843,
+        "max_gap_ms": 2.840898,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1540.0,
+        "sata_kib": 5172.0,
+        "nvme_avg_depth": 0.21446,
+        "sata_avg_depth": 0.80525,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 199,
+        "io_pct": 7.581,
+        "full_pct": 6.938,
+        "cpu_pct": 2.551
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 14,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1597.302422,
+        "slack_ms": 1.181308,
+        "max_gap_ms": 5.113096,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9652.0,
+        "sata_kib": 27836.0,
+        "nvme_avg_depth": 0.21098,
+        "sata_avg_depth": 0.58348,
+        "nvme_weighted_ms": 337,
+        "sata_weighted_ms": 932,
+        "io_pct": 7.147,
+        "full_pct": 6.324,
+        "cpu_pct": 5.457
+      },
+      "status": {
+        "span_ms": 237.78128,
+        "slack_ms": 1.643008,
+        "max_gap_ms": 4.628428,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5192.0,
+        "nvme_avg_depth": 0.20187,
+        "sata_avg_depth": 0.71915,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 171,
+        "io_pct": 8.899,
+        "full_pct": 8.22,
+        "cpu_pct": 3.97
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 15,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1436.353949,
+        "slack_ms": 1.252268,
+        "max_gap_ms": 4.483399,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8576.0,
+        "sata_kib": 29208.0,
+        "nvme_avg_depth": 0.21861,
+        "sata_avg_depth": 0.69273,
+        "nvme_weighted_ms": 314,
+        "sata_weighted_ms": 995,
+        "io_pct": 8.331,
+        "full_pct": 7.14,
+        "cpu_pct": 6.723
+      },
+      "status": {
+        "span_ms": 241.181917,
+        "slack_ms": 1.712349,
+        "max_gap_ms": 4.407255,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1420.0,
+        "sata_kib": 5180.0,
+        "nvme_avg_depth": 0.21975,
+        "sata_avg_depth": 0.76706,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 185,
+        "io_pct": 7.743,
+        "full_pct": 6.078,
+        "cpu_pct": 9.628
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 16,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1571.681582,
+        "slack_ms": 1.193009,
+        "max_gap_ms": 4.564483,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9444.0,
+        "sata_kib": 28888.0,
+        "nvme_avg_depth": 0.22396,
+        "sata_avg_depth": 1.02374,
+        "nvme_weighted_ms": 352,
+        "sata_weighted_ms": 1609,
+        "io_pct": 10.271,
+        "full_pct": 9.249,
+        "cpu_pct": 5.544
+      },
+      "status": {
+        "span_ms": 245.88863,
+        "slack_ms": 1.722964,
+        "max_gap_ms": 5.176467,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5156.0,
+        "nvme_avg_depth": 0.21554,
+        "sata_avg_depth": 0.71984,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 177,
+        "io_pct": 7.437,
+        "full_pct": 7.082,
+        "cpu_pct": 3.622
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 17,
+      "misses": {
+        "enqueue": 139.34543,
+        "priority_P_enqueue": 114.875806,
+        "inbox": 345.20275,
+        "frame_ack": 518.775039
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 18999.073728,
+        "slack_ms": 1.856169,
+        "max_gap_ms": 5.188737,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 114672.0,
+        "sata_kib": 38108.0,
+        "nvme_avg_depth": 0.22512,
+        "sata_avg_depth": 2.5666,
+        "nvme_weighted_ms": 4277,
+        "sata_weighted_ms": 48763,
+        "io_pct": 38.463,
+        "full_pct": 34.038,
+        "cpu_pct": 1.794
+      },
+      "status": {
+        "span_ms": 7116.082967,
+        "slack_ms": 3.945173,
+        "max_gap_ms": 5.143638,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 42944.0,
+        "sata_kib": 7948.0,
+        "nvme_avg_depth": 0.21739,
+        "sata_avg_depth": 2.00728,
+        "nvme_weighted_ms": 1547,
+        "sata_weighted_ms": 14284,
+        "io_pct": 25.32,
+        "full_pct": 22.661,
+        "cpu_pct": 1.6
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 18,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1431.536878,
+        "slack_ms": 1.21502,
+        "max_gap_ms": 4.870652,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8652.0,
+        "sata_kib": 28428.0,
+        "nvme_avg_depth": 0.21026,
+        "sata_avg_depth": 0.73557,
+        "nvme_weighted_ms": 301,
+        "sata_weighted_ms": 1053,
+        "io_pct": 12.462,
+        "full_pct": 11.661,
+        "cpu_pct": 2.432
+      },
+      "status": {
+        "span_ms": 232.294521,
+        "slack_ms": 2.660417,
+        "max_gap_ms": 3.138918,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5220.0,
+        "nvme_avg_depth": 0.19802,
+        "sata_avg_depth": 0.8782,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 204,
+        "io_pct": 15.377,
+        "full_pct": 14.669,
+        "cpu_pct": 1.713
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 19,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1550.996966,
+        "slack_ms": 4.629411,
+        "max_gap_ms": 4.909255,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9344.0,
+        "sata_kib": 27528.0,
+        "nvme_avg_depth": 0.21406,
+        "sata_avg_depth": 1.03675,
+        "nvme_weighted_ms": 332,
+        "sata_weighted_ms": 1608,
+        "io_pct": 16.293,
+        "full_pct": 15.357,
+        "cpu_pct": 2.578
+      },
+      "status": {
+        "span_ms": 230.117696,
+        "slack_ms": 0.43083,
+        "max_gap_ms": 2.435956,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5104.0,
+        "nvme_avg_depth": 0.1999,
+        "sata_avg_depth": 0.79525,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 183,
+        "io_pct": 9.945,
+        "full_pct": 9.161,
+        "cpu_pct": 2.529
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 20,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1424.936053,
+        "slack_ms": 2.350216,
+        "max_gap_ms": 5.189993,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8584.0,
+        "sata_kib": 27492.0,
+        "nvme_avg_depth": 0.21896,
+        "sata_avg_depth": 0.70249,
+        "nvme_weighted_ms": 312,
+        "sata_weighted_ms": 1001,
+        "io_pct": 11.454,
+        "full_pct": 10.624,
+        "cpu_pct": 4.114
+      },
+      "status": {
+        "span_ms": 237.905532,
+        "slack_ms": 2.522633,
+        "max_gap_ms": 2.551236,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5240.0,
+        "nvme_avg_depth": 0.19756,
+        "sata_avg_depth": 0.8785,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 209,
+        "io_pct": 14.595,
+        "full_pct": 13.977,
+        "cpu_pct": 1.429
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 21,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1374.523991,
+        "slack_ms": 1.55983,
+        "max_gap_ms": 4.240617,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8204.0,
+        "sata_kib": 28380.0,
+        "nvme_avg_depth": 0.22553,
+        "sata_avg_depth": 0.70133,
+        "nvme_weighted_ms": 310,
+        "sata_weighted_ms": 964,
+        "io_pct": 10.305,
+        "full_pct": 9.54,
+        "cpu_pct": 3.443
+      },
+      "status": {
+        "span_ms": 237.038436,
+        "slack_ms": 2.72348,
+        "max_gap_ms": 4.904161,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1420.0,
+        "sata_kib": 5140.0,
+        "nvme_avg_depth": 0.26578,
+        "sata_avg_depth": 0.75093,
+        "nvme_weighted_ms": 63,
+        "sata_weighted_ms": 178,
+        "io_pct": 12.997,
+        "full_pct": 12.336,
+        "cpu_pct": 2.29
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 22,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1394.239402,
+        "slack_ms": 3.121094,
+        "max_gap_ms": 4.558757,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8396.0,
+        "sata_kib": 27540.0,
+        "nvme_avg_depth": 0.208,
+        "sata_avg_depth": 0.79613,
+        "nvme_weighted_ms": 290,
+        "sata_weighted_ms": 1110,
+        "io_pct": 12.77,
+        "full_pct": 12.132,
+        "cpu_pct": 2.491
+      },
+      "status": {
+        "span_ms": 231.063595,
+        "slack_ms": 2.184271,
+        "max_gap_ms": 2.98636,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5096.0,
+        "nvme_avg_depth": 0.22072,
+        "sata_avg_depth": 0.91317,
+        "nvme_weighted_ms": 51,
+        "sata_weighted_ms": 211,
+        "io_pct": 15.899,
+        "full_pct": 12.81,
+        "cpu_pct": 2.018
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 23,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1414.673087,
+        "slack_ms": 1.36031,
+        "max_gap_ms": 5.032277,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8544.0,
+        "sata_kib": 27584.0,
+        "nvme_avg_depth": 0.20853,
+        "sata_avg_depth": 0.77827,
+        "nvme_weighted_ms": 295,
+        "sata_weighted_ms": 1101,
+        "io_pct": 12.469,
+        "full_pct": 11.509,
+        "cpu_pct": 3.52
+      },
+      "status": {
+        "span_ms": 233.59946,
+        "slack_ms": 2.986973,
+        "max_gap_ms": 2.300099,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5096.0,
+        "nvme_avg_depth": 0.20548,
+        "sata_avg_depth": 0.75771,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 177,
+        "io_pct": 11.918,
+        "full_pct": 11.296,
+        "cpu_pct": 1.17
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 24,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1413.95038,
+        "slack_ms": 1.392587,
+        "max_gap_ms": 5.231814,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8512.0,
+        "sata_kib": 27496.0,
+        "nvme_avg_depth": 0.21571,
+        "sata_avg_depth": 0.69663,
+        "nvme_weighted_ms": 305,
+        "sata_weighted_ms": 985,
+        "io_pct": 11.462,
+        "full_pct": 10.764,
+        "cpu_pct": 3.104
+      },
+      "status": {
+        "span_ms": 240.782464,
+        "slack_ms": 2.708501,
+        "max_gap_ms": 2.631819,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1548.0,
+        "sata_kib": 5252.0,
+        "nvme_avg_depth": 0.23673,
+        "sata_avg_depth": 0.95107,
+        "nvme_weighted_ms": 57,
+        "sata_weighted_ms": 229,
+        "io_pct": 16.269,
+        "full_pct": 15.22,
+        "cpu_pct": 1.56
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 25,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1401.664944,
+        "slack_ms": 3.033927,
+        "max_gap_ms": 4.913338,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8344.0,
+        "sata_kib": 27716.0,
+        "nvme_avg_depth": 0.21974,
+        "sata_avg_depth": 0.76195,
+        "nvme_weighted_ms": 308,
+        "sata_weighted_ms": 1068,
+        "io_pct": 12.849,
+        "full_pct": 11.853,
+        "cpu_pct": 3.075
+      },
+      "status": {
+        "span_ms": 236.106456,
+        "slack_ms": 1.475176,
+        "max_gap_ms": 4.207908,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5016.0,
+        "nvme_avg_depth": 0.2033,
+        "sata_avg_depth": 0.7666,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 181,
+        "io_pct": 13.887,
+        "full_pct": 13.04,
+        "cpu_pct": 2.298
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 26,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1407.624683,
+        "slack_ms": 2.188026,
+        "max_gap_ms": 4.983176,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8468.0,
+        "sata_kib": 29172.0,
+        "nvme_avg_depth": 0.20815,
+        "sata_avg_depth": 0.86529,
+        "nvme_weighted_ms": 293,
+        "sata_weighted_ms": 1218,
+        "io_pct": 11.428,
+        "full_pct": 10.396,
+        "cpu_pct": 2.854
+      },
+      "status": {
+        "span_ms": 232.765412,
+        "slack_ms": 3.010308,
+        "max_gap_ms": 3.190293,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5228.0,
+        "nvme_avg_depth": 0.21481,
+        "sata_avg_depth": 0.80338,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 187,
+        "io_pct": 13.076,
+        "full_pct": 12.424,
+        "cpu_pct": 1.753
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 27,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1510.097861,
+        "slack_ms": 1.953984,
+        "max_gap_ms": 5.193142,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9024.0,
+        "sata_kib": 29064.0,
+        "nvme_avg_depth": 0.21588,
+        "sata_avg_depth": 0.93239,
+        "nvme_weighted_ms": 326,
+        "sata_weighted_ms": 1408,
+        "io_pct": 13.573,
+        "full_pct": 12.343,
+        "cpu_pct": 3.403
+      },
+      "status": {
+        "span_ms": 232.962582,
+        "slack_ms": 2.875156,
+        "max_gap_ms": 2.144512,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5104.0,
+        "nvme_avg_depth": 0.21463,
+        "sata_avg_depth": 0.88426,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 206,
+        "io_pct": 12.854,
+        "full_pct": 11.537,
+        "cpu_pct": 1.107
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 28,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1475.371877,
+        "slack_ms": 0.886163,
+        "max_gap_ms": 4.893336,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8908.0,
+        "sata_kib": 27888.0,
+        "nvme_avg_depth": 0.21622,
+        "sata_avg_depth": 0.71982,
+        "nvme_weighted_ms": 319,
+        "sata_weighted_ms": 1062,
+        "io_pct": 9.167,
+        "full_pct": 8.049,
+        "cpu_pct": 6.802
+      },
+      "status": {
+        "span_ms": 249.498624,
+        "slack_ms": 4.033444,
+        "max_gap_ms": 5.045894,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1536.0,
+        "sata_kib": 5272.0,
+        "nvme_avg_depth": 0.23247,
+        "sata_avg_depth": 0.7495,
+        "nvme_weighted_ms": 58,
+        "sata_weighted_ms": 187,
+        "io_pct": 9.662,
+        "full_pct": 8.813,
+        "cpu_pct": 3.921
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 29,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1382.48632,
+        "slack_ms": 2.703155,
+        "max_gap_ms": 5.514164,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8348.0,
+        "sata_kib": 27556.0,
+        "nvme_avg_depth": 0.20904,
+        "sata_avg_depth": 0.72044,
+        "nvme_weighted_ms": 289,
+        "sata_weighted_ms": 996,
+        "io_pct": 11.909,
+        "full_pct": 11.251,
+        "cpu_pct": 2.92
+      },
+      "status": {
+        "span_ms": 237.524736,
+        "slack_ms": 0.602799,
+        "max_gap_ms": 4.614723,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5100.0,
+        "nvme_avg_depth": 0.21471,
+        "sata_avg_depth": 0.86307,
+        "nvme_weighted_ms": 51,
+        "sata_weighted_ms": 205,
+        "io_pct": 14.886,
+        "full_pct": 13.804,
+        "cpu_pct": 2.393
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 30,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1415.566776,
+        "slack_ms": 1.900444,
+        "max_gap_ms": 4.967012,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8536.0,
+        "sata_kib": 27584.0,
+        "nvme_avg_depth": 0.20345,
+        "sata_avg_depth": 0.77354,
+        "nvme_weighted_ms": 288,
+        "sata_weighted_ms": 1095,
+        "io_pct": 11.724,
+        "full_pct": 10.825,
+        "cpu_pct": 3.365
+      },
+      "status": {
+        "span_ms": 230.570041,
+        "slack_ms": 1.450327,
+        "max_gap_ms": 4.279114,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5056.0,
+        "nvme_avg_depth": 0.21685,
+        "sata_avg_depth": 0.79369,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 183,
+        "io_pct": 12.921,
+        "full_pct": 12.208,
+        "cpu_pct": 1.22
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 31,
+      "misses": {
+        "enqueue": 11.59202
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1422.829736,
+        "slack_ms": 2.652675,
+        "max_gap_ms": 4.833464,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8480.0,
+        "sata_kib": 27576.0,
+        "nvme_avg_depth": 0.21788,
+        "sata_avg_depth": 0.79911,
+        "nvme_weighted_ms": 310,
+        "sata_weighted_ms": 1137,
+        "io_pct": 12.977,
+        "full_pct": 11.88,
+        "cpu_pct": 3.141
+      },
+      "status": {
+        "span_ms": 231.066223,
+        "slack_ms": 0.883734,
+        "max_gap_ms": 3.031877,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5132.0,
+        "nvme_avg_depth": 0.22937,
+        "sata_avg_depth": 0.85257,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 197,
+        "io_pct": 14.949,
+        "full_pct": 14.02,
+        "cpu_pct": 2.273
+      }
+    },
+    {
+      "trial": 1,
+      "batch": 32,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1402.126507,
+        "slack_ms": 1.383323,
+        "max_gap_ms": 3.061561,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8392.0,
+        "sata_kib": 27464.0,
+        "nvme_avg_depth": 0.21539,
+        "sata_avg_depth": 0.72961,
+        "nvme_weighted_ms": 302,
+        "sata_weighted_ms": 1023,
+        "io_pct": 11.867,
+        "full_pct": 10.897,
+        "cpu_pct": 2.304
+      },
+      "status": {
+        "span_ms": 237.50105,
+        "slack_ms": 3.053777,
+        "max_gap_ms": 6.002691,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5216.0,
+        "nvme_avg_depth": 0.23579,
+        "sata_avg_depth": 0.79158,
+        "nvme_weighted_ms": 56,
+        "sata_weighted_ms": 188,
+        "io_pct": 13.442,
+        "full_pct": 12.625,
+        "cpu_pct": 2.43
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 1,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1596.682542,
+        "slack_ms": 2.045202,
+        "max_gap_ms": 5.229011,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9356.0,
+        "sata_kib": 27616.0,
+        "nvme_avg_depth": 0.22046,
+        "sata_avg_depth": 0.64008,
+        "nvme_weighted_ms": 352,
+        "sata_weighted_ms": 1022,
+        "io_pct": 9.627,
+        "full_pct": 7.323,
+        "cpu_pct": 17.385
+      },
+      "status": {
+        "span_ms": 237.727586,
+        "slack_ms": 3.17645,
+        "max_gap_ms": 4.206257,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1416.0,
+        "sata_kib": 5268.0,
+        "nvme_avg_depth": 0.23556,
+        "sata_avg_depth": 0.79082,
+        "nvme_weighted_ms": 56,
+        "sata_weighted_ms": 188,
+        "io_pct": 9.712,
+        "full_pct": 8.6,
+        "cpu_pct": 3.368
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 2,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1422.978263,
+        "slack_ms": 1.187839,
+        "max_gap_ms": 3.684003,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8484.0,
+        "sata_kib": 30132.0,
+        "nvme_avg_depth": 0.22418,
+        "sata_avg_depth": 0.83206,
+        "nvme_weighted_ms": 319,
+        "sata_weighted_ms": 1184,
+        "io_pct": 11.289,
+        "full_pct": 10.292,
+        "cpu_pct": 3.333
+      },
+      "status": {
+        "span_ms": 345.766808,
+        "slack_ms": 3.179228,
+        "max_gap_ms": 4.093658,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1852.0,
+        "sata_kib": 5192.0,
+        "nvme_avg_depth": 0.20534,
+        "sata_avg_depth": 0.61024,
+        "nvme_weighted_ms": 71,
+        "sata_weighted_ms": 211,
+        "io_pct": 7.663,
+        "full_pct": 4.504,
+        "cpu_pct": 42.462
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 3,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1517.984603,
+        "slack_ms": 2.374986,
+        "max_gap_ms": 4.488097,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9168.0,
+        "sata_kib": 27544.0,
+        "nvme_avg_depth": 0.21278,
+        "sata_avg_depth": 0.89395,
+        "nvme_weighted_ms": 323,
+        "sata_weighted_ms": 1357,
+        "io_pct": 14.642,
+        "full_pct": 13.556,
+        "cpu_pct": 2.28
+      },
+      "status": {
+        "span_ms": 232.531124,
+        "slack_ms": 1.963891,
+        "max_gap_ms": 2.859285,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5636.0,
+        "nvme_avg_depth": 0.19782,
+        "sata_avg_depth": 0.79989,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 186,
+        "io_pct": 10.888,
+        "full_pct": 9.167,
+        "cpu_pct": 2.976
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 4,
+      "misses": {
+        "enqueue": 116.151259,
+        "priority_P_enqueue": 113.646651,
+        "inbox": 371.751615,
+        "frame_ack": 536.428737
+      },
+      "status_spikes": 2,
+      "delivery": {
+        "span_ms": 24511.332778,
+        "slack_ms": 3.36038,
+        "max_gap_ms": 5.359564,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 144540.0,
+        "sata_kib": 50016.0,
+        "nvme_avg_depth": 0.21031,
+        "sata_avg_depth": 2.34928,
+        "nvme_weighted_ms": 5155,
+        "sata_weighted_ms": 57584,
+        "io_pct": 31.046,
+        "full_pct": 24.496,
+        "cpu_pct": 21.197
+      },
+      "status": {
+        "span_ms": 7420.382113,
+        "slack_ms": 0.300428,
+        "max_gap_ms": 5.924792,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 62068.0,
+        "sata_kib": 14100.0,
+        "nvme_avg_depth": 0.32707,
+        "sata_avg_depth": 2.34085,
+        "nvme_weighted_ms": 2427,
+        "sata_weighted_ms": 17370,
+        "io_pct": 27.089,
+        "full_pct": 19.917,
+        "cpu_pct": 28.3
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 5,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1413.1327,
+        "slack_ms": 3.982893,
+        "max_gap_ms": 4.602521,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9096.0,
+        "sata_kib": 27796.0,
+        "nvme_avg_depth": 0.24697,
+        "sata_avg_depth": 0.79893,
+        "nvme_weighted_ms": 349,
+        "sata_weighted_ms": 1129,
+        "io_pct": 13.334,
+        "full_pct": 12.502,
+        "cpu_pct": 2.721
+      },
+      "status": {
+        "span_ms": 237.626667,
+        "slack_ms": 2.731016,
+        "max_gap_ms": 2.843248,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5272.0,
+        "nvme_avg_depth": 0.21041,
+        "sata_avg_depth": 0.93003,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 221,
+        "io_pct": 16.143,
+        "full_pct": 15.317,
+        "cpu_pct": 1.369
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 6,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1396.514346,
+        "slack_ms": 1.03656,
+        "max_gap_ms": 5.148887,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8332.0,
+        "sata_kib": 27508.0,
+        "nvme_avg_depth": 0.21339,
+        "sata_avg_depth": 0.69602,
+        "nvme_weighted_ms": 298,
+        "sata_weighted_ms": 972,
+        "io_pct": 11.075,
+        "full_pct": 10.284,
+        "cpu_pct": 2.746
+      },
+      "status": {
+        "span_ms": 233.223807,
+        "slack_ms": 3.578624,
+        "max_gap_ms": 2.227998,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5164.0,
+        "nvme_avg_depth": 0.20152,
+        "sata_avg_depth": 0.75035,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 175,
+        "io_pct": 11.757,
+        "full_pct": 11.155,
+        "cpu_pct": 2.081
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 7,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1396.27718,
+        "slack_ms": 2.380111,
+        "max_gap_ms": 3.98597,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8388.0,
+        "sata_kib": 27568.0,
+        "nvme_avg_depth": 0.20984,
+        "sata_avg_depth": 0.76561,
+        "nvme_weighted_ms": 293,
+        "sata_weighted_ms": 1069,
+        "io_pct": 12.738,
+        "full_pct": 11.923,
+        "cpu_pct": 2.355
+      },
+      "status": {
+        "span_ms": 230.46525,
+        "slack_ms": 1.693646,
+        "max_gap_ms": 3.494101,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1280.0,
+        "sata_kib": 5044.0,
+        "nvme_avg_depth": 0.22997,
+        "sata_avg_depth": 0.88083,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 203,
+        "io_pct": 13.6,
+        "full_pct": 12.979,
+        "cpu_pct": 0.942
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 8,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1385.691493,
+        "slack_ms": 2.713867,
+        "max_gap_ms": 4.352665,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8512.0,
+        "sata_kib": 27472.0,
+        "nvme_avg_depth": 0.21794,
+        "sata_avg_depth": 0.75053,
+        "nvme_weighted_ms": 302,
+        "sata_weighted_ms": 1040,
+        "io_pct": 12.907,
+        "full_pct": 11.877,
+        "cpu_pct": 2.882
+      },
+      "status": {
+        "span_ms": 236.803776,
+        "slack_ms": 2.30603,
+        "max_gap_ms": 3.062938,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5200.0,
+        "nvme_avg_depth": 0.19848,
+        "sata_avg_depth": 0.74323,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 176,
+        "io_pct": 12.436,
+        "full_pct": 11.611,
+        "cpu_pct": 1.355
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 9,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1379.676993,
+        "slack_ms": 4.784711,
+        "max_gap_ms": 5.334737,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8320.0,
+        "sata_kib": 27916.0,
+        "nvme_avg_depth": 0.21237,
+        "sata_avg_depth": 0.77047,
+        "nvme_weighted_ms": 293,
+        "sata_weighted_ms": 1063,
+        "io_pct": 12.285,
+        "full_pct": 11.235,
+        "cpu_pct": 2.271
+      },
+      "status": {
+        "span_ms": 236.055341,
+        "slack_ms": 0.753107,
+        "max_gap_ms": 3.903419,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5656.0,
+        "nvme_avg_depth": 0.19911,
+        "sata_avg_depth": 0.8176,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 193,
+        "io_pct": 13.675,
+        "full_pct": 12.778,
+        "cpu_pct": 3.031
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 10,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1381.601071,
+        "slack_ms": 2.785022,
+        "max_gap_ms": 4.997464,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8320.0,
+        "sata_kib": 27596.0,
+        "nvme_avg_depth": 0.22221,
+        "sata_avg_depth": 0.73104,
+        "nvme_weighted_ms": 307,
+        "sata_weighted_ms": 1010,
+        "io_pct": 11.5,
+        "full_pct": 10.704,
+        "cpu_pct": 2.429
+      },
+      "status": {
+        "span_ms": 230.601156,
+        "slack_ms": 1.790913,
+        "max_gap_ms": 2.788049,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1284.0,
+        "sata_kib": 5240.0,
+        "nvme_avg_depth": 0.27754,
+        "sata_avg_depth": 0.78924,
+        "nvme_weighted_ms": 64,
+        "sata_weighted_ms": 182,
+        "io_pct": 13.557,
+        "full_pct": 12.669,
+        "cpu_pct": 1.682
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 11,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1382.523728,
+        "slack_ms": 0.560234,
+        "max_gap_ms": 4.801358,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8328.0,
+        "sata_kib": 31276.0,
+        "nvme_avg_depth": 0.21772,
+        "sata_avg_depth": 0.9027,
+        "nvme_weighted_ms": 301,
+        "sata_weighted_ms": 1248,
+        "io_pct": 12.643,
+        "full_pct": 11.959,
+        "cpu_pct": 2.198
+      },
+      "status": {
+        "span_ms": 231.492215,
+        "slack_ms": 2.150923,
+        "max_gap_ms": 2.408156,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5124.0,
+        "nvme_avg_depth": 0.23327,
+        "sata_avg_depth": 0.81644,
+        "nvme_weighted_ms": 54,
+        "sata_weighted_ms": 189,
+        "io_pct": 13.839,
+        "full_pct": 13.259,
+        "cpu_pct": 2.227
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 12,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1389.361264,
+        "slack_ms": 2.890228,
+        "max_gap_ms": 5.600071,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8320.0,
+        "sata_kib": 27516.0,
+        "nvme_avg_depth": 0.21449,
+        "sata_avg_depth": 0.69096,
+        "nvme_weighted_ms": 298,
+        "sata_weighted_ms": 960,
+        "io_pct": 11.112,
+        "full_pct": 10.331,
+        "cpu_pct": 2.529
+      },
+      "status": {
+        "span_ms": 237.714898,
+        "slack_ms": 1.692801,
+        "max_gap_ms": 2.996721,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5104.0,
+        "nvme_avg_depth": 0.22296,
+        "sata_avg_depth": 0.75721,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 180,
+        "io_pct": 13.021,
+        "full_pct": 11.778,
+        "cpu_pct": 1.434
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 13,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1416.280739,
+        "slack_ms": 0.773498,
+        "max_gap_ms": 4.595477,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8524.0,
+        "sata_kib": 27496.0,
+        "nvme_avg_depth": 0.209,
+        "sata_avg_depth": 0.77951,
+        "nvme_weighted_ms": 296,
+        "sata_weighted_ms": 1104,
+        "io_pct": 11.941,
+        "full_pct": 10.61,
+        "cpu_pct": 3.22
+      },
+      "status": {
+        "span_ms": 239.723599,
+        "slack_ms": 2.881721,
+        "max_gap_ms": 5.037725,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5180.0,
+        "nvme_avg_depth": 0.2044,
+        "sata_avg_depth": 0.90521,
+        "nvme_weighted_ms": 49,
+        "sata_weighted_ms": 217,
+        "io_pct": 15.863,
+        "full_pct": 13.856,
+        "cpu_pct": 2.444
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 14,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1448.305655,
+        "slack_ms": 0.120195,
+        "max_gap_ms": 4.055786,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8704.0,
+        "sata_kib": 27536.0,
+        "nvme_avg_depth": 0.21611,
+        "sata_avg_depth": 0.78851,
+        "nvme_weighted_ms": 313,
+        "sata_weighted_ms": 1142,
+        "io_pct": 13.401,
+        "full_pct": 12.157,
+        "cpu_pct": 3.042
+      },
+      "status": {
+        "span_ms": 234.825735,
+        "slack_ms": 3.970184,
+        "max_gap_ms": 3.712836,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5228.0,
+        "nvme_avg_depth": 0.21292,
+        "sata_avg_depth": 0.91557,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 215,
+        "io_pct": 15.609,
+        "full_pct": 14.529,
+        "cpu_pct": 2.286
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 15,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1387.334208,
+        "slack_ms": 2.235402,
+        "max_gap_ms": 4.638415,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8392.0,
+        "sata_kib": 27468.0,
+        "nvme_avg_depth": 0.21408,
+        "sata_avg_depth": 0.77487,
+        "nvme_weighted_ms": 297,
+        "sata_weighted_ms": 1075,
+        "io_pct": 12.134,
+        "full_pct": 11.137,
+        "cpu_pct": 2.511
+      },
+      "status": {
+        "span_ms": 234.434035,
+        "slack_ms": 2.105332,
+        "max_gap_ms": 2.205269,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5180.0,
+        "nvme_avg_depth": 0.19622,
+        "sata_avg_depth": 0.86592,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 203,
+        "io_pct": 14.056,
+        "full_pct": 12.137,
+        "cpu_pct": 2.714
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 16,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1365.231036,
+        "slack_ms": 3.205066,
+        "max_gap_ms": 5.250046,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8192.0,
+        "sata_kib": 27436.0,
+        "nvme_avg_depth": 0.21535,
+        "sata_avg_depth": 0.71709,
+        "nvme_weighted_ms": 294,
+        "sata_weighted_ms": 979,
+        "io_pct": 11.511,
+        "full_pct": 10.492,
+        "cpu_pct": 3.074
+      },
+      "status": {
+        "span_ms": 238.848145,
+        "slack_ms": 0.854579,
+        "max_gap_ms": 4.867879,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5108.0,
+        "nvme_avg_depth": 0.20096,
+        "sata_avg_depth": 0.76199,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 182,
+        "io_pct": 13.023,
+        "full_pct": 11.987,
+        "cpu_pct": 2.431
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 17,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1367.940619,
+        "slack_ms": 2.184349,
+        "max_gap_ms": 5.151082,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8192.0,
+        "sata_kib": 27424.0,
+        "nvme_avg_depth": 0.20834,
+        "sata_avg_depth": 0.73395,
+        "nvme_weighted_ms": 285,
+        "sata_weighted_ms": 1004,
+        "io_pct": 11.937,
+        "full_pct": 10.546,
+        "cpu_pct": 3.663
+      },
+      "status": {
+        "span_ms": 244.008778,
+        "slack_ms": 2.163521,
+        "max_gap_ms": 4.77304,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1412.0,
+        "sata_kib": 5316.0,
+        "nvme_avg_depth": 0.24999,
+        "sata_avg_depth": 0.79505,
+        "nvme_weighted_ms": 61,
+        "sata_weighted_ms": 194,
+        "io_pct": 11.173,
+        "full_pct": 9.822,
+        "cpu_pct": 5.713
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 18,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1410.533615,
+        "slack_ms": 2.157652,
+        "max_gap_ms": 5.481956,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8452.0,
+        "sata_kib": 27856.0,
+        "nvme_avg_depth": 0.20914,
+        "sata_avg_depth": 0.75503,
+        "nvme_weighted_ms": 295,
+        "sata_weighted_ms": 1065,
+        "io_pct": 11.208,
+        "full_pct": 9.606,
+        "cpu_pct": 7.125
+      },
+      "status": {
+        "span_ms": 233.68803,
+        "slack_ms": 2.158013,
+        "max_gap_ms": 2.689787,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1412.0,
+        "sata_kib": 5192.0,
+        "nvme_avg_depth": 0.20112,
+        "sata_avg_depth": 0.72747,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 170,
+        "io_pct": 11.277,
+        "full_pct": 10.385,
+        "cpu_pct": 1.4
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 19,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1399.952911,
+        "slack_ms": 1.954943,
+        "max_gap_ms": 4.982254,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8452.0,
+        "sata_kib": 27432.0,
+        "nvme_avg_depth": 0.20786,
+        "sata_avg_depth": 0.75003,
+        "nvme_weighted_ms": 291,
+        "sata_weighted_ms": 1050,
+        "io_pct": 11.62,
+        "full_pct": 10.565,
+        "cpu_pct": 3.711
+      },
+      "status": {
+        "span_ms": 233.921522,
+        "slack_ms": 1.951085,
+        "max_gap_ms": 4.72373,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5140.0,
+        "nvme_avg_depth": 0.19665,
+        "sata_avg_depth": 0.94904,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 222,
+        "io_pct": 15.936,
+        "full_pct": 14.89,
+        "cpu_pct": 1.745
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 20,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1408.39065,
+        "slack_ms": 2.610002,
+        "max_gap_ms": 5.242684,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8448.0,
+        "sata_kib": 27480.0,
+        "nvme_avg_depth": 0.22011,
+        "sata_avg_depth": 0.7434,
+        "nvme_weighted_ms": 310,
+        "sata_weighted_ms": 1047,
+        "io_pct": 10.998,
+        "full_pct": 9.674,
+        "cpu_pct": 5.108
+      },
+      "status": {
+        "span_ms": 238.007316,
+        "slack_ms": 1.420213,
+        "max_gap_ms": 3.551172,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5024.0,
+        "nvme_avg_depth": 0.21008,
+        "sata_avg_depth": 0.73947,
+        "nvme_weighted_ms": 50,
+        "sata_weighted_ms": 176,
+        "io_pct": 11.496,
+        "full_pct": 10.844,
+        "cpu_pct": 1.592
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 21,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1420.203886,
+        "slack_ms": 2.032333,
+        "max_gap_ms": 4.035421,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8516.0,
+        "sata_kib": 27604.0,
+        "nvme_avg_depth": 0.21476,
+        "sata_avg_depth": 0.78792,
+        "nvme_weighted_ms": 305,
+        "sata_weighted_ms": 1119,
+        "io_pct": 13.065,
+        "full_pct": 12.214,
+        "cpu_pct": 2.79
+      },
+      "status": {
+        "span_ms": 237.68375,
+        "slack_ms": 2.853203,
+        "max_gap_ms": 2.272805,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1472.0,
+        "sata_kib": 5196.0,
+        "nvme_avg_depth": 0.2314,
+        "sata_avg_depth": 0.82042,
+        "nvme_weighted_ms": 55,
+        "sata_weighted_ms": 195,
+        "io_pct": 13.76,
+        "full_pct": 12.836,
+        "cpu_pct": 1.037
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 22,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1410.742703,
+        "slack_ms": 2.30111,
+        "max_gap_ms": 4.903134,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8456.0,
+        "sata_kib": 27660.0,
+        "nvme_avg_depth": 0.22683,
+        "sata_avg_depth": 0.77973,
+        "nvme_weighted_ms": 320,
+        "sata_weighted_ms": 1100,
+        "io_pct": 12.574,
+        "full_pct": 11.286,
+        "cpu_pct": 3.967
+      },
+      "status": {
+        "span_ms": 231.075476,
+        "slack_ms": 1.507001,
+        "max_gap_ms": 2.271355,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5120.0,
+        "nvme_avg_depth": 0.19474,
+        "sata_avg_depth": 0.77897,
+        "nvme_weighted_ms": 45,
+        "sata_weighted_ms": 180,
+        "io_pct": 12.341,
+        "full_pct": 11.406,
+        "cpu_pct": 1.472
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 23,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1392.242046,
+        "slack_ms": 1.411013,
+        "max_gap_ms": 5.036882,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8336.0,
+        "sata_kib": 31332.0,
+        "nvme_avg_depth": 0.21835,
+        "sata_avg_depth": 0.85833,
+        "nvme_weighted_ms": 304,
+        "sata_weighted_ms": 1195,
+        "io_pct": 12.724,
+        "full_pct": 11.734,
+        "cpu_pct": 2.849
+      },
+      "status": {
+        "span_ms": 232.850112,
+        "slack_ms": 3.714173,
+        "max_gap_ms": 3.770434,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1412.0,
+        "sata_kib": 5180.0,
+        "nvme_avg_depth": 0.30062,
+        "sata_avg_depth": 0.85463,
+        "nvme_weighted_ms": 70,
+        "sata_weighted_ms": 199,
+        "io_pct": 15.33,
+        "full_pct": 14.73,
+        "cpu_pct": 1.16
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 24,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1371.138711,
+        "slack_ms": 1.076494,
+        "max_gap_ms": 3.426549,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8256.0,
+        "sata_kib": 27756.0,
+        "nvme_avg_depth": 0.20567,
+        "sata_avg_depth": 0.75485,
+        "nvme_weighted_ms": 282,
+        "sata_weighted_ms": 1035,
+        "io_pct": 12.153,
+        "full_pct": 11.177,
+        "cpu_pct": 2.752
+      },
+      "status": {
+        "span_ms": 237.57828,
+        "slack_ms": 3.564212,
+        "max_gap_ms": 2.249726,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1412.0,
+        "sata_kib": 5084.0,
+        "nvme_avg_depth": 0.19783,
+        "sata_avg_depth": 0.74502,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 177,
+        "io_pct": 11.238,
+        "full_pct": 10.204,
+        "cpu_pct": 1.968
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 25,
+      "misses": {
+        "enqueue": 10.92134
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1377.986629,
+        "slack_ms": 1.923373,
+        "max_gap_ms": 3.528572,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8192.0,
+        "sata_kib": 27536.0,
+        "nvme_avg_depth": 0.21481,
+        "sata_avg_depth": 0.76996,
+        "nvme_weighted_ms": 296,
+        "sata_weighted_ms": 1061,
+        "io_pct": 12.651,
+        "full_pct": 11.833,
+        "cpu_pct": 2.455
+      },
+      "status": {
+        "span_ms": 237.080693,
+        "slack_ms": 1.839012,
+        "max_gap_ms": 4.059224,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5204.0,
+        "nvme_avg_depth": 0.21933,
+        "sata_avg_depth": 0.75502,
+        "nvme_weighted_ms": 52,
+        "sata_weighted_ms": 179,
+        "io_pct": 12.393,
+        "full_pct": 11.596,
+        "cpu_pct": 1.535
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 26,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1398.674776,
+        "slack_ms": 2.040523,
+        "max_gap_ms": 5.292872,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 10612.0,
+        "sata_kib": 27500.0,
+        "nvme_avg_depth": 0.26382,
+        "sata_avg_depth": 0.77788,
+        "nvme_weighted_ms": 369,
+        "sata_weighted_ms": 1088,
+        "io_pct": 12.986,
+        "full_pct": 12.098,
+        "cpu_pct": 2.778
+      },
+      "status": {
+        "span_ms": 232.620892,
+        "slack_ms": 1.966672,
+        "max_gap_ms": 4.587109,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5228.0,
+        "nvme_avg_depth": 0.22784,
+        "sata_avg_depth": 0.80818,
+        "nvme_weighted_ms": 53,
+        "sata_weighted_ms": 188,
+        "io_pct": 14.063,
+        "full_pct": 12.953,
+        "cpu_pct": 2.558
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 27,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1396.997081,
+        "slack_ms": 3.419788,
+        "max_gap_ms": 4.758849,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8420.0,
+        "sata_kib": 30580.0,
+        "nvme_avg_depth": 0.21331,
+        "sata_avg_depth": 0.84467,
+        "nvme_weighted_ms": 298,
+        "sata_weighted_ms": 1180,
+        "io_pct": 11.706,
+        "full_pct": 10.845,
+        "cpu_pct": 2.873
+      },
+      "status": {
+        "span_ms": 230.874211,
+        "slack_ms": 1.600552,
+        "max_gap_ms": 4.742614,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1344.0,
+        "sata_kib": 5592.0,
+        "nvme_avg_depth": 0.19924,
+        "sata_avg_depth": 0.93557,
+        "nvme_weighted_ms": 46,
+        "sata_weighted_ms": 216,
+        "io_pct": 14.353,
+        "full_pct": 13.277,
+        "cpu_pct": 2.024
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 28,
+      "misses": {
+        "enqueue": 11.533993
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1491.066149,
+        "slack_ms": 1.654655,
+        "max_gap_ms": 5.313297,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8944.0,
+        "sata_kib": 27748.0,
+        "nvme_avg_depth": 0.22534,
+        "sata_avg_depth": 0.78736,
+        "nvme_weighted_ms": 336,
+        "sata_weighted_ms": 1174,
+        "io_pct": 13.417,
+        "full_pct": 12.021,
+        "cpu_pct": 3.607
+      },
+      "status": {
+        "span_ms": 236.661932,
+        "slack_ms": 2.130779,
+        "max_gap_ms": 3.058221,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5180.0,
+        "nvme_avg_depth": 0.2155,
+        "sata_avg_depth": 0.75635,
+        "nvme_weighted_ms": 51,
+        "sata_weighted_ms": 179,
+        "io_pct": 12.244,
+        "full_pct": 11.105,
+        "cpu_pct": 1.843
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 29,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1363.997189,
+        "slack_ms": 3.265248,
+        "max_gap_ms": 4.906865,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8140.0,
+        "sata_kib": 27460.0,
+        "nvme_avg_depth": 0.21848,
+        "sata_avg_depth": 0.73681,
+        "nvme_weighted_ms": 298,
+        "sata_weighted_ms": 1005,
+        "io_pct": 11.878,
+        "full_pct": 10.908,
+        "cpu_pct": 2.874
+      },
+      "status": {
+        "span_ms": 237.472757,
+        "slack_ms": 2.227693,
+        "max_gap_ms": 2.394768,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5144.0,
+        "nvme_avg_depth": 0.20213,
+        "sata_avg_depth": 0.74956,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 178,
+        "io_pct": 11.498,
+        "full_pct": 10.958,
+        "cpu_pct": 3.155
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 30,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1371.790889,
+        "slack_ms": 1.715715,
+        "max_gap_ms": 4.896184,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 8192.0,
+        "sata_kib": 27468.0,
+        "nvme_avg_depth": 0.21286,
+        "sata_avg_depth": 0.74793,
+        "nvme_weighted_ms": 292,
+        "sata_weighted_ms": 1026,
+        "io_pct": 11.584,
+        "full_pct": 10.742,
+        "cpu_pct": 2.399
+      },
+      "status": {
+        "span_ms": 232.285816,
+        "slack_ms": 3.377385,
+        "max_gap_ms": 4.456508,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1408.0,
+        "sata_kib": 5212.0,
+        "nvme_avg_depth": 0.20664,
+        "sata_avg_depth": 0.7663,
+        "nvme_weighted_ms": 48,
+        "sata_weighted_ms": 178,
+        "io_pct": 10.399,
+        "full_pct": 9.776,
+        "cpu_pct": 2.975
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 31,
+      "misses": {},
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 1553.447828,
+        "slack_ms": 1.68243,
+        "max_gap_ms": 5.125351,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 9304.0,
+        "sata_kib": 27576.0,
+        "nvme_avg_depth": 0.22337,
+        "sata_avg_depth": 0.87612,
+        "nvme_weighted_ms": 347,
+        "sata_weighted_ms": 1361,
+        "io_pct": 14.836,
+        "full_pct": 12.947,
+        "cpu_pct": 3.131
+      },
+      "status": {
+        "span_ms": 231.526576,
+        "slack_ms": 2.369678,
+        "max_gap_ms": 4.454875,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 1420.0,
+        "sata_kib": 5096.0,
+        "nvme_avg_depth": 0.203,
+        "sata_avg_depth": 0.97613,
+        "nvme_weighted_ms": 47,
+        "sata_weighted_ms": 226,
+        "io_pct": 16.494,
+        "full_pct": 15.289,
+        "cpu_pct": 1.086
+      }
+    },
+    {
+      "trial": 2,
+      "batch": 32,
+      "misses": {
+        "enqueue": 126.383064,
+        "priority_P_enqueue": 136.29229,
+        "inbox": 347.075447,
+        "frame_ack": 528.120647
+      },
+      "status_spikes": 0,
+      "delivery": {
+        "span_ms": 24817.582883,
+        "slack_ms": 2.173336,
+        "max_gap_ms": 5.160374,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 141692.0,
+        "sata_kib": 34136.0,
+        "nvme_avg_depth": 0.42555,
+        "sata_avg_depth": 2.22266,
+        "nvme_weighted_ms": 10561,
+        "sata_weighted_ms": 55161,
+        "io_pct": 40.171,
+        "full_pct": 36.472,
+        "cpu_pct": 1.45
+      },
+      "status": {
+        "span_ms": 7185.501169,
+        "slack_ms": 2.22505,
+        "max_gap_ms": 5.353757,
+        "nvme_peak": 0,
+        "sata_peak": 0,
+        "nvme_kib": 43156.0,
+        "sata_kib": 7748.0,
+        "nvme_avg_depth": 0.22128,
+        "sata_avg_depth": 2.04537,
+        "nvme_weighted_ms": 1590,
+        "sata_weighted_ms": 14697,
+        "io_pct": 34.356,
+        "full_pct": 31.504,
+        "cpu_pct": 1.126
+      }
+    }
+  ],
+  "release_quality": {
+    "nvme_nonzero": 0,
+    "sata_nonzero": 0,
+    "spacing_ms": {
+      "n": 144516,
+      "median": 2.08915,
+      "p95": 2.12604,
+      "max": 10.84235
+    },
+    "read_ms": {
+      "n": 144517,
+      "median": 0.01924,
+      "p95": 0.0295,
+      "max": 0.75758
+    }
+  },
+  "trace_quality": {
+    "nvme_nonzero": 0,
+    "sata_nonzero": 0,
+    "spacing_ms": {
+      "n": 123013,
+      "median": 2.08976,
+      "p95": 2.14945,
+      "max": 10.20651
+    },
+    "read_ms": {
+      "n": 123014,
+      "median": 0.01967,
+      "p95": 0.0328,
+      "max": 0.31909
+    }
+  },
+  "diagnostic": {
+    "arms": {
+      "same": {
+        "batch_misses": 7,
+        "status_spikes": 0,
+        "delivery_misses": 7,
+        "cycles": 5793,
+        "seconds": 73.40862529799999,
+        "throttles": 0,
+        "hashes": 648930,
+        "syncs_per_second": 78.914
+      },
+      "split": {
+        "batch_misses": 9,
+        "status_spikes": 0,
+        "delivery_misses": 9,
+        "cycles": 6853,
+        "seconds": 73.57315442099998,
+        "throttles": 0,
+        "hashes": 800359,
+        "syncs_per_second": 93.145
+      }
+    },
+    "marker_gaps": [
+      {
+        "batch": 1,
+        "sample": 92,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 6,
+        "sample": 85,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 11,
+        "sample": 83,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 12,
+        "sample": 67,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 14,
+        "sample": 75,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 16,
+        "sample": 89,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 17,
+        "sample": 86,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 18,
+        "sample": 71,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 28,
+        "sample": 81,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 34,
+        "sample": 63,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 35,
+        "sample": 65,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 35,
+        "sample": 86,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 37,
+        "sample": 64,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 38,
+        "sample": 93,
+        "missing": [
+          "enqueue"
+        ]
+      },
+      {
+        "batch": 41,
+        "sample": 74,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 44,
+        "sample": 86,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 44,
+        "sample": 94,
+        "missing": [
+          "enqueue"
+        ]
+      },
+      {
+        "batch": 49,
+        "sample": 62,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 52,
+        "sample": 79,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 57,
+        "sample": 79,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 61,
+        "sample": 66,
+        "missing": [
+          "ack"
+        ]
+      },
+      {
+        "batch": 64,
+        "sample": 63,
+        "missing": [
+          "ack"
+        ]
+      }
+    ],
+    "misses": [
+      {
+        "policy": "split",
+        "batch": 13,
+        "sample": 58,
+        "metric": "enqueue",
+        "ms": 11.4984,
+        "wal_union_ms": 10.991496,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.006019,
+        "max_transaction_wait_ms": 0.006019,
+        "max_writer_ms": 0.829979,
+        "client_wait_to_ack_ms": 0.247227,
+        "complete": true,
+        "host": {
+          "span_ms": 12.524667,
+          "slack_ms": 1.026267,
+          "max_gap_ms": 2.103006,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 64.0,
+          "sata_kib": 100.0,
+          "nvme_avg_depth": 0.15968,
+          "sata_avg_depth": 0.87827,
+          "nvme_weighted_ms": 2,
+          "sata_weighted_ms": 11,
+          "io_pct": 27.817,
+          "full_pct": 26.923,
+          "cpu_pct": 0.144
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 14,
+        "sample": 90,
+        "metric": "enqueue",
+        "ms": 9.518306,
+        "wal_union_ms": 8.689945,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.005753,
+        "max_transaction_wait_ms": 0.005753,
+        "max_writer_ms": 8.869439,
+        "client_wait_to_ack_ms": 0.120116,
+        "complete": true,
+        "host": {
+          "span_ms": 12.440439,
+          "slack_ms": 2.922133,
+          "max_gap_ms": 2.107601,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 128.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 2.33111,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 29,
+          "io_pct": 55.496,
+          "full_pct": 49.805,
+          "cpu_pct": 1.961
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 15,
+        "sample": 74,
+        "metric": "enqueue",
+        "ms": 9.785094,
+        "wal_union_ms": 9.102613,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.042153,
+        "max_transaction_wait_ms": 0.042153,
+        "max_writer_ms": 0.0,
+        "client_wait_to_ack_ms": 0.460468,
+        "complete": true,
+        "host": {
+          "span_ms": 12.468446,
+          "slack_ms": 2.683352,
+          "max_gap_ms": 2.095446,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 68.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 3.44871,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 43,
+          "io_pct": 37.775,
+          "full_pct": 33.693,
+          "cpu_pct": 3.745
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 19,
+        "sample": 26,
+        "metric": "enqueue",
+        "ms": 110.962569,
+        "wal_union_ms": 110.323231,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.006056,
+        "max_transaction_wait_ms": 0.006056,
+        "max_writer_ms": 2.029107,
+        "client_wait_to_ack_ms": 0.497226,
+        "complete": true,
+        "host": {
+          "span_ms": 114.34757,
+          "slack_ms": 3.385001,
+          "max_gap_ms": 2.953285,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 640.0,
+          "sata_kib": 240.0,
+          "nvme_avg_depth": 0.20114,
+          "sata_avg_depth": 3.42814,
+          "nvme_weighted_ms": 23,
+          "sata_weighted_ms": 392,
+          "io_pct": 38.433,
+          "full_pct": 34.233,
+          "cpu_pct": 2.868
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 19,
+        "sample": 26,
+        "metric": "inbox",
+        "ms": 446.808405,
+        "wal_union_ms": 445.147947,
+        "db_union_ms": 0.0,
+        "longest_stage": "dispatch",
+        "max_sync_wait_ms": 0.006056,
+        "max_transaction_wait_ms": 0.006056,
+        "max_writer_ms": 2.868018,
+        "client_wait_to_ack_ms": 0.497226,
+        "complete": true,
+        "host": {
+          "span_ms": 449.642201,
+          "slack_ms": 2.833796,
+          "max_gap_ms": 5.134425,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 2368.0,
+          "sata_kib": 2592.0,
+          "nvme_avg_depth": 0.19571,
+          "sata_avg_depth": 6.41176,
+          "nvme_weighted_ms": 88,
+          "sata_weighted_ms": 2883,
+          "io_pct": 46.162,
+          "full_pct": 41.895,
+          "cpu_pct": 1.449
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 19,
+        "sample": 26,
+        "metric": "frame_ack",
+        "ms": 671.610455,
+        "wal_union_ms": 668.961036,
+        "db_union_ms": 0.0,
+        "longest_stage": "dispatch",
+        "max_sync_wait_ms": 0.006056,
+        "max_transaction_wait_ms": 0.10916,
+        "max_writer_ms": 5.335428,
+        "client_wait_to_ack_ms": 0.497226,
+        "complete": true,
+        "host": {
+          "span_ms": 673.678705,
+          "slack_ms": 2.06825,
+          "max_gap_ms": 5.134425,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 4344.0,
+          "sata_kib": 2744.0,
+          "nvme_avg_depth": 0.25383,
+          "sata_avg_depth": 5.02317,
+          "nvme_weighted_ms": 171,
+          "sata_weighted_ms": 3384,
+          "io_pct": 44.006,
+          "full_pct": 39.854,
+          "cpu_pct": 1.679
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 19,
+        "sample": 3,
+        "metric": "priority_P_enqueue",
+        "ms": 129.823357,
+        "wal_union_ms": 129.198188,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.005675,
+        "max_transaction_wait_ms": 0.005675,
+        "max_writer_ms": 2.424661,
+        "client_wait_to_ack_ms": 0.315406,
+        "complete": true,
+        "host": {
+          "span_ms": 131.773712,
+          "slack_ms": 1.950355,
+          "max_gap_ms": 3.444207,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 768.0,
+          "sata_kib": 88.0,
+          "nvme_avg_depth": 0.21249,
+          "sata_avg_depth": 2.18556,
+          "nvme_weighted_ms": 28,
+          "sata_weighted_ms": 288,
+          "io_pct": 38.165,
+          "full_pct": 34.737,
+          "cpu_pct": 1.225
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 27,
+        "sample": 38,
+        "metric": "enqueue",
+        "ms": 11.883476,
+        "wal_union_ms": 11.333329,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.0,
+        "max_transaction_wait_ms": 0.0,
+        "max_writer_ms": 0.0,
+        "client_wait_to_ack_ms": 0.510724,
+        "complete": true,
+        "host": {
+          "span_ms": 12.521395,
+          "slack_ms": 0.637919,
+          "max_gap_ms": 2.09373,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 68.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 1.03822,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 13,
+          "io_pct": 28.895,
+          "full_pct": 28.695,
+          "cpu_pct": 1.366
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 32,
+        "sample": 22,
+        "metric": "enqueue",
+        "ms": 11.575759,
+        "wal_union_ms": 11.04114,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.0,
+        "max_transaction_wait_ms": 0.0,
+        "max_writer_ms": 0.0,
+        "client_wait_to_ack_ms": 0.046961,
+        "complete": true,
+        "host": {
+          "span_ms": 12.56864,
+          "slack_ms": 0.992881,
+          "max_gap_ms": 2.105,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 76.0,
+          "nvme_avg_depth": 0.23869,
+          "sata_avg_depth": 1.03432,
+          "nvme_weighted_ms": 3,
+          "sata_weighted_ms": 13,
+          "io_pct": 28.667,
+          "full_pct": 24.665,
+          "cpu_pct": 5.108
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 34,
+        "sample": 54,
+        "metric": "enqueue",
+        "ms": 11.61353,
+        "wal_union_ms": 10.862489,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.005738,
+        "max_transaction_wait_ms": 0.005738,
+        "max_writer_ms": 2.243646,
+        "client_wait_to_ack_ms": 0.409623,
+        "complete": true,
+        "host": {
+          "span_ms": 14.656846,
+          "slack_ms": 3.043316,
+          "max_gap_ms": 2.095887,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 64.0,
+          "sata_kib": 116.0,
+          "nvme_avg_depth": 0.27291,
+          "sata_avg_depth": 2.25151,
+          "nvme_weighted_ms": 4,
+          "sata_weighted_ms": 33,
+          "io_pct": 33.609,
+          "full_pct": 29.256,
+          "cpu_pct": 2.279
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 45,
+        "sample": 43,
+        "metric": "priority_P_enqueue",
+        "ms": 11.890721,
+        "wal_union_ms": 11.06228,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.025079,
+        "max_transaction_wait_ms": 0.025079,
+        "max_writer_ms": 0.815874,
+        "client_wait_to_ack_ms": 1.025091,
+        "complete": true,
+        "host": {
+          "span_ms": 12.429537,
+          "slack_ms": 0.538816,
+          "max_gap_ms": 2.097333,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 64.0,
+          "sata_kib": 48.0,
+          "nvme_avg_depth": 0.24136,
+          "sata_avg_depth": 0.96544,
+          "nvme_weighted_ms": 3,
+          "sata_weighted_ms": 12,
+          "io_pct": 21.071,
+          "full_pct": 20.966,
+          "cpu_pct": 0.603
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 46,
+        "sample": 22,
+        "metric": "enqueue",
+        "ms": 113.212122,
+        "wal_union_ms": 112.380031,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.004493,
+        "max_transaction_wait_ms": 0.004493,
+        "max_writer_ms": 37.543506,
+        "client_wait_to_ack_ms": 2.01551,
+        "complete": true,
+        "host": {
+          "span_ms": 114.415226,
+          "slack_ms": 1.203104,
+          "max_gap_ms": 2.972209,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 352.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 3.51352,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 402,
+          "io_pct": 74.489,
+          "full_pct": 67.893,
+          "cpu_pct": 0.962
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 46,
+        "sample": 22,
+        "metric": "inbox",
+        "ms": 331.452626,
+        "wal_union_ms": 305.172723,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.267162,
+        "max_transaction_wait_ms": 0.267162,
+        "max_writer_ms": 170.886909,
+        "client_wait_to_ack_ms": 2.01551,
+        "complete": true,
+        "host": {
+          "span_ms": 333.283026,
+          "slack_ms": 1.8304,
+          "max_gap_ms": 3.956126,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 1008.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 3.18948,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 1063,
+          "io_pct": 64.944,
+          "full_pct": 58.215,
+          "cpu_pct": 1.515
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 46,
+        "sample": 6,
+        "metric": "frame_ack",
+        "ms": 582.629418,
+        "wal_union_ms": 553.944514,
+        "db_union_ms": 0.0,
+        "longest_stage": "BW",
+        "max_sync_wait_ms": 0.112896,
+        "max_transaction_wait_ms": 0.126132,
+        "max_writer_ms": 63.46222,
+        "client_wait_to_ack_ms": 1.898488,
+        "complete": true,
+        "host": {
+          "span_ms": 583.759709,
+          "slack_ms": 1.130291,
+          "max_gap_ms": 5.336422,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 2068.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 3.27875,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 1914,
+          "io_pct": 70.246,
+          "full_pct": 63.452,
+          "cpu_pct": 1.498
+        }
+      },
+      {
+        "policy": "same",
+        "batch": 46,
+        "sample": 11,
+        "metric": "priority_P_enqueue",
+        "ms": 113.211999,
+        "wal_union_ms": 112.856929,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.007368,
+        "max_transaction_wait_ms": 0.0,
+        "max_writer_ms": 39.735309,
+        "client_wait_to_ack_ms": 0.218239,
+        "complete": true,
+        "host": {
+          "span_ms": 115.569007,
+          "slack_ms": 2.357008,
+          "max_gap_ms": 2.074451,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 380.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 4.70714,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 544,
+          "io_pct": 59.465,
+          "full_pct": 56.924,
+          "cpu_pct": 1.538
+        }
+      },
+      {
+        "policy": "split",
+        "batch": 48,
+        "sample": 2,
+        "metric": "enqueue",
+        "ms": 11.595737,
+        "wal_union_ms": 11.054204,
+        "db_union_ms": 0.0,
+        "longest_stage": "enqueue",
+        "max_sync_wait_ms": 0.0,
+        "max_transaction_wait_ms": 0.0,
+        "max_writer_ms": 0.747437,
+        "client_wait_to_ack_ms": 0.204955,
+        "complete": true,
+        "host": {
+          "span_ms": 12.545081,
+          "slack_ms": 0.949344,
+          "max_gap_ms": 2.105814,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 64.0,
+          "sata_kib": 84.0,
+          "nvme_avg_depth": 0.15943,
+          "sata_avg_depth": 1.67396,
+          "nvme_weighted_ms": 2,
+          "sata_weighted_ms": 21,
+          "io_pct": 27.963,
+          "full_pct": 27.62,
+          "cpu_pct": 0.112
+        }
+      }
+    ],
+    "wal": {
+      "same_under5": {
+        "counts_by_batch": {
+          "1": 698,
+          "4": 694,
+          "5": 698,
+          "8": 694,
+          "10": 696,
+          "11": 696,
+          "14": 691,
+          "15": 682,
+          "17": 687,
+          "20": 697,
+          "21": 692,
+          "24": 695,
+          "26": 685,
+          "27": 697,
+          "30": 687,
+          "31": 685,
+          "33": 682,
+          "36": 697,
+          "37": 693,
+          "40": 687,
+          "42": 689,
+          "43": 687,
+          "46": 509,
+          "47": 688,
+          "49": 686,
+          "52": 684,
+          "53": 693,
+          "56": 689,
+          "58": 695,
+          "59": 691,
+          "62": 690,
+          "63": 692
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 21926,
+            "median": 0.04786,
+            "p95": 0.06355,
+            "max": 0.15515
+          },
+          "cpu_pct": {
+            "n": 21926,
+            "median": 2.77,
+            "p95": 15.173,
+            "max": 64.095
+          },
+          "full_pct": {
+            "n": 21926,
+            "median": 9.0385,
+            "p95": 23.865,
+            "max": 59.515
+          },
+          "io_pct": {
+            "n": 21926,
+            "median": 10.186,
+            "p95": 25.493,
+            "max": 64.542
+          },
+          "max_gap_ms": {
+            "n": 21926,
+            "median": 2.09077,
+            "p95": 2.57383,
+            "max": 5.57999
+          },
+          "ms": {
+            "n": 21926,
+            "median": 0.98689,
+            "p95": 1.66799,
+            "max": 4.99335
+          },
+          "nvme_avg_depth": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 2.91366
+          },
+          "nvme_kib": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 280.0
+          },
+          "nvme_peak": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0,
+            "max": 6
+          },
+          "prior_cpu_pct": {
+            "n": 21926,
+            "median": 3.166,
+            "p95": 12.709,
+            "max": 57.236
+          },
+          "prior_full_pct": {
+            "n": 21926,
+            "median": 9.2015,
+            "p95": 24.883,
+            "max": 99.153
+          },
+          "prior_io_pct": {
+            "n": 21926,
+            "median": 10.2385,
+            "p95": 27.505,
+            "max": 99.804
+          },
+          "prior_ms": {
+            "n": 21926,
+            "median": 8.29954,
+            "p95": 8.57081,
+            "max": 9.8772
+          },
+          "prior_nvme": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.96747
+          },
+          "prior_sata": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 21926,
+            "median": 1.08283,
+            "p95": 2.88436,
+            "max": 18.06405
+          },
+          "sata_avg_depth": {
+            "n": 21926,
+            "median": 1.12676,
+            "p95": 1.93036,
+            "max": 21.34052
+          },
+          "sata_kib": {
+            "n": 21926,
+            "median": 100.0,
+            "p95": 244.0,
+            "max": 1176.0
+          },
+          "sata_peak": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 21926,
+            "median": 3.0,
+            "p95": 7,
+            "max": 50
+          },
+          "slack_ms": {
+            "n": 21926,
+            "median": 1.76977,
+            "p95": 3.65794,
+            "max": 7.20887
+          },
+          "span_ms": {
+            "n": 21926,
+            "median": 2.3634,
+            "p95": 4.28081,
+            "max": 9.54996
+          },
+          "tx_wait_ms": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0.13529,
+            "max": 2.86252
+          },
+          "wait_ms": {
+            "n": 21926,
+            "median": 0.0,
+            "p95": 0.2845,
+            "max": 2.86252
+          }
+        },
+        "longest": {
+          "batch": 63,
+          "stage": "receive",
+          "span_ms": 6.272779,
+          "slack_ms": 1.27943,
+          "max_gap_ms": 2.095907,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 56.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 1.59419,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 10,
+          "io_pct": 19.21,
+          "full_pct": 15.894,
+          "cpu_pct": 2.949,
+          "prior_nvme_depth": 0.0,
+          "prior_sata_depth": 16.89546,
+          "prior_ms": 8.404623,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 72.877,
+          "prior_full_pct": 64.833,
+          "prior_cpu_pct": 1.214,
+          "ms": 4.993349,
+          "wait_ms": 0.0,
+          "cpu_ms": 0.089072,
+          "tx_wait_ms": 0.529022
+        }
+      },
+      "same_5to20": {
+        "counts_by_batch": {
+          "1": 6,
+          "4": 9,
+          "5": 6,
+          "8": 11,
+          "10": 9,
+          "11": 9,
+          "14": 13,
+          "15": 22,
+          "17": 18,
+          "20": 8,
+          "21": 11,
+          "24": 10,
+          "26": 18,
+          "27": 9,
+          "30": 16,
+          "31": 19,
+          "33": 23,
+          "36": 8,
+          "37": 12,
+          "40": 18,
+          "42": 14,
+          "43": 15,
+          "46": 7,
+          "47": 18,
+          "49": 18,
+          "52": 19,
+          "53": 12,
+          "56": 17,
+          "58": 9,
+          "59": 14,
+          "62": 15,
+          "63": 11
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 424,
+            "median": 0.05155,
+            "p95": 0.06925,
+            "max": 0.09439
+          },
+          "cpu_pct": {
+            "n": 424,
+            "median": 1.393,
+            "p95": 6.247,
+            "max": 18.212
+          },
+          "full_pct": {
+            "n": 424,
+            "median": 38.289,
+            "p95": 68.343,
+            "max": 83.119
+          },
+          "io_pct": {
+            "n": 424,
+            "median": 40.833,
+            "p95": 72.409,
+            "max": 85.958
+          },
+          "max_gap_ms": {
+            "n": 424,
+            "median": 2.12445,
+            "p95": 3.81456,
+            "max": 5.34436
+          },
+          "ms": {
+            "n": 424,
+            "median": 11.31125,
+            "p95": 12.79007,
+            "max": 16.10257
+          },
+          "nvme_avg_depth": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.40093
+          },
+          "nvme_kib": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 160.0
+          },
+          "nvme_peak": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0,
+            "max": 5
+          },
+          "prior_cpu_pct": {
+            "n": 424,
+            "median": 3.227,
+            "p95": 13.982,
+            "max": 29.378
+          },
+          "prior_full_pct": {
+            "n": 424,
+            "median": 8.9975,
+            "p95": 28.54,
+            "max": 85.34
+          },
+          "prior_io_pct": {
+            "n": 424,
+            "median": 10.472,
+            "p95": 30.727,
+            "max": 86.206
+          },
+          "prior_ms": {
+            "n": 424,
+            "median": 8.29813,
+            "p95": 8.55881,
+            "max": 9.84288
+          },
+          "prior_nvme": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.0
+          },
+          "prior_sata": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 424,
+            "median": 1.07987,
+            "p95": 2.64106,
+            "max": 7.89144
+          },
+          "sata_avg_depth": {
+            "n": 424,
+            "median": 2.00137,
+            "p95": 3.52153,
+            "max": 7.76771
+          },
+          "sata_kib": {
+            "n": 424,
+            "median": 196.0,
+            "p95": 304.0,
+            "max": 2240.0
+          },
+          "sata_peak": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 424,
+            "median": 27.0,
+            "p95": 51,
+            "max": 70
+          },
+          "slack_ms": {
+            "n": 424,
+            "median": 2.07257,
+            "p95": 3.73179,
+            "max": 5.97473
+          },
+          "span_ms": {
+            "n": 424,
+            "median": 12.73721,
+            "p95": 15.60826,
+            "max": 18.72613
+          },
+          "tx_wait_ms": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0.09715,
+            "max": 0.83067
+          },
+          "wait_ms": {
+            "n": 424,
+            "median": 0.0,
+            "p95": 0.27904,
+            "max": 0.89599
+          }
+        },
+        "longest": {
+          "batch": 63,
+          "stage": "BW",
+          "span_ms": 18.726127,
+          "slack_ms": 2.623556,
+          "max_gap_ms": 2.137831,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 284.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 3.52449,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 66,
+          "io_pct": 51.116,
+          "full_pct": 47.1,
+          "cpu_pct": 0.78,
+          "prior_nvme_depth": 0.0,
+          "prior_sata_depth": 2.64106,
+          "prior_ms": 8.330004,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 27.971,
+          "prior_full_pct": 25.366,
+          "prior_cpu_pct": 0.156,
+          "ms": 16.102571,
+          "wait_ms": 0.0,
+          "cpu_ms": 0.055235,
+          "tx_wait_ms": 0.0
+        }
+      },
+      "split_under5": {
+        "counts_by_batch": {
+          "2": 696,
+          "3": 697,
+          "6": 695,
+          "7": 694,
+          "9": 694,
+          "12": 686,
+          "13": 687,
+          "16": 696,
+          "18": 690,
+          "19": 484,
+          "22": 697,
+          "23": 694,
+          "25": 684,
+          "28": 683,
+          "29": 699,
+          "32": 693,
+          "34": 692,
+          "35": 693,
+          "38": 700,
+          "39": 687,
+          "41": 696,
+          "44": 686,
+          "45": 694,
+          "48": 691,
+          "50": 696,
+          "51": 690,
+          "54": 693,
+          "55": 688,
+          "57": 693,
+          "60": 689,
+          "61": 691,
+          "64": 697
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 21945,
+            "median": 0.04784,
+            "p95": 0.06387,
+            "max": 0.1663
+          },
+          "cpu_pct": {
+            "n": 21945,
+            "median": 2.955,
+            "p95": 15.222,
+            "max": 57.74
+          },
+          "full_pct": {
+            "n": 21945,
+            "median": 10.089,
+            "p95": 26.753,
+            "max": 88.744
+          },
+          "io_pct": {
+            "n": 21945,
+            "median": 11.348,
+            "p95": 28.593,
+            "max": 89.277
+          },
+          "max_gap_ms": {
+            "n": 21945,
+            "median": 2.09071,
+            "p95": 2.6867,
+            "max": 5.60408
+          },
+          "ms": {
+            "n": 21945,
+            "median": 0.98585,
+            "p95": 1.63383,
+            "max": 4.94471
+          },
+          "nvme_avg_depth": {
+            "n": 21945,
+            "median": 0.0,
+            "p95": 0.97104,
+            "max": 31.08691
+          },
+          "nvme_kib": {
+            "n": 21945,
+            "median": 0.0,
+            "p95": 64.0,
+            "max": 332.0
+          },
+          "nvme_peak": {
+            "n": 21945,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 21945,
+            "median": 0,
+            "p95": 4,
+            "max": 65
+          },
+          "prior_cpu_pct": {
+            "n": 21945,
+            "median": 3.315,
+            "p95": 12.294,
+            "max": 51.925
+          },
+          "prior_full_pct": {
+            "n": 21945,
+            "median": 10.356,
+            "p95": 24.309,
+            "max": 79.463
+          },
+          "prior_io_pct": {
+            "n": 21945,
+            "median": 11.508,
+            "p95": 26.38,
+            "max": 80.217
+          },
+          "prior_ms": {
+            "n": 21945,
+            "median": 8.29994,
+            "p95": 8.63571,
+            "max": 9.9467
+          },
+          "prior_nvme": {
+            "n": 21945,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 21945,
+            "median": 0.13901,
+            "p95": 0.71833,
+            "max": 10.35517
+          },
+          "prior_sata": {
+            "n": 21945,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 21945,
+            "median": 0.96648,
+            "p95": 1.94076,
+            "max": 29.84202
+          },
+          "sata_avg_depth": {
+            "n": 21945,
+            "median": 0.97056,
+            "p95": 1.69775,
+            "max": 37.26487
+          },
+          "sata_kib": {
+            "n": 21945,
+            "median": 92.0,
+            "p95": 168.0,
+            "max": 2472.0
+          },
+          "sata_peak": {
+            "n": 21945,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 21945,
+            "median": 3,
+            "p95": 6,
+            "max": 142
+          },
+          "slack_ms": {
+            "n": 21945,
+            "median": 1.76307,
+            "p95": 3.69162,
+            "max": 7.15765
+          },
+          "span_ms": {
+            "n": 21945,
+            "median": 2.29365,
+            "p95": 4.29661,
+            "max": 8.3783
+          },
+          "tx_wait_ms": {
+            "n": 21945,
+            "median": 0.0,
+            "p95": 0.13835,
+            "max": 1.88182
+          },
+          "wait_ms": {
+            "n": 21945,
+            "median": 0.0,
+            "p95": 0.28538,
+            "max": 1.88182
+          }
+        },
+        "longest": {
+          "batch": 64,
+          "stage": "sent",
+          "span_ms": 6.228703,
+          "slack_ms": 1.283994,
+          "max_gap_ms": 2.089543,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 84.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 5.77969,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 36,
+          "io_pct": 30.327,
+          "full_pct": 25.029,
+          "cpu_pct": 4.704,
+          "prior_nvme_depth": 0.48219,
+          "prior_sata_depth": 1.80823,
+          "prior_ms": 8.295414,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 36.984,
+          "prior_full_pct": 33.826,
+          "prior_cpu_pct": 0.241,
+          "ms": 4.944709,
+          "wait_ms": 0.123654,
+          "cpu_ms": 0.055531,
+          "tx_wait_ms": 0.123654
+        }
+      },
+      "split_5to20": {
+        "counts_by_batch": {
+          "2": 9,
+          "3": 9,
+          "6": 9,
+          "7": 11,
+          "9": 10,
+          "12": 18,
+          "13": 16,
+          "16": 7,
+          "18": 12,
+          "19": 11,
+          "22": 8,
+          "23": 11,
+          "25": 20,
+          "28": 22,
+          "29": 5,
+          "32": 13,
+          "34": 11,
+          "35": 9,
+          "38": 3,
+          "39": 17,
+          "41": 8,
+          "44": 18,
+          "45": 11,
+          "48": 15,
+          "50": 10,
+          "51": 16,
+          "54": 12,
+          "55": 17,
+          "57": 10,
+          "60": 17,
+          "61": 12,
+          "64": 7
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 384,
+            "median": 0.05172,
+            "p95": 0.06843,
+            "max": 0.09979
+          },
+          "cpu_pct": {
+            "n": 384,
+            "median": 1.431,
+            "p95": 7.408,
+            "max": 20.548
+          },
+          "full_pct": {
+            "n": 384,
+            "median": 31.5795,
+            "p95": 43.898,
+            "max": 49.048
+          },
+          "io_pct": {
+            "n": 384,
+            "median": 34.717,
+            "p95": 46.834,
+            "max": 55.101
+          },
+          "max_gap_ms": {
+            "n": 384,
+            "median": 2.10448,
+            "p95": 3.61584,
+            "max": 5.26328
+          },
+          "ms": {
+            "n": 384,
+            "median": 11.11334,
+            "p95": 14.02666,
+            "max": 19.70794
+          },
+          "nvme_avg_depth": {
+            "n": 384,
+            "median": 0.16193,
+            "p95": 0.48177,
+            "max": 0.71753
+          },
+          "nvme_kib": {
+            "n": 384,
+            "median": 64.0,
+            "p95": 128.0,
+            "max": 128.0
+          },
+          "nvme_peak": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 384,
+            "median": 2.0,
+            "p95": 6,
+            "max": 9
+          },
+          "prior_cpu_pct": {
+            "n": 384,
+            "median": 3.2875,
+            "p95": 12.105,
+            "max": 34.599
+          },
+          "prior_full_pct": {
+            "n": 384,
+            "median": 10.643,
+            "p95": 29.807,
+            "max": 55.428
+          },
+          "prior_io_pct": {
+            "n": 384,
+            "median": 12.1825,
+            "p95": 33.245,
+            "max": 55.998
+          },
+          "prior_ms": {
+            "n": 384,
+            "median": 8.28655,
+            "p95": 8.58045,
+            "max": 9.32446
+          },
+          "prior_nvme": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 384,
+            "median": 0.13437,
+            "p95": 0.70875,
+            "max": 1.08131
+          },
+          "prior_sata": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 384,
+            "median": 0.9631,
+            "p95": 2.88669,
+            "max": 73.13796
+          },
+          "sata_avg_depth": {
+            "n": 384,
+            "median": 1.8138,
+            "p95": 2.80606,
+            "max": 11.80583
+          },
+          "sata_kib": {
+            "n": 384,
+            "median": 100.0,
+            "p95": 184.0,
+            "max": 8060.0
+          },
+          "sata_peak": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 384,
+            "median": 23.0,
+            "p95": 41,
+            "max": 175
+          },
+          "slack_ms": {
+            "n": 384,
+            "median": 1.89227,
+            "p95": 3.65617,
+            "max": 5.99896
+          },
+          "span_ms": {
+            "n": 384,
+            "median": 12.57669,
+            "p95": 16.66469,
+            "max": 23.16376
+          },
+          "tx_wait_ms": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0.12352,
+            "max": 0.8504
+          },
+          "wait_ms": {
+            "n": 384,
+            "median": 0.0,
+            "p95": 0.2841,
+            "max": 0.8504
+          }
+        },
+        "longest": {
+          "batch": 64,
+          "stage": "dispatch",
+          "span_ms": 20.320912,
+          "slack_ms": 0.61297,
+          "max_gap_ms": 3.657071,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 128.0,
+          "sata_kib": 68.0,
+          "nvme_avg_depth": 0.19684,
+          "sata_avg_depth": 3.7892,
+          "nvme_weighted_ms": 4,
+          "sata_weighted_ms": 77,
+          "io_pct": 55.101,
+          "full_pct": 49.048,
+          "cpu_pct": 7.411,
+          "prior_nvme_depth": 0.0,
+          "prior_sata_depth": 73.13796,
+          "prior_ms": 8.340402,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 54.865,
+          "prior_full_pct": 51.185,
+          "prior_cpu_pct": 2.134,
+          "ms": 19.707942,
+          "wait_ms": 0.185818,
+          "cpu_ms": 0.067256,
+          "tx_wait_ms": 0.185818
+        }
+      },
+      "same_20plus": {
+        "counts_by_batch": {
+          "4": 1,
+          "5": 2,
+          "14": 1,
+          "15": 2,
+          "21": 1,
+          "30": 1,
+          "42": 2,
+          "46": 210,
+          "58": 2,
+          "59": 1
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 223,
+            "median": 0.09811,
+            "p95": 0.20646,
+            "max": 0.2613
+          },
+          "cpu_pct": {
+            "n": 223,
+            "median": 1.735,
+            "p95": 4.279,
+            "max": 6.581
+          },
+          "full_pct": {
+            "n": 223,
+            "median": 63.906,
+            "p95": 73.25,
+            "max": 79.283
+          },
+          "io_pct": {
+            "n": 223,
+            "median": 71.877,
+            "p95": 81.095,
+            "max": 87.236
+          },
+          "max_gap_ms": {
+            "n": 223,
+            "median": 2.76672,
+            "p95": 4.92621,
+            "max": 5.78712
+          },
+          "ms": {
+            "n": 223,
+            "median": 76.24519,
+            "p95": 122.67185,
+            "max": 246.2536
+          },
+          "nvme_avg_depth": {
+            "n": 223,
+            "median": 0.0,
+            "p95": 0.00705,
+            "max": 0.29421
+          },
+          "nvme_kib": {
+            "n": 223,
+            "median": 0.0,
+            "p95": 12.0,
+            "max": 768.0
+          },
+          "nvme_peak": {
+            "n": 223,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 223,
+            "median": 0,
+            "p95": 1,
+            "max": 18
+          },
+          "prior_cpu_pct": {
+            "n": 223,
+            "median": 0.769,
+            "p95": 9.333,
+            "max": 25.642
+          },
+          "prior_full_pct": {
+            "n": 223,
+            "median": 70.954,
+            "p95": 94.838,
+            "max": 99.821
+          },
+          "prior_io_pct": {
+            "n": 223,
+            "median": 86.232,
+            "p95": 99.788,
+            "max": 99.826
+          },
+          "prior_ms": {
+            "n": 223,
+            "median": 8.30321,
+            "p95": 8.58558,
+            "max": 9.13886
+          },
+          "prior_nvme": {
+            "n": 223,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 223,
+            "median": 0.0,
+            "p95": 0.0,
+            "max": 0.63663
+          },
+          "prior_sata": {
+            "n": 223,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 223,
+            "median": 0.97748,
+            "p95": 22.32978,
+            "max": 37.50864
+          },
+          "sata_avg_depth": {
+            "n": 223,
+            "median": 4.01859,
+            "p95": 6.4355,
+            "max": 13.43031
+          },
+          "sata_kib": {
+            "n": 223,
+            "median": 256.0,
+            "p95": 604.0,
+            "max": 1844.0
+          },
+          "sata_peak": {
+            "n": 223,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 223,
+            "median": 360,
+            "p95": 638,
+            "max": 2074
+          },
+          "slack_ms": {
+            "n": 223,
+            "median": 2.31057,
+            "p95": 3.81048,
+            "max": 5.23935
+          },
+          "span_ms": {
+            "n": 223,
+            "median": 77.31522,
+            "p95": 123.8116,
+            "max": 248.98212
+          },
+          "tx_wait_ms": {
+            "n": 223,
+            "median": 0.0,
+            "p95": 0.42027,
+            "max": 1.64061
+          },
+          "wait_ms": {
+            "n": 223,
+            "median": 0.00354,
+            "p95": 0.6033,
+            "max": 1.63642
+          }
+        },
+        "longest": {
+          "batch": 59,
+          "stage": "BW",
+          "span_ms": 248.447807,
+          "slack_ms": 2.194202,
+          "max_gap_ms": 4.053439,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 0.0,
+          "sata_kib": 1844.0,
+          "nvme_avg_depth": 0.0,
+          "sata_avg_depth": 8.34783,
+          "nvme_weighted_ms": 0,
+          "sata_weighted_ms": 2074,
+          "io_pct": 79.901,
+          "full_pct": 73.25,
+          "cpu_pct": 1.047,
+          "prior_nvme_depth": 0.0,
+          "prior_sata_depth": 0.0,
+          "prior_ms": 6.885688,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 94.224,
+          "prior_full_pct": 89.301,
+          "prior_cpu_pct": 1.539,
+          "ms": 246.253605,
+          "wait_ms": 0.158252,
+          "cpu_ms": 0.054102,
+          "tx_wait_ms": 0.0
+        }
+      },
+      "split_20plus": {
+        "counts_by_batch": {
+          "9": 2,
+          "12": 1,
+          "13": 1,
+          "19": 232,
+          "25": 1,
+          "35": 2,
+          "38": 1,
+          "57": 1
+        },
+        "stats": {
+          "cpu_ms": {
+            "n": 241,
+            "median": 0.06656,
+            "p95": 0.08729,
+            "max": 0.24302
+          },
+          "cpu_pct": {
+            "n": 241,
+            "median": 1.383,
+            "p95": 3.878,
+            "max": 10.595
+          },
+          "full_pct": {
+            "n": 241,
+            "median": 34.306,
+            "p95": 42.06,
+            "max": 61.325
+          },
+          "io_pct": {
+            "n": 241,
+            "median": 38.072,
+            "p95": 44.105,
+            "max": 73.218
+          },
+          "max_gap_ms": {
+            "n": 241,
+            "median": 2.88091,
+            "p95": 4.9153,
+            "max": 5.66305
+          },
+          "ms": {
+            "n": 241,
+            "median": 66.58981,
+            "p95": 114.0151,
+            "max": 363.93078
+          },
+          "nvme_avg_depth": {
+            "n": 241,
+            "median": 0.21269,
+            "p95": 0.27891,
+            "max": 0.80168
+          },
+          "nvme_kib": {
+            "n": 241,
+            "median": 384.0,
+            "p95": 704.0,
+            "max": 2176.0
+          },
+          "nvme_peak": {
+            "n": 241,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "nvme_weighted_ms": {
+            "n": 241,
+            "median": 15,
+            "p95": 27,
+            "max": 93
+          },
+          "prior_cpu_pct": {
+            "n": 241,
+            "median": 0.362,
+            "p95": 8.092,
+            "max": 14.08
+          },
+          "prior_full_pct": {
+            "n": 241,
+            "median": 30.444,
+            "p95": 44.018,
+            "max": 98.939
+          },
+          "prior_io_pct": {
+            "n": 241,
+            "median": 33.245,
+            "p95": 46.032,
+            "max": 99.772
+          },
+          "prior_ms": {
+            "n": 241,
+            "median": 8.31673,
+            "p95": 8.7795,
+            "max": 9.76306
+          },
+          "prior_nvme": {
+            "n": 241,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_nvme_depth": {
+            "n": 241,
+            "median": 0.15929,
+            "p95": 0.7166,
+            "max": 1.55256
+          },
+          "prior_sata": {
+            "n": 241,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "prior_sata_depth": {
+            "n": 241,
+            "median": 0.0,
+            "p95": 10.24588,
+            "max": 125.59811
+          },
+          "sata_avg_depth": {
+            "n": 241,
+            "median": 2.82879,
+            "p95": 4.90963,
+            "max": 30.80281
+          },
+          "sata_kib": {
+            "n": 241,
+            "median": 88.0,
+            "p95": 592.0,
+            "max": 2756.0
+          },
+          "sata_peak": {
+            "n": 241,
+            "median": 0,
+            "p95": 0,
+            "max": 0
+          },
+          "sata_weighted_ms": {
+            "n": 241,
+            "median": 196,
+            "p95": 687,
+            "max": 9194
+          },
+          "slack_ms": {
+            "n": 241,
+            "median": 2.21812,
+            "p95": 3.57978,
+            "max": 5.25952
+          },
+          "span_ms": {
+            "n": 241,
+            "median": 67.05179,
+            "p95": 116.48491,
+            "max": 365.59877
+          },
+          "tx_wait_ms": {
+            "n": 241,
+            "median": 0.0,
+            "p95": 0.34117,
+            "max": 2.50902
+          },
+          "wait_ms": {
+            "n": 241,
+            "median": 0.0,
+            "p95": 0.57611,
+            "max": 2.50902
+          }
+        },
+        "longest": {
+          "batch": 57,
+          "stage": "enqueue",
+          "span_ms": 365.59877,
+          "slack_ms": 1.667989,
+          "max_gap_ms": 3.052777,
+          "nvme_peak": 0,
+          "sata_peak": 0,
+          "nvme_kib": 2176.0,
+          "sata_kib": 1204.0,
+          "nvme_avg_depth": 0.25438,
+          "sata_avg_depth": 25.14779,
+          "nvme_weighted_ms": 93,
+          "sata_weighted_ms": 9194,
+          "io_pct": 57.368,
+          "full_pct": 52.48,
+          "cpu_pct": 1.252,
+          "prior_nvme_depth": 0.0,
+          "prior_sata_depth": 125.59811,
+          "prior_ms": 7.014437,
+          "prior_nvme": 0,
+          "prior_sata": 0,
+          "prior_io_pct": 43.026,
+          "prior_full_pct": 38.578,
+          "prior_cpu_pct": 3.079,
+          "ms": 363.930781,
+          "wait_ms": 0.325207,
+          "cpu_ms": 0.076221,
+          "tx_wait_ms": 0.330707
+        }
+      }
+    }
+  }
+}

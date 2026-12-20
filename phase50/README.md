@@ -34,3 +34,5 @@ Reproduce the first burst chart with Matplotlib installed using the verified NVM
 ```sh
 MPLBACKEND=Agg python3 -B phase50/plot.py "$handoff"
 ```
+
+The [reversed placement](evidence/sata.json) uses [sata.sha256](sata.sha256). For each handoff the verifier also checks the 64 expected pair and writer placements, the shared executable digest within the run, the release decisions and exit, and the host data bounds. The two runs used the same binary. Both queue-depth fallback series use the physical names after column normalization.
