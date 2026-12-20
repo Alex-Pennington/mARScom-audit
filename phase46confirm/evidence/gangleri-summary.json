@@ -1,0 +1,59 @@
+{
+  "measurements_sha256": "3df7ac21fdf0eaec0224ef0c50a3c11123f226199f1510bf64735b8118610e35",
+  "reported_binary_sha256": "ac6d083a3dc06df3f237ff7bdf6309564942cc1c9c878706958bea933ee904d1",
+  "limits_ms": {
+    "enqueue": 9.309444,
+    "inbox": 20.819561,
+    "frame_ack": 27.85116,
+    "priority_P_enqueue": 11.793427,
+    "status_median_ms": 1.6435,
+    "status_p95_ms": 1.946039
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "batch_misses": {
+        "enqueue": 2,
+        "inbox": 3,
+        "frame_ack": 2,
+        "priority_P_enqueue": 1,
+        "status_median_ms": 0,
+        "status_p95_ms": 0
+      },
+      "worst_ms": {
+        "enqueue": 14.132559,
+        "inbox": 32.162984,
+        "frame_ack": 157.061819,
+        "priority_P_enqueue": 82.821058,
+        "status_median_ms": 0.2373015,
+        "status_p95_ms": 0.584866
+      },
+      "individual_misses": 8,
+      "peak_status_ms": 11.762222,
+      "passed": false
+    },
+    {
+      "trial": 2,
+      "batch_misses": {
+        "enqueue": 2,
+        "inbox": 8,
+        "frame_ack": 6,
+        "priority_P_enqueue": 2,
+        "status_median_ms": 0,
+        "status_p95_ms": 0
+      },
+      "worst_ms": {
+        "enqueue": 28.224608,
+        "inbox": 57.277162,
+        "frame_ack": 63.872137,
+        "priority_P_enqueue": 16.053529,
+        "status_median_ms": 0.23944100000000001,
+        "status_p95_ms": 0.305793
+      },
+      "individual_misses": 10,
+      "peak_status_ms": 14.640305,
+      "passed": false
+    }
+  ],
+  "passed": false
+}
