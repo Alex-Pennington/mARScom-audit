@@ -1,0 +1,204 @@
+{
+ "schema": "mARScom-conformance-record/1",
+ "record_class": "precheck-known-bad",
+ "conformance": false,
+ "edition": "110A",
+ "row_id": "110A-2400L-2f-2ms-5hz",
+ "table": "Table XX",
+ "kind": "ber",
+ "source": {
+  "document": "MIL-STD-188-110A",
+  "revision": "basic document as obtained (see README)",
+  "date": "1991-09-30",
+  "page": "43",
+  "pdf_page": 49,
+  "table": "Table XX"
+ },
+ "procedure_source": null,
+ "rate_bps": 2400,
+ "interleaver": "long",
+ "waveform": null,
+ "mode_run": {
+  "mode": "2400L",
+  "family": "serial",
+  "bandwidth_khz": 3,
+  "tx_tool": "modem_tx_wav",
+  "rx_tool": "m110a_rx"
+ },
+ "channel": {
+  "model": "watterson",
+  "paths": 2,
+  "path_delays_ms": [
+   0,
+   2
+  ],
+  "fading_bw_hz_2sigma": 5,
+  "freq_offset_hz": null,
+  "snr_db": 10,
+  "snr_bandwidth_hz": 3000,
+  "noise_bandwidth_note": "3 kHz (signal and noise both)"
+ },
+ "simulator": {
+  "name": "m110d_chan",
+  "version": "in-repo source, sha256 of main.cpp+appe_channel.h a3737f3a3ed23e7c",
+  "commit": "0b815b7f7cd5ca82fa38e40ed5570984657f7009",
+  "exe": "/workspace/work/piverify/build/conformance/m110d_chan",
+  "command": [
+   "/workspace/work/piverify/build/conformance/m110d_chan",
+   "--seed",
+   "1",
+   "--snr",
+   "10",
+   "--noise-bw",
+   "3000",
+   "--path",
+   "0:0:5",
+   "--path",
+   "2:0:5",
+   "<work>/sig.wav",
+   "<work>/chan_out.wav"
+  ],
+  "build_flags": "-O2 -std=c++17",
+  "sample_rate_hz": 9600,
+  "reported": {
+   "signal_power_dbfs": "-13.40",
+   "out_gain_db": "-2.12",
+   "clipped": "0",
+   "noise_power_dbfs_fullband": "-21.36",
+   "active_s": "0.500-38.910",
+   "freq_range_hz": "0.00..0.00"
+  }
+ },
+ "modem": {
+  "repository": "Alex-Pennington/mARScom-modem",
+  "commit": "0b815b7f7cd5ca82fa38e40ed5570984657f7009",
+  "tree_dirty": false,
+  "build_flags": {
+   "m110-modem": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   },
+   "appc": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   }
+  },
+  "tx_command": [
+   "/workspace/work/piverify/build/bM/bin/modem_tx_wav",
+   "--mode",
+   "2400L",
+   "<work>/in.bin",
+   "<work>/tx.wav"
+  ],
+  "rx_command": [
+   "/workspace/work/piverify/build/bM/bin/m110a_rx",
+   "--format",
+   "cf32",
+   "--rate",
+   "96000",
+   "--offset",
+   "10000",
+   "--dial",
+   "0",
+   "--max-secs",
+   "630",
+   "-"
+  ]
+ },
+ "seeds": {
+  "data": 1,
+  "channel": 1
+ },
+ "data": {
+  "pattern": "prng-pcg64",
+  "sha256": "cb5c0bfe70ae6556b30a15873735bad67d557e2b7d393addca9e759299682209",
+  "bits": 72000
+ },
+ "duration": {
+  "signal_s": 39.405,
+  "full_bits": 8640000,
+  "override": "--seconds 30.0",
+  "full_length": false
+ },
+ "bits_sent": 72000,
+ "bit_errors": 3041,
+ "alignment": {
+  "method": "positional from the first delivered bit; missing and extra bits count as errors",
+  "delivered_bits": 72000,
+  "missing_bits": 0,
+  "extra_bits": 0,
+  "slip_hint": null
+ },
+ "receiver": {
+  "messages": 1,
+  "acquired": true,
+  "eom": true,
+  "success": false,
+  "mode_decoded": "2400L",
+  "quality_db": "1.5"
+ },
+ "received_sha256": "d9e03c0cf9dfbb68f613e09fd104b02f7c1b6c4134c47bb3cb4ae8248430966c",
+ "pass_line": {
+  "max_ber": 0.001,
+  "max_errors": 72,
+  "basis": "floor(max_ber x bits_sent) = floor(0.001 x 72000)"
+ },
+ "result": "fail",
+ "run_status": "complete",
+ "run_time": {
+  "start": "2026-12-20T16:39:48Z",
+  "end": "2026-12-20T16:45:13Z",
+  "host_type": {
+   "machine": "x86_64",
+   "cpu": "AMD EPYC 9V74 80-Core Processor",
+   "cores": 5,
+   "os": "Linux 6.18.64",
+   "python": "3.12.14"
+  },
+  "compute_s": {
+   "tx_s": 0.507,
+   "chan_s": 1.996,
+   "rx_s": 317.429
+  },
+  "wall_s": 325.005,
+  "memory": {
+   "peak_mb": 412.5,
+   "limit_mb": 512.0,
+   "runner_python_mb": 291.3,
+   "by_stage_mb": {
+    "start": 84.0,
+    "tx": 85.6,
+    "channel": 259.8,
+    "rx": 412.5,
+    "score": 289.7
+   },
+   "method": "sum of resident set sizes of this process and its descendants, sampled from /proc every 50 ms, floored by getrusage ru_maxrss"
+  }
+ },
+ "precheck": {
+  "kind": "known-bad",
+  "expected": "fail",
+  "satisfied": true,
+  "snr_row_db": 30,
+  "snr_used_db": 10,
+  "offset_db": 20,
+  "steps": [
+   {
+    "offset_db": 10,
+    "snr_db": 20,
+    "bit_errors": 0,
+    "result": "pass"
+   },
+   {
+    "offset_db": 20,
+    "snr_db": 10,
+    "bit_errors": 3041,
+    "result": "fail"
+   }
+  ]
+ }
+}
