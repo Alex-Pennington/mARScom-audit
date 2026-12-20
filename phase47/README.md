@@ -22,3 +22,15 @@ python3 -B phase47/check_local.py --strict
 The local evidence contains the development VM results only. The paired pilot ran first on this VM. On Gangleri the two release passes run first. The two types of measurement never share samples. The archive check verifies consistency. Strict mode also requires every release check to pass.
 
 For a new handoff, use `python3 -B phase47/handoff.py HANDOFF_DIR MEASUREMENTS_SHA256 BINARY_SHA256`. Supply the SHA-256 of the raw measurements and the independently reported executable digest. This checks the handoff against the release verifier, recalculates all six metrics from the sorted observations, compares decisions and exit status, and regenerates the diagnostic report. The executable digest is checked for consistency only unless the executable is separately supplied and hashed. A complete report with exit 1 indicates a release failure. Invalid inputs cannot qualify.
+
+## Gangleri follow-up
+
+The [station handoff](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7885361699) completed on the same executable digest. Raw station files stay with the restricted handoff. With the original files in HANDOFF_DIR, reproduce the derived [summary](gangleri-summary.json) from the audit root.
+
+```sh
+rc=0
+python3 -B phase47/handoff.py HANDOFF_DIR cdd1874b706865289e8adefa43a58907a9a953889fec9592c7ff8ba84600eaf3 ac6d083a3dc06df3f237ff7bdf6309564942cc1c9c878706958bea933ee904d1 > checked.json || rc=$?
+test "$rc" = 1 && cmp checked.json phase47/gangleri-summary.json
+```
+
+Both uninstrumented passes failed. All five diagnostic delivery misses overlapped a logged competing write operation, four in batch 4. None of the three diagnostic status spikes overlapped one. This distinction does not identify a cause for any particular release miss.
