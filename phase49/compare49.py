@@ -13,13 +13,15 @@ files = {'binary.sha256','devices.json','measurements.jsonl','decisions.txt',
          'qualification.exit','trace.jsonl','report.json'}
 
 
-def ranks(row):
-    samples = list(messages(row))
+def ranks(row, gaps=None):
+    samples = list(messages(row,gaps=gaps))
+    incomplete = {g['sample'] for g in gaps or [] if g['batch']==row['probe']['position']}
     out = {}
     for metric in ('enqueue','priority_P_enqueue','inbox','frame_ack'):
         stage,first = ('enqueue',2) if metric=='priority_P_enqueue' else (metric,1)
         values = row['delivery'][stage]
         ms,j = sorted((values[k],k) for k in range(first,100,4))[23]
+        require(j+1 not in incomplete,"incomplete ranked observation")
         stop = round(ms*1e6)
         wal = [(op['offset_ns'],min(stop,op['offset_ns']+op['wall_ns']))
                for op in samples[j]['operations']
@@ -30,9 +32,9 @@ def ranks(row):
     return out
 
 
-def compare(rows):
+def compare(rows, *, gaps=None):
     require(len(rows)==len(plan)*4,'pair count')
-    observations = [ranks(b) for b in rows]
+    observations = [ranks(b,gaps) for b in rows]
     result = {}
     for metric in observations[0]:
         pairs = []

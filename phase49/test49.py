@@ -1,7 +1,7 @@
 """Use synthetic device IDs only for parser tests, never for host qualification."""
 from pathlib import Path
 import unittest
-from compare49 import compare
+from compare49 import compare, ranks
 from storage49 import audit, lines, plan, report, validate, distinct, ledger
 
 pair = dict(dev=10,disk='8:0',fs='ext4')
@@ -26,6 +26,19 @@ class Placement(unittest.TestCase):
                 validate(rows[:-1]+[dict(rows[-1],**bad)],devices)
         with self.assertRaises(ValueError):
             validate(rows[:-1],devices)
+
+    def test_ranked_gap_rejected(self):
+        row = lines(audit/'phase48/evidence/vm/trace.jsonl')[0]
+        j = sorted((row['delivery']['enqueue'][i],i) for i in range(1,100,4))[23][1]
+        end = row['endpoints']['enqueue'][j]
+        begin = end-round(row['delivery']['enqueue'][j]*1e6)
+        for event in row['sync48']:
+            if begin<=event[1]<end and event[0]=='AW' and event[5]=='I':
+                event[5]='X'
+        with self.assertRaisesRegex(ValueError,'missing commit'):
+            ranks(row)
+        with self.assertRaisesRegex(ValueError,'incomplete ranked'):
+            ranks(row,[])
 
     def test_crossover(self):
         rows = lines(audit/'phase48/evidence/vm/trace.jsonl')

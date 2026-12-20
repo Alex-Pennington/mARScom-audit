@@ -10,7 +10,7 @@ from score import analyze, lines, plan, require, limits
 tags = {'AWI':'enqueue','AWS':'dispatch','AWT':'sent','BWI':'receive','AWK':'ack'}
 
 
-def messages(b):
+def messages(b, *, gaps=None):
     events = b['sync48']
     starts = [r[1] for r in events]
     require(starts == sorted(starts) and len(b['delivery_client_ns']) == 100,'clock order')
@@ -28,9 +28,13 @@ def messages(b):
                                    transaction_before_sync_ns=pre,transaction_wait_ns=tx_wait,
                                    overlapping_writer_ns=max(spans,default=0)))
         stages = [o['stage'] for o in operations]
-        require(all(s in stages for s in ('enqueue','dispatch','receive','ack')), 'missing commit')
-        require(stages.index('enqueue') < stages.index('dispatch') < stages.index('receive')
-                < stages.index('ack'), 'commit order')
+        expected = ('enqueue','dispatch','receive','ack')
+        missing = [s for s in expected if s not in stages]
+        if missing:
+            require(gaps is not None, 'missing commit')
+            gaps.append(dict(batch=b['probe']['position'],sample=i+1,missing=missing))
+        positions = [stages.index(s) for s in expected if s in stages]
+        require(positions == sorted(positions), 'commit order')
         wait,cpu = b['delivery_client_ns'][i]
         require(min(wait,cpu)>=0,'client counters')
         yield dict(position=i+1, precedence='ZOPR'[i%4], client_wait_ns=wait,

@@ -20,3 +20,15 @@ python3 -B phase49/compare49.py "$handoff" "$published_checksums" > verified.jso
 ```
 
 A zero verifier exit means the evidence is consistent. Inspect release.passed separately. The verifier regenerates the bench report, recomputes gate decisions, checks both writer devices in every batch and computes paired comparisons. The tests use simulated device IDs and archived timing data solely to exercise validation logic.
+
+## Munin partial diagnostic
+
+[Bench return](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7887074158) · [Derived observations](evidence/munin.json)
+
+The release decision was failure (exit 1). The later strict analyzer stopped on a missing marker (launcher exit 2). No valid report.json was generated. Use the six independently hashed files and the dedicated verifier below for this run.
+
+```sh
+python3 -B phase49/munin.py "$handoff" | cmp - phase49/evidence/munin.json
+```
+
+The default analyzer still rejects any incomplete marker sequence. The recovery path is restricted to the six pinned digests. It retains all measurements and enumerates 29 incomplete sequences. It checks the order of observed markers and rejects any incomplete message selected for a delivery rank. All 256 delivery ranks had complete sequences. No missing sync duration is inferred. The export cannot establish full trace completeness. Missing instrumentation tags alone cannot establish a lost commit.
