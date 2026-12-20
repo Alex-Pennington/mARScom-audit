@@ -22,3 +22,15 @@ The origin in each batch is the same monotonic reading used to convert endpoints
 The sampler targets 2 ms. Each window uses the nearest sample midpoints enclosing the event and reports excess coverage and maximum gap. Short operations can share host samples. Queue peaks are sampled Linux in-flight requests, not controller queue occupancy. The pressure percentages divide the change in host totals by elapsed sample time. Accounting can be delayed or bursty. They are neither per-thread wait nor a breakdown of sync time.
 
 The three duration bands cover WAL calls starting in the delivery window below 5 ms, from 5 to under 20 ms, and at least 20 ms. The pre-flush comparison uses up to 10 ms of prior observations with reads completed before the call. It omits this auxiliary measurement when fewer than two usable samples exist. Each statistic reports its own count. The comparison mitigates the greater opportunity for a long operation to observe a high peak. It cannot establish causality.
+
+## Munin disk mapping and queue depth
+
+The first eight-file export is [nvme.json](evidence/nvme.json). Use [nvme.sha256](nvme.sha256) as the independently recorded manifest. The reviewer maps Munin's 259:0 to NVMe and 8:0 to SATA, regardless of which device hosts the pair. It rejects unknown device IDs. For the two physical roles the raw file always lists the pair disk first. The verifier normalizes these columns before assigning labels.
+
+Instantaneous in-flight request counts were zero throughout the initial capture. This channel provided no usable depth readings. The fallback estimate of mean outstanding requests divides the change in Linux weighted I/O milliseconds by elapsed milliseconds. It includes all disk activity. Millisecond accounting and completions crossing window boundaries can distort short windows. Use it as a window average and interpret alongside the coverage data. A high value can be a consequence of a long request. Do not treat it as hardware queue occupancy or a causal threshold.
+
+Reproduce the first burst chart with Matplotlib installed using the verified NVMe handoff.
+
+```sh
+MPLBACKEND=Agg python3 -B phase50/plot.py "$handoff"
+```

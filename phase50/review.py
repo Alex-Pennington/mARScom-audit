@@ -36,7 +36,9 @@ class Host:
                 require(all(row[k]>=prev[k] for k in (4,5,8,9,10,11,12)),'counter reset')
             self.t.append((a+z)//2)
             prev = row
-        self.quality = dict(spacing_ms=summary((b-a)/1e6 for a,b in zip(self.t,self.t[1:])),
+        self.quality = dict(nvme_nonzero=sum(r[2]>0 for r in rows),
+                            sata_nonzero=sum(r[6]>0 for r in rows),
+                            spacing_ms=summary((b-a)/1e6 for a,b in zip(self.t,self.t[1:])),
                             read_ms=summary((r[1]-r[0])/1e6 for r in rows))
 
     def prior(self,a):
@@ -48,7 +50,8 @@ class Host:
         if i>=j:
             return None
         v=self.window(self.t[i],self.t[j])
-        return dict(prior_ms=v['span_ms'],prior_nvme=v['nvme_peak'],prior_sata=v['sata_peak'],
+        return dict(prior_nvme_depth=v['nvme_avg_depth'],prior_sata_depth=v['sata_avg_depth'],
+                    prior_ms=v['span_ms'],prior_nvme=v['nvme_peak'],prior_sata=v['sata_peak'],
                     prior_io_pct=v['io_pct'],prior_full_pct=v['full_pct'],prior_cpu_pct=v['cpu_pct'])
 
     def window(self,a,z):
@@ -64,6 +67,7 @@ class Host:
                     max_gap_ms=max(y[0]-x[0] for x,y in zip(span,span[1:]))/1e6,
                     nvme_peak=max(x[2] for x in span),sata_peak=max(x[6] for x in span),
                     nvme_kib=delta(4)/2,sata_kib=delta(8)/2,
+                    nvme_avg_depth=round(delta(3)*1e6/ns,5),sata_avg_depth=round(delta(7)*1e6/ns,5),
                     nvme_weighted_ms=delta(3),sata_weighted_ms=delta(7),
                     io_pct=round(delta(10)*1e5/ns,3),full_pct=round(delta(11)*1e5/ns,3),
                     cpu_pct=round(delta(12)*1e5/ns,3))
@@ -74,6 +78,12 @@ def host(folder,mode,devices):
         data = json.load(f)
     require(data['devices']==devices and data['mode']==mode and data['interval_ns']==interval,
             'sidecar identity')
+    # Normalize both Munin runs to physical disk names before deriving statistics.
+    pair,writer = (devices[k]['disk'] for k in ('pair','writer'))
+    require({pair,writer}=={'259:0','8:0'},'confirm disk mapping against bench inventory')
+    if pair=='8:0':
+        for row in data['rows']:
+            row[2:6],row[6:10]=row[6:10],row[2:6]
     return Host(data['rows'])
 
 
@@ -141,7 +151,10 @@ def diagnostic(rows,h):
     for name,group in groups.items():
         longest,pos,stage=max(group,key=lambda x:x[0]['ms'])
         keys=sorted(set().union(*(x[0].keys() for x in group)))
-        strata[name]=dict(stats={k:summary(x[0][k] for x in group if k in x[0]) for k in keys},
+        by_batch=defaultdict(int)
+        for _,pos,_ in group:
+            by_batch[pos]+=1
+        strata[name]=dict(counts_by_batch=dict(by_batch),stats={k:summary(x[0][k] for x in group if k in x[0]) for k in keys},
                           longest=dict(batch=pos,stage=stage,**longest))
     for arm in arms.values():
         arm['delivery_misses']=len(arm['delivery_misses'])
@@ -171,7 +184,8 @@ def review(folder,manifest):
     validate(rows,devices,True)
     require(all(b['binary']==digest for b in rows),'trace binary')
     t=host(folder,'trace',devices)
-    return dict(sha256=sums,release=release,windows=table,release_quality=quality,
+    return dict(sha256=sums,pair_disk='NVMe' if devices['pair']['disk']=='259:0' else 'SATA',
+                release=release,windows=table,release_quality=quality,
                 trace_quality=t.quality,diagnostic=diagnostic(rows,t))
 
 

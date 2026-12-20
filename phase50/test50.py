@@ -23,6 +23,7 @@ class TimeSeries(unittest.TestCase):
         h=Host(self.rows)
         v=h.window(3000000,5100000)
         self.assertEqual((v['span_ms'],v['nvme_peak'],v['io_pct'],v['nvme_kib']),(4,3,50,2))
+        self.assertEqual(v["nvme_avg_depth"],0.5)
         # The 10 ms read has started but has not finished. It cannot predict this event.
         self.assertEqual(h.prior(10000800)['prior_nvme'],4)
         with self.assertRaises(ValueError):
