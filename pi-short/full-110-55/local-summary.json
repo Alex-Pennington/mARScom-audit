@@ -1,5 +1,27 @@
 {
   "verified_modem_tasks": 5,
   "exploratory_failures": 0,
-  "decoded_sha256": "cba003c028d106d28ace80f5753a89cbde0cdef97490de5008232c71a55ab5e7"
+  "groups": {
+    "short": {
+      "tasks": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "knownbad": {
+      "tasks": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "smoke": {
+      "tasks": 1,
+      "passed": 1,
+      "failed": 0
+    }
+  },
+  "decoded_sha256": "cba003c028d106d28ace80f5753a89cbde0cdef97490de5008232c71a55ab5e7",
+  "manifest_sha256": {
+    "peak": "02d16e127120f8b10befb39271da136789f5860b11686c66635b488e91aef133",
+    "short": "4c86890af77b524d216aa9978e86df1dd4a60a584b31794dfa00adf9d587b909"
+  },
+  "modem": "740c967b4dd440868e94ef1a6abdf7fb9bcecabb"
 }

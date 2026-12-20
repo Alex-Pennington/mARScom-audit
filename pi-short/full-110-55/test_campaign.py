@@ -28,10 +28,16 @@ def main(workloads):
                     record['receiver'].update(acquired=False, eom=False)
             dest = root / key
             dest.parent.mkdir(parents=True, exist_ok=True)
-            Attempt(tmp, group, record).dir.rename(dest)
+            exploratory_failure = key == 'short/110A-2400L-1fixed/d1c1'
+            if exploratory_failure:
+                record.update(bit_errors=record['bits_sent'], result='fail')
+            Attempt(tmp, group, record, code=int(exploratory_failure)).dir.rename(dest)
         outputs = compare.collect(workloads, tasks, root, 'aarch64', campaign=True)
         compare.require(len(outputs) == 274, 'incomplete campaign')
-        print('274 synthetic attempts accepted')
+        report = compare.summary(outputs)
+        compare.require(report['exploratory_failures'] == 1, 'incorrect failure count')
+        compare.require(report['groups']['knownbad']['passed'] == 91, 'control count')
+        print('274 synthetic attempts accepted, including one scored exploratory failure')
         (root / key / 'exit').unlink()
         try:
             compare.collect(workloads, tasks, root, 'aarch64', campaign=True)

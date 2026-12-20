@@ -19,12 +19,15 @@ python3 -B test_compare.py
 python3 -B test_campaign.py "$W"
 python3 -B test_workers.py "$W"
 python3 -B bundle.py "$ARM_ZIP"
+python3 -B compare.py "$W" "$PI_PEAK" --peak
 python3 -B compare.py "$W" "$PI_REFERENCE" --reference aarch64
 python3 -B compare.py "$W" "$PI_REFERENCE" --workers "$X86_A" "$X86_B"
 python3 -B compare.py "$W" "$PI_PRIMARY" --campaign
 ```
 
 The bundle check verifies the registered archive hash before reading members, then checks the seven ARM64 tools, pinned checker and tables, and the NumPy native libraries. No extraction or execution is required.
+
+Use --peak before primary smoke is available. It requires four measurement records and a successful physical selfcheck. It pins the peak manifest, checker and tables independently of a short manifest revision. Results include group totals and the applicable hashes. A control passes when decoding fails as expected.
 
 For each task, place the selected attempt’s exit file, runner.log and records directory directly under ROOT/GROUP/ROW/d1c1. Use a separate root for each worker. Preserve retries separately. The reference set combines the five peak tasks including selfcheck with the primary smoke task. Use one accepted primary smoke for comparison after both board receipts are reviewed. The primary set contains all 274 unique tasks. The tool rejects missing or extra attempt IDs and runs the pinned verifier on each. For a different reviewed x86 guard specify --worker-cap in MiB, up to 512. Never change recorded limits to fit this tool.
 
@@ -34,7 +37,7 @@ The comparison covers input and received digests, seeds, mode, channel, bits, er
 
 A development x86-64 host ran NumPy 2.1.3 on Python 3.12 with one CPU per task. The modem checkout was 740c967. The seven native tool hashes matched the previous build. The local harness used the registered task arguments with local interpreter and path substitutions. No cluster slots were used. The selfcheck passed 10/10. The verifier accepted all five [local outcomes](local-outcomes.json), including the expected decoding failures at offsets of 20 and 30 dB. The [summary](local-summary.json) is a development reference, separate from the two requested worker qualifications.
 
-Five unit tests passed. A synthetic campaign accepted all 274 rows, then rejected a missing attempt. Synthetic worker tests detected one changed receive digest on one worker and accepted identical sets. The staged ZIP was unavailable here, so the bundle checker awaits controller evidence.
+Six unit tests passed. A synthetic campaign accepted 274 attempts including one valid exploratory failure, then rejected a missing attempt. Synthetic worker tests detected one changed receive digest on one worker and accepted identical sets. The staged ZIP was unavailable here, so the bundle checker awaits controller evidence.
 
 ## Physical evidence reported by Tyr
 

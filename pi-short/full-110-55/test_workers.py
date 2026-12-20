@@ -41,6 +41,18 @@ def main(workloads):
             compare.require(run.returncode == int(any(expected)), run.stderr)
             compare.require(json.loads(run.stdout)['different_tasks_per_worker'] == expected, run.stdout)
         verify([0, 0])
+        # The peak job runs before the main smoke is available.
+        from shutil import copytree
+        peak = Path(tmp) / 'peak'
+        for task in plan['peak']:
+            copytree(arm / task, peak / task)
+        result = subprocess.run([sys.executable, '-B', str(here / 'compare.py'),
+                                 str(workloads), str(peak), '--peak'],
+                                text=True, capture_output=True, check=True)
+        report = json.loads(result.stdout)
+        compare.require(report['verified_modem_tasks'] == 4, 'expected four modem records')
+        compare.require(report['groups']['knownbad']['passed'] == 2, 'missing stepped controls')
+        compare.require(set(report['manifest_sha256']) == {'peak'}, 'unexpected manifest')
         file, = (b / smoke / 'records').glob('*.json')
         data = json.loads(file.read_text())
         data['received_sha256'] = 'c'*64

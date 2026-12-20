@@ -24,12 +24,14 @@ def checked(path, expected):
     return data
 
 
-def plans(workloads):
+def plans(workloads, peak_only=False):
     short = workloads / 'modem-110-short'
     for name, digest in PINS['files'].items():
+        if peak_only and name == "job.yaml":
+            continue
         checked(short / name, digest)
     result = {}
-    for name in ('short', 'peak'):
+    for name in (('peak',) if peak_only else ('short', 'peak')):
         path = workloads / ('modem-110-' + name) / 'job.yaml'
         spec = yaml.safe_load(checked(path, PINS[name]['sha256']))
         result[name] = {t['id']: t for t in spec['tasks']}
@@ -88,7 +90,15 @@ def compare(left, right):
 def summary(outputs):
     encoded = json.dumps(outputs, sort_keys=True, separators=(',', ':'), allow_nan=False)
     failures = sum(k.startswith('short/') and v['result'] == 'fail' for k, v in outputs.items())
-    return dict(verified_modem_tasks=len(outputs), exploratory_failures=failures,
+    counts = {}
+    for key, record in outputs.items():
+        group = key.split('/')[0]
+        totals = counts.setdefault(group, dict(tasks=0, passed=0, failed=0))
+        totals['tasks'] += 1
+        # Known-bad decoding failure is a successful control after verification.
+        expected = 'fail' if group == 'knownbad' else 'pass'
+        totals['passed' if record['result'] == expected else 'failed'] += 1
+    return dict(verified_modem_tasks=len(outputs), exploratory_failures=failures, groups=counts,
                 decoded_sha256=hashlib.sha256(encoded.encode()).hexdigest())
 
 
@@ -98,18 +108,22 @@ def main():
     parser.add_argument('attempts', type=Path)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument('--workers', nargs=2, type=Path)
+    mode.add_argument('--peak', action='store_true', help='Pi qualification without primary smoke')
     mode.add_argument('--campaign', action='store_true')
     mode.add_argument('--reference', choices=['aarch64', 'x86_64'])
     parser.add_argument('--worker-cap', type=int, help='reviewed x86 cap in MiB')
     args = parser.parse_args()
-    plan = plans(args.workloads)
+    plan = plans(args.workloads, peak_only=args.peak)
     tasks = plan['short'] if args.campaign else dict(plan['peak'])
-    if not args.campaign:
+    if not args.campaign and not args.peak:
         smoke = PINS['short']['smoke']['task']
         tasks[smoke] = plan['short'][smoke]
     arch = args.reference or 'aarch64'
     records = collect(args.workloads, tasks, args.attempts, arch, args.campaign, args.worker_cap)
     report = summary(records)
+    report['manifest_sha256'] = {name: PINS[name]['sha256'] for name in
+                                 (['peak'] if args.peak else ['short'] if args.campaign else ['peak', 'short'])}
+    report['modem'] = PINS['modem']
     differences = []
     if args.workers:
         require(not args.workers[0].samefile(args.workers[1]), 'duplicate worker directory')

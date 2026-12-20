@@ -41,6 +41,14 @@ class Evidence(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     compare.check_vectors(path, 'x86_64')
 
+    def test_expected_control_is_not_an_exploratory_failure(self):
+        result = compare.summary({'knownbad/x/d1c1': {'result': 'fail'},
+                                  'short/x/d1c1': {'result': 'fail'},
+                                  'short/y/d1c1': {'result': 'pass'}})
+        self.assertEqual(result['exploratory_failures'], 1)
+        self.assertEqual(result['groups']['knownbad']['passed'], 1)
+        self.assertEqual(result['groups']['short'], dict(tasks=2, passed=1, failed=1))
+
     def test_hash(self):
         path = Path(__file__).with_name('pins.json')
         with self.assertRaises(ValueError):
