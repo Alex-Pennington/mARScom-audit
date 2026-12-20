@@ -26,3 +26,7 @@ python3 -I "$JOB/verify_task.py" --commit "$pin" --group "$group" --row "$row" \
 ```
 
 Apply the same command to the remaining rows using their group and row IDs. The final two rejections are expected here. Keep them visible during intake. The runner and checker must agree on any future change to the negative-control SNR.
+
+## Separate impairment experiment
+
+[Diagnostic records](diagnostic) use the same combined commit, 30 seconds and seeds 1/1, with `--precheck known-bad --snr-offset 20`. For these two 30 dB rows the resulting 10 dB SNR produced 3,041 errors for 2 ms / 5 Hz (72 allowed) and 3 for 5 ms / 1 Hz (none allowed), each out of 72,000 bits. Both therefore produced the intended negative response. The reviewed Pi checker requires a 10 dB offset here and must reject these diagnostic attempts. They do not replace the two rejected workload records. Confirm the behavior across architectures and the corresponding B and D rows before adopting any revised control.
