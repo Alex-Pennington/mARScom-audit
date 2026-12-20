@@ -1,0 +1,184 @@
+{
+ "schema": "mARScom-conformance-record/1",
+ "record_class": "short-run",
+ "conformance": false,
+ "edition": "110B",
+ "row_id": "110B-C-9600VL-poor",
+ "table": "Table C-XVII",
+ "kind": "ber",
+ "source": {
+  "document": "MIL-STD-188-110B",
+  "revision": "basic document as obtained (see README)",
+  "date": "2000-04-27",
+  "page": "112",
+  "pdf_page": 118,
+  "table": "Table C-XVII"
+ },
+ "procedure_source": {
+  "document": "MIL-STD-188-110B Conformance Test Procedures (JITC, Fort Huachuca)",
+  "revision": "July 2004",
+  "date": "2004-07",
+  "page": "183",
+  "pdf_page": 191,
+  "table": "Table 10.4 steps 80-81"
+ },
+ "rate_bps": 9600,
+ "interleaver": "very-long",
+ "waveform": null,
+ "mode_run": {
+  "mode": "9600VL",
+  "family": "appc",
+  "bandwidth_khz": 3,
+  "tx_tool": "appc_tx",
+  "rx_tool": "appc_rx"
+ },
+ "channel": {
+  "model": "watterson",
+  "paths": 2,
+  "path_delays_ms": [
+   0,
+   2
+  ],
+  "fading_bw_hz_2sigma": 1,
+  "freq_offset_hz": null,
+  "snr_db": 33,
+  "snr_bandwidth_hz": 3000,
+  "noise_bandwidth_note": "3 kHz (signal and noise both; signal is long-term average of data, mini-probe and reinserted preamble symbols)"
+ },
+ "simulator": {
+  "name": "m110d_chan",
+  "version": "in-repo source, sha256 of main.cpp+appe_channel.h a3737f3a3ed23e7c",
+  "commit": "b3d937da9f2b02acfc925d122881d8ab3ecbcac1",
+  "exe": "<repo>/out/conformance/m110d_chan",
+  "command": [
+   "<repo>/out/conformance/m110d_chan",
+   "--seed",
+   "1",
+   "--snr",
+   "33",
+   "--noise-bw",
+   "3000",
+   "--path",
+   "0:0:1",
+   "--path",
+   "2:0:1",
+   "<work>/sig.wav",
+   "<work>/chan_out.wav"
+  ],
+  "build_flags": "-O2 -std=c++17",
+  "sample_rate_hz": 9600,
+  "reported": {
+   "signal_power_dbfs": "-14.15",
+   "out_gain_db": "-2.64",
+   "clipped": "0",
+   "noise_power_dbfs_fullband": "-45.11",
+   "active_s": "0.240-302.740",
+   "freq_range_hz": "0.00..0.00"
+  }
+ },
+ "modem": {
+  "repository": "Alex-Pennington/mARScom-modem",
+  "commit": "b3d937da9f2b02acfc925d122881d8ab3ecbcac1",
+  "tree_dirty": false,
+  "build_flags": {
+   "m110-modem": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   },
+   "appc": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   }
+  },
+  "tx_command": [
+   "<repo>/out/dsp/appc_tx",
+   "--mode",
+   "9600VL",
+   "--out-rate",
+   "9600",
+   "--in",
+   "<work>/in.bin",
+   "--out",
+   "<work>/tx.wav"
+  ],
+  "rx_command": [
+   "<repo>/out/dsp/appc_rx",
+   "--out-dir",
+   "<work>",
+   "<work>/rx.wav"
+  ]
+ },
+ "seeds": {
+  "data": 1,
+  "channel": 1
+ },
+ "data": {
+  "pattern": "jitc-2047 (O.153 2^11-1)",
+  "sha256": "cf47668321a9190ee753bc10a768aa7ea7c2380175c282cdbb587e5c764c8418",
+  "bits": 2880000
+ },
+ "duration": {
+  "signal_s": 302.996,
+  "full_bits": 172800000,
+  "override": "--seconds 300.0",
+  "full_length": false
+ },
+ "bits_sent": 2880000,
+ "bit_errors": 0,
+ "alignment": {
+  "method": "positional from the first delivered bit; missing and extra bits count as errors",
+  "delivered_bits": 2880000,
+  "missing_bits": 0,
+  "extra_bits": 0,
+  "slip_hint": null
+ },
+ "receiver": {
+  "messages": 1,
+  "acquired": true,
+  "eom": true,
+  "mode_decoded": "9600VL",
+  "success": true
+ },
+ "received_sha256": "cf47668321a9190ee753bc10a768aa7ea7c2380175c282cdbb587e5c764c8418",
+ "pass_line": {
+  "max_ber": 1e-05,
+  "max_errors": 28,
+  "basis": "floor(max_ber x bits_sent) = floor(1e-05 x 2880000)"
+ },
+ "result": "pass",
+ "run_status": "complete",
+ "run_time": {
+  "start": "2026-12-20T13:30:39Z",
+  "end": "2026-12-20T13:33:37Z",
+  "host_type": {
+   "machine": "x86_64",
+   "cpu": "AMD EPYC 9V74 80-Core Processor",
+   "cores": 5,
+   "os": "Linux 6.18.64",
+   "python": "3.12.14"
+  },
+  "compute_s": {
+   "tx_s": 0.858,
+   "chan_s": 3.554,
+   "rx_s": 170.046
+  },
+  "wall_s": 177.29,
+  "memory": {
+   "peak_mb": 299.6,
+   "limit_mb": 512.0,
+   "runner_python_mb": 107.8,
+   "by_stage_mb": {
+    "start": 83.8,
+    "tx": 125.5,
+    "channel": 219.9,
+    "rx": 299.6,
+    "score": 93.6
+   },
+   "method": "sum of resident set sizes of this process and its descendants, sampled from /proc every 50 ms, floored by getrusage ru_maxrss"
+  }
+ }
+}
