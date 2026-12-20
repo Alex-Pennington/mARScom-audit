@@ -24,6 +24,9 @@ def traced(root, mark):
         log.seek(0)
         events = []
         for line in log:
+            # stderr may have a partially written application log prefix.
+            if b"SYNC48 " in line:
+                line = line[line.index(b"SYNC48 "):]
             if line.startswith(b'SYNC48 '):
                 _, side, kind, a, b, cpu, wait, rc, tag, pre, total = line.decode().split()
                 if int(rc) or int(wait)<0:

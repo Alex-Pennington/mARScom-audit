@@ -128,6 +128,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                 result['pair_device'] = Path(tmp).stat().st_dev
             if idle_io:
                 result['writer_io']='idle'
+            if os.getenv("MARS50_CLOCK") == "1":
+                result["origin_ns"] = start
             for event in result.get('sync48', []):
                 event[1] -= start
                 event[2] -= start
