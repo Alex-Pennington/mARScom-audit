@@ -31,3 +31,13 @@ python3 -B phase48/ledger.py "$d/trace.json" | cmp - "$d/ledger.json"
 ```
 
 The VM failed qualification. A report matching the archive verifies the observed failure. Invalid inputs cause a separate verification error. Baseline replay and browser summaries are in [evidence](evidence).
+
+## Isolated Gangleri
+
+[Derived measurements](evidence/gangleri.json) cover the two uninstrumented passes and the separate 32 diagnostic pairs. With the six restricted files from the bench in one directory, reproduce this export from the audit root.
+
+```sh
+python3 -B phase48/gangleri48.py "$handoff" | cmp - phase48/evidence/gangleri.json
+```
+
+A matching export reproduces a failed qualification. The five published hashes are pinned in gangleri.sha256. The placement log hash is computed locally. The log contains one initial isolation snapshot and 17 periodic samples. The exporter checks masks, service continuity and restoration without publishing process IDs. The rank comparison groups the 24th sorted observation of each 25-message priority subset by metric and outcome across both diagnostic arms. Outside time is the per-observation complement of the clipped WAL interval union. Passing and failing ranks can refer to the same delivery across metrics.
