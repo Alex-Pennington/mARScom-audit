@@ -54,3 +54,17 @@ cmp comparison.json /path/to/mARScom-audit/phase47/gangleri-paired.json
 ```
 
 The derived files contain aggregate counters and missed observations only. The raw run remains restricted. Five of seven status spikes had at least 1 ms of client wait in the surrounding counter interval. Four intervals had CPU plus scheduler time greater than call latency, so these counters cannot partition the measured call exactly. The two remaining spikes under idle I/O were early in the batch (indices 1 and 3) with little measured client wait. Additional server-side evidence would be required for attribution.
+
+## Gangleri service isolation
+
+[Source report](https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7886170276) · [Derived evidence](isolated.json)
+
+Using the restricted handoff directory containing measurements.jsonl, decisions.txt and placement.log, run these commands from the audit root.
+
+```sh
+rc=0
+python3 -B phase47/isolation.py HANDOFF_DIR > verified.json || rc=$?
+test "$rc" = 1 && cmp verified.json phase47/isolated.json
+```
+
+The complete report reproduces the failed latency verdict. Invalid data cannot produce the matching report. The checker compares both published file hashes, the reported executable digest across 64 batches, the six metrics per batch, all 6,400 status observations and the exit code. The placement log digest is computed locally. We compared all ten service main PIDs, masks, activity and restart counts across the initial isolation snapshot and 11 periodic samples, then compared the final service and slice snapshot to the original. Sampling cannot establish continuous exclusion of interrupts or kernel threads. No raw host logs are included.

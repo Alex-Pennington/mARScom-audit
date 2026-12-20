@@ -1,0 +1,105 @@
+{
+  "decisions_sha256": "9eec2a1bab110d50b2759a250f95adeed6163d6fa3dc039643b7a8ad985ed08c",
+  "launcher_exit": 1,
+  "measurements_sha256": "10567b357b373300142cfce51378ab9dbb86b966e82b65502eb0f0fa96061b08",
+  "reported_binary_sha256": "ac6d083a3dc06df3f237ff7bdf6309564942cc1c9c878706958bea933ee904d1",
+  "limits_ms": {
+    "enqueue": 9.309444,
+    "inbox": 20.819561,
+    "frame_ack": 27.85116,
+    "priority_P_enqueue": 11.793427,
+    "status_median_ms": 1.6435,
+    "status_p95_ms": 1.946039
+  },
+  "trials": [
+    {
+      "trial": 1,
+      "batch_misses": {
+        "enqueue": 1,
+        "inbox": 1,
+        "frame_ack": 1,
+        "priority_P_enqueue": 1,
+        "status_median_ms": 0,
+        "status_p95_ms": 0
+      },
+      "worst_ms": {
+        "enqueue": 16.395124,
+        "inbox": 99.74996,
+        "frame_ack": 143.33096,
+        "priority_P_enqueue": 89.560069,
+        "status_median_ms": 0.161691,
+        "status_p95_ms": 0.217772
+      },
+      "individual_misses": 0,
+      "peak_status_ms": 0.390807,
+      "passed": false
+    },
+    {
+      "trial": 2,
+      "batch_misses": {
+        "enqueue": 2,
+        "inbox": 2,
+        "frame_ack": 2,
+        "priority_P_enqueue": 2,
+        "status_median_ms": 0,
+        "status_p95_ms": 0
+      },
+      "worst_ms": {
+        "enqueue": 17.162877,
+        "inbox": 64.10856,
+        "frame_ack": 68.053619,
+        "priority_P_enqueue": 16.312757,
+        "status_median_ms": 0.17488150000000002,
+        "status_p95_ms": 0.269204
+      },
+      "individual_misses": 0,
+      "peak_status_ms": 0.29636,
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "placement": {
+    "log_sha256": "173109eb68e1f99ceef28bdd4cf32334ccec16c1225e13978cb8fb98ad997acd",
+    "services": 10,
+    "periodic_samples": 11,
+    "placement_restored": true,
+    "changed_restart_counts": 0
+  },
+  "delivery_windows": [
+    {
+      "trial": 1,
+      "position": 19,
+      "misses": [
+        "enqueue",
+        "priority_P_enqueue",
+        "inbox",
+        "frame_ack"
+      ],
+      "writer_peak_ms": 52.876866
+    },
+    {
+      "trial": 2,
+      "position": 15,
+      "misses": [
+        "enqueue",
+        "priority_P_enqueue",
+        "inbox",
+        "frame_ack"
+      ],
+      "writer_peak_ms": 60.05448
+    },
+    {
+      "trial": 2,
+      "position": 24,
+      "misses": [
+        "enqueue",
+        "priority_P_enqueue",
+        "inbox",
+        "frame_ack"
+      ],
+      "writer_peak_ms": 42.064773
+    }
+  ],
+  "other_windows": 61,
+  "other_peak_ms": 772.798829
+}
