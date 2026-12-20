@@ -49,6 +49,10 @@ def writer(path,cpu,budget=None,*,folder=None):
 
 
 def trial(root,folder):
+    if "MARS49_PAIR_DEV" in os.environ:
+        base = Path(tempfile.gettempdir())
+        if base.stat().st_dev != int(os.environ["MARS49_PAIR_DEV"]):
+            raise RuntimeError("unexpected station scratch device")
     times=[]
     def mark():
         times.append(now())
