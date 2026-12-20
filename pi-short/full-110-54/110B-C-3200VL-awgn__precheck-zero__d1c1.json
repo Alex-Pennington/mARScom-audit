@@ -1,0 +1,153 @@
+{
+ "schema": "mARScom-conformance-record/1",
+ "record_class": "precheck-zero",
+ "conformance": false,
+ "edition": "110B",
+ "row_id": "110B-C-3200VL-awgn",
+ "table": "Table C-XVII",
+ "kind": "ber",
+ "source": {
+  "document": "MIL-STD-188-110B",
+  "revision": "basic document as obtained (see README)",
+  "date": "2000-04-27",
+  "page": "112",
+  "pdf_page": 118,
+  "table": "Table C-XVII"
+ },
+ "procedure_source": {
+  "document": "MIL-STD-188-110B Conformance Test Procedures (JITC, Fort Huachuca)",
+  "revision": "July 2004",
+  "date": "2004-07",
+  "page": "183",
+  "pdf_page": 191,
+  "table": "Table 10.4 steps 78-79"
+ },
+ "rate_bps": 3200,
+ "interleaver": "very-long",
+ "waveform": null,
+ "mode_run": {
+  "mode": "3200VL",
+  "family": "appc",
+  "bandwidth_khz": 3,
+  "tx_tool": "appc_tx",
+  "rx_tool": "appc_rx"
+ },
+ "channel": {
+  "model": "none",
+  "note": "zero impairment: transmitter audio goes straight to the receiver"
+ },
+ "simulator": null,
+ "modem": {
+  "repository": "Alex-Pennington/mARScom-modem",
+  "commit": "c2ba4e16a9952eba8af83f41f15be6d0f5fa3bf2",
+  "tree_dirty": false,
+  "build_flags": {
+   "m110-modem": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   },
+   "appc": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CXX_FLAGS": "",
+    "CMAKE_CXX_FLAGS_RELEASE": "-O3 -DNDEBUG",
+    "CMAKE_CXX_COMPILER": "/usr/bin/c++"
+   }
+  },
+  "tx_command": [
+   "/workspace/work/piverify/build/dsp/appc_tx",
+   "--mode",
+   "3200VL",
+   "--out-rate",
+   "9600",
+   "--in",
+   "<work>/in.bin",
+   "--out",
+   "<work>/tx.wav"
+  ],
+  "rx_command": [
+   "/workspace/work/piverify/build/dsp/appc_rx",
+   "--out-dir",
+   "<work>",
+   "<work>/rx.wav"
+  ]
+ },
+ "seeds": {
+  "data": 1,
+  "channel": null
+ },
+ "data": {
+  "pattern": "jitc-2047 (O.153 2^11-1)",
+  "sha256": "d3360cbd176847ce27728376d40b999482fbbce0c9e3f7f4d330ee4d5cf3c6fe",
+  "bits": 96000
+ },
+ "duration": {
+  "signal_s": 35.156,
+  "full_bits": 11520000,
+  "override": "--seconds 30.0",
+  "full_length": false
+ },
+ "bits_sent": 96000,
+ "bit_errors": 0,
+ "alignment": {
+  "method": "positional from the first delivered bit; missing and extra bits count as errors",
+  "delivered_bits": 96000,
+  "missing_bits": 0,
+  "extra_bits": 0,
+  "slip_hint": null
+ },
+ "receiver": {
+  "messages": 1,
+  "acquired": true,
+  "eom": true,
+  "mode_decoded": "3200VL",
+  "success": true
+ },
+ "received_sha256": "d3360cbd176847ce27728376d40b999482fbbce0c9e3f7f4d330ee4d5cf3c6fe",
+ "pass_line": {
+  "max_ber": 0,
+  "max_errors": 0,
+  "basis": "zero-impairment pre-check: no errors allowed",
+  "table_max_ber": 1e-05
+ },
+ "result": "pass",
+ "run_status": "complete",
+ "run_time": {
+  "start": "2026-12-20T18:02:36Z",
+  "end": "2026-12-20T18:02:41Z",
+  "host_type": {
+   "machine": "x86_64",
+   "cpu": "AMD EPYC 9V74 80-Core Processor",
+   "cores": 5,
+   "os": "Linux 6.18.64",
+   "python": "3.12.14"
+  },
+  "compute_s": {
+   "tx_s": 0.103,
+   "chan_s": 0.742,
+   "rx_s": 1.743
+  },
+  "wall_s": 4.905,
+  "memory": {
+   "peak_mb": 45.6,
+   "limit_mb": 512.0,
+   "runner_python_mb": 32.7,
+   "by_stage_mb": {
+    "start": 27.9,
+    "tx": 29.5,
+    "channel": 31.5,
+    "rx": 45.6,
+    "score": 32.6
+   },
+   "method": "sum of resident set sizes of this process and its descendants, sampled from /proc every 50 ms, floored by getrusage ru_maxrss"
+  }
+ },
+ "precheck": {
+  "kind": "zero",
+  "expected": "pass",
+  "satisfied": true,
+  "snr_row_db": 9,
+  "snr_used_db": 9
+ }
+}

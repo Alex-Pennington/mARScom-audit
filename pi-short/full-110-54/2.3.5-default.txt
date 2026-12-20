@@ -1,0 +1,20 @@
+2.3.5 1.17.0 True
+PASS pcg64-bytes
+PASS resample 5/1
+PASS resample 1/5
+PASS resample 5/6
+PASS resample 6/5
+PASS resample 1/6
+PASS resample 12/1
+PASS resample 2/1
+PASS resample 10/1
+PASS serial-iq
+selfcheck OK numpy=2.3.5 machine=x86_64 python=3.12.14 simd=SSE41,SSE42,AVX,FMA3,AVX2,AVX512F,AVX512CD,AVX512VPOPCNTDQ,AVX512VL,AVX512BW,AVX512DQ,AVX512VNNI,AVX512IFMA,AVX512VBMI,AVX512VBMI2,AVX512BITALG,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+test_resample_poly_equals_the_scipy_outputs (test_conformance_runner.NoScipy.test_resample_poly_equals_the_scipy_outputs) ... ok
+test_iq_front_end_equals_the_one_pass_form (test_conformance_runner.Streaming.test_iq_front_end_equals_the_one_pass_form) ... ok
+test_resample_poly_equals_scipy_when_scipy_is_there (test_conformance_runner.NoScipy.test_resample_poly_equals_scipy_when_scipy_is_there) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 2.009s
+
+OK
