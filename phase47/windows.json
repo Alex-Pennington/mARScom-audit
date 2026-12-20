@@ -1,0 +1,728 @@
+[
+  {
+    "trial": 1,
+    "position": 1,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 4.247177,
+    "delivery_writer_peak_ms": 12.916257
+  },
+  {
+    "trial": 1,
+    "position": 2,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.084899,
+    "delivery_writer_peak_ms": 4.701041
+  },
+  {
+    "trial": 1,
+    "position": 3,
+    "client": "direct",
+    "status_spikes_ms": {
+      "5": 2.054276,
+      "6": 2.577624
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 4.284082,
+    "delivery_writer_peak_ms": 6.087785
+  },
+  {
+    "trial": 1,
+    "position": 4,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.056036,
+    "delivery_writer_peak_ms": 8.230227
+  },
+  {
+    "trial": 1,
+    "position": 5,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 10.668688,
+    "delivery_writer_peak_ms": 13.381495
+  },
+  {
+    "trial": 1,
+    "position": 6,
+    "client": "direct",
+    "status_spikes_ms": {
+      "4": 11.762222
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.127942,
+    "delivery_writer_peak_ms": 9.088969
+  },
+  {
+    "trial": 1,
+    "position": 7,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.120814,
+    "delivery_writer_peak_ms": 3.435624
+  },
+  {
+    "trial": 1,
+    "position": 8,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.167956,
+    "delivery_writer_peak_ms": 12.065202
+  },
+  {
+    "trial": 1,
+    "position": 9,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "enqueue": {
+        "rank24_trial": 4,
+        "p95_ms": 14.132559
+      },
+      "inbox": {
+        "rank24_trial": 4,
+        "p95_ms": 32.162984
+      },
+      "frame_ack": {
+        "rank24_trial": 4,
+        "p95_ms": 157.061819
+      },
+      "priority_P_enqueue": {
+        "rank24_trial": 5,
+        "p95_ms": 82.821058
+      }
+    },
+    "status_writer_peak_ms": 1.991475,
+    "delivery_writer_peak_ms": 52.106708
+  },
+  {
+    "trial": 1,
+    "position": 10,
+    "client": "direct",
+    "status_spikes_ms": {
+      "23": 2.953441
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.153474,
+    "delivery_writer_peak_ms": 12.782137
+  },
+  {
+    "trial": 1,
+    "position": 11,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.856013,
+    "delivery_writer_peak_ms": 7.744017
+  },
+  {
+    "trial": 1,
+    "position": 12,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.227949,
+    "delivery_writer_peak_ms": 17.775942
+  },
+  {
+    "trial": 1,
+    "position": 13,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 10,
+        "p95_ms": 21.232783
+      }
+    },
+    "status_writer_peak_ms": 7.846389,
+    "delivery_writer_peak_ms": 8.63367
+  },
+  {
+    "trial": 1,
+    "position": 14,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 1.88954,
+    "delivery_writer_peak_ms": 8.952838
+  },
+  {
+    "trial": 1,
+    "position": 15,
+    "client": "direct",
+    "status_spikes_ms": {
+      "79": 2.32675
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.788912,
+    "delivery_writer_peak_ms": 7.953587
+  },
+  {
+    "trial": 1,
+    "position": 16,
+    "client": "control",
+    "status_spikes_ms": {
+      "99": 3.066477
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.791759,
+    "delivery_writer_peak_ms": 3.671384
+  },
+  {
+    "trial": 1,
+    "position": 17,
+    "client": "control",
+    "status_spikes_ms": {
+      "15": 2.645708
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 8.981778,
+    "delivery_writer_peak_ms": 4.672088
+  },
+  {
+    "trial": 1,
+    "position": 18,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 1.976803,
+    "delivery_writer_peak_ms": 13.868731
+  },
+  {
+    "trial": 1,
+    "position": 19,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.982126,
+    "delivery_writer_peak_ms": 4.54159
+  },
+  {
+    "trial": 1,
+    "position": 20,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.360344,
+    "delivery_writer_peak_ms": 7.063292
+  },
+  {
+    "trial": 1,
+    "position": 21,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.915194,
+    "delivery_writer_peak_ms": 9.776027
+  },
+  {
+    "trial": 1,
+    "position": 22,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 5.999641,
+    "delivery_writer_peak_ms": 4.958274
+  },
+  {
+    "trial": 1,
+    "position": 23,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 40.308745,
+    "delivery_writer_peak_ms": 6.26922
+  },
+  {
+    "trial": 1,
+    "position": 24,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 13.897207,
+    "delivery_writer_peak_ms": 10.10977
+  },
+  {
+    "trial": 1,
+    "position": 25,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 9.53713,
+    "delivery_writer_peak_ms": 4.656372
+  },
+  {
+    "trial": 1,
+    "position": 26,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.139407,
+    "delivery_writer_peak_ms": 4.655966
+  },
+  {
+    "trial": 1,
+    "position": 27,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "enqueue": {
+        "rank24_trial": 10,
+        "p95_ms": 14.101918
+      },
+      "inbox": {
+        "rank24_trial": 10,
+        "p95_ms": 22.544219
+      },
+      "frame_ack": {
+        "rank24_trial": 10,
+        "p95_ms": 29.368961
+      }
+    },
+    "status_writer_peak_ms": 2.321586,
+    "delivery_writer_peak_ms": 83.517672
+  },
+  {
+    "trial": 1,
+    "position": 28,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.030641,
+    "delivery_writer_peak_ms": 11.701913
+  },
+  {
+    "trial": 1,
+    "position": 29,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 6.864257,
+    "delivery_writer_peak_ms": 3.028197
+  },
+  {
+    "trial": 1,
+    "position": 30,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 4.703348,
+    "delivery_writer_peak_ms": 12.52654
+  },
+  {
+    "trial": 1,
+    "position": 31,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.697731,
+    "delivery_writer_peak_ms": 17.810102
+  },
+  {
+    "trial": 1,
+    "position": 32,
+    "client": "control",
+    "status_spikes_ms": {
+      "91": 2.446779
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 48.594279,
+    "delivery_writer_peak_ms": 9.183026
+  },
+  {
+    "trial": 2,
+    "position": 1,
+    "client": "control",
+    "status_spikes_ms": {
+      "95": 2.797385
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.957405,
+    "delivery_writer_peak_ms": 13.390802
+  },
+  {
+    "trial": 2,
+    "position": 2,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.245856,
+    "delivery_writer_peak_ms": 8.619942
+  },
+  {
+    "trial": 2,
+    "position": 3,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 4,
+        "p95_ms": 23.640832
+      },
+      "frame_ack": {
+        "rank24_trial": 4,
+        "p95_ms": 29.471702
+      }
+    },
+    "status_writer_peak_ms": 7.923857,
+    "delivery_writer_peak_ms": 7.997417
+  },
+  {
+    "trial": 2,
+    "position": 4,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "enqueue": {
+        "rank24_trial": 9,
+        "p95_ms": 14.22076
+      },
+      "inbox": {
+        "rank24_trial": 10,
+        "p95_ms": 45.669706
+      },
+      "frame_ack": {
+        "rank24_trial": 9,
+        "p95_ms": 59.525184
+      },
+      "priority_P_enqueue": {
+        "rank24_trial": 11,
+        "p95_ms": 16.053529
+      }
+    },
+    "status_writer_peak_ms": 2.13336,
+    "delivery_writer_peak_ms": 9.969018
+  },
+  {
+    "trial": 2,
+    "position": 5,
+    "client": "control",
+    "status_spikes_ms": {
+      "1": 4.640063
+    },
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 11,
+        "p95_ms": 27.776071
+      },
+      "frame_ack": {
+        "rank24_trial": 13,
+        "p95_ms": 33.12707
+      }
+    },
+    "status_writer_peak_ms": 1.833009,
+    "delivery_writer_peak_ms": 12.557471
+  },
+  {
+    "trial": 2,
+    "position": 6,
+    "client": "direct",
+    "status_spikes_ms": {
+      "63": 14.640305
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.736772,
+    "delivery_writer_peak_ms": 4.982586
+  },
+  {
+    "trial": 2,
+    "position": 7,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 4.057232,
+    "delivery_writer_peak_ms": 6.604389
+  },
+  {
+    "trial": 2,
+    "position": 8,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.531801,
+    "delivery_writer_peak_ms": 12.358297
+  },
+  {
+    "trial": 2,
+    "position": 9,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 4.280817,
+    "delivery_writer_peak_ms": 4.579043
+  },
+  {
+    "trial": 2,
+    "position": 10,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.14342,
+    "delivery_writer_peak_ms": 9.039627
+  },
+  {
+    "trial": 2,
+    "position": 11,
+    "client": "direct",
+    "status_spikes_ms": {
+      "3": 2.028973
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.271869,
+    "delivery_writer_peak_ms": 6.951742
+  },
+  {
+    "trial": 2,
+    "position": 12,
+    "client": "control",
+    "status_spikes_ms": {
+      "31": 2.615208,
+      "83": 3.238903
+    },
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 20,
+        "p95_ms": 24.034462
+      }
+    },
+    "status_writer_peak_ms": 2.995651,
+    "delivery_writer_peak_ms": 11.926414
+  },
+  {
+    "trial": 2,
+    "position": 13,
+    "client": "control",
+    "status_spikes_ms": {
+      "66": 2.079675
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.2472,
+    "delivery_writer_peak_ms": 67.321401
+  },
+  {
+    "trial": 2,
+    "position": 14,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.684,
+    "delivery_writer_peak_ms": 8.535617
+  },
+  {
+    "trial": 2,
+    "position": 15,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.055008,
+    "delivery_writer_peak_ms": 7.663283
+  },
+  {
+    "trial": 2,
+    "position": 16,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 5.865775,
+    "delivery_writer_peak_ms": 8.227359
+  },
+  {
+    "trial": 2,
+    "position": 17,
+    "client": "control",
+    "status_spikes_ms": {
+      "24": 2.329591
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 8.368117,
+    "delivery_writer_peak_ms": 6.823792
+  },
+  {
+    "trial": 2,
+    "position": 18,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "frame_ack": {
+        "rank24_trial": 7,
+        "p95_ms": 43.516374
+      }
+    },
+    "status_writer_peak_ms": 5.924249,
+    "delivery_writer_peak_ms": 4.970073
+  },
+  {
+    "trial": 2,
+    "position": 19,
+    "client": "direct",
+    "status_spikes_ms": {
+      "30": 2.688384
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.278639,
+    "delivery_writer_peak_ms": 11.281498
+  },
+  {
+    "trial": 2,
+    "position": 20,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 8.323644,
+    "delivery_writer_peak_ms": 3.276377
+  },
+  {
+    "trial": 2,
+    "position": 21,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.489215,
+    "delivery_writer_peak_ms": 10.178163
+  },
+  {
+    "trial": 2,
+    "position": 22,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 14,
+        "p95_ms": 57.277162
+      },
+      "frame_ack": {
+        "rank24_trial": 14,
+        "p95_ms": 63.872137
+      },
+      "priority_P_enqueue": {
+        "rank24_trial": 14,
+        "p95_ms": 13.304384
+      }
+    },
+    "status_writer_peak_ms": 11.865021,
+    "delivery_writer_peak_ms": 60.482505
+  },
+  {
+    "trial": 2,
+    "position": 23,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 10.64529,
+    "delivery_writer_peak_ms": 4.221655
+  },
+  {
+    "trial": 2,
+    "position": 24,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 7,
+        "p95_ms": 22.350682
+      }
+    },
+    "status_writer_peak_ms": 4.801921,
+    "delivery_writer_peak_ms": 10.925371
+  },
+  {
+    "trial": 2,
+    "position": 25,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 12.813301,
+    "delivery_writer_peak_ms": 3.434139
+  },
+  {
+    "trial": 2,
+    "position": 26,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 8.270669,
+    "delivery_writer_peak_ms": 14.193125
+  },
+  {
+    "trial": 2,
+    "position": 27,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 5.444759,
+    "delivery_writer_peak_ms": 8.194828
+  },
+  {
+    "trial": 2,
+    "position": 28,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 2.44192,
+    "delivery_writer_peak_ms": 5.971151
+  },
+  {
+    "trial": 2,
+    "position": 29,
+    "client": "control",
+    "status_spikes_ms": {
+      "3": 2.345345
+    },
+    "delivery_misses": {},
+    "status_writer_peak_ms": 9.716249,
+    "delivery_writer_peak_ms": 2.963172
+  },
+  {
+    "trial": 2,
+    "position": 30,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {},
+    "status_writer_peak_ms": 3.255037,
+    "delivery_writer_peak_ms": 14.779988
+  },
+  {
+    "trial": 2,
+    "position": 31,
+    "client": "direct",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "enqueue": {
+        "rank24_trial": 21,
+        "p95_ms": 28.224608
+      },
+      "inbox": {
+        "rank24_trial": 21,
+        "p95_ms": 49.711176
+      },
+      "frame_ack": {
+        "rank24_trial": 21,
+        "p95_ms": 52.116407
+      }
+    },
+    "status_writer_peak_ms": 2.956878,
+    "delivery_writer_peak_ms": 46.749016
+  },
+  {
+    "trial": 2,
+    "position": 32,
+    "client": "control",
+    "status_spikes_ms": {},
+    "delivery_misses": {
+      "inbox": {
+        "rank24_trial": 17,
+        "p95_ms": 26.607922
+      }
+    },
+    "status_writer_peak_ms": 5.87293,
+    "delivery_writer_peak_ms": 5.32302
+  }
+]

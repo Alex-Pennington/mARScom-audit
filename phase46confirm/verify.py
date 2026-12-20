@@ -23,6 +23,7 @@ def score(host, rows, digest=None):
     hz=rows[0]['probe']['hz']
     require(type(hz) is int and hz>0,'clock rate')
     for i,row in enumerate(rows):
+        require('endpoints' not in row and 'writer_io' not in row, 'diagnostic batch')
         p=row['probe']
         require(row['binary']==binary and p['session']==session,'mixed session or build')
         require((p['trial'],p['position'],p['mode'])==(i//32+1,i%32+1,order[i%32]),'batch order')

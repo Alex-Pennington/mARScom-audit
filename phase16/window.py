@@ -8,16 +8,40 @@ import sys
 import time
 
 
+def capacity_limit(root=Path('/sys/fs/cgroup'), membership=Path('/proc/self/cgroup')):
+    """Only a verified cgroup v2 hierarchy root can omit cpu.max."""
+    try:
+        quota, period = (root/'cpu.max').read_text().split()
+    except FileNotFoundError:
+        if (root/'cgroup.type').exists() or 'cpu' not in (root/'cgroup.controllers').read_text().split():
+            raise
+        # A physical v2 root has no cpu.max. Keep measuring host usage
+        # there, and honour tighter quotas on our own path below it.
+        name = next(line[3:] for line in membership.read_text().splitlines()
+                    if line.startswith('0::/'))
+        parts = Path(name).parts[1:]
+        if '..' in parts:
+            raise ValueError('unresolved cgroup ancestry')
+        limits = []
+        for part in parts:
+            root = root/part
+            if not root.is_dir():
+                raise ValueError('missing cgroup ancestor')
+            if (root/'cpu.max').exists():
+                quota, period = (root/'cpu.max').read_text().split()
+                if quota != 'max':
+                    limits.append(int(quota)/int(period))
+        return min(limits, default=float('inf'))
+    return float('inf') if quota == 'max' else int(quota)/int(period)
+
+
 def read_stats():
     return {k: int(v) for k, v in (line.split() for line in
             Path('/sys/fs/cgroup/cpu.stat').read_text().splitlines())}
 
 
 def admit(timeout, sample=read_stats, clock=time.monotonic, pause=time.sleep, *, reserve=2):
-    quota, period = Path('/sys/fs/cgroup/cpu.max').read_text().split()
-    capacity = len(os.sched_getaffinity(0))
-    if quota != 'max':
-        capacity = min(capacity, int(quota)/int(period))
+    capacity = min(len(os.sched_getaffinity(0)), capacity_limit())
     if reserve < 2 or capacity < reserve:
         raise RuntimeError(f'need {reserve} CPUs for this comparison')
     start = clock()
@@ -49,7 +73,7 @@ def run(directory, mode, command):
         before = read_stats()
         result = subprocess.call(command)
         after = read_stats()
-        metadata.update(exit_code=result,
+        metadata.update(exit_code=result, throttle_counter_available='nr_throttled' in before and 'nr_throttled' in after,
                         throttles=after.get('nr_throttled', 0)-before.get('nr_throttled', 0))
         print(json.dumps(metadata), file=sys.stderr)
         return result

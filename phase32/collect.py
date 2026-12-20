@@ -59,7 +59,7 @@ def stop(p):
     p.wait()
 
 
-def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None,trial_script=None):
+def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice_tool=None,batch_idle=False,lowest=False,foreground_cpu=None,writer_cpus=None,trial_script=None,*,idle_io=False):
     binary=hashlib.sha256((root/'bP/appliance-core').read_bytes()).hexdigest()
     for name in sequence:
         def cmd(role):
@@ -85,6 +85,8 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                         background[-4:-4]=["nice","-n","19"]
                 cpu = writer_cpus[i] if writer_cpus is not None else {
                     "idle":i,"split3":i+1,"split":i+2,"dual3":2,"dual3-idle":2}.get(name,1)
+                if idle_io:
+                    background[:0]=['ionice','-c','3']
                 p=subprocess.Popen([*background,'writer',path,str(cpu)])
                 stack.callback(stop,p)
                 jobs.append(p)
@@ -94,6 +96,12 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
                 time.sleep(.025)
             else:
                 raise RuntimeError('writers did not start')
+            if idle_io:
+                for job in jobs:
+                    policy=subprocess.check_output(['ionice','-p',str(job.pid)],text=True,
+                                                   env=dict(os.environ,LC_ALL='C')).strip()
+                    if policy != 'idle':
+                        raise RuntimeError('writer IO class mismatch')
             time.sleep(.3)
             before=read_stats()
             start=now()
@@ -105,9 +113,15 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             if slice_tool:
                 foreground.insert(-3, slice_tool)
             result=json.loads(subprocess.check_output([*foreground,'trial',root,*paths]))
+            if idle_io:
+                result['writer_io']='idle'
+            if 'endpoints' in result:
+                result['endpoints']={k:[v-start for v in seq] for k,seq in result['endpoints'].items()}
             if slice_tool:
                 result['slice_ns']=100000
             after=read_stats()
+            if 'nr_throttled' not in before or 'nr_throttled' not in after:
+                result['throttle_counter_available']=False
             if diagnose is not None:
                 result['probe']=diagnose(foreground[:-1],paths,name)
             if any(p.poll() is not None for p in jobs):
@@ -123,7 +137,7 @@ def run(root,apps,launcher,sequence=order,diagnose=None,writer_script=None,slice
             if writer_script is not None:
                 result['min_pauses']=[int(p.with_suffix('.count').read_text()) for p in paths]
             print(json.dumps(dict(result,variant=name,binary=binary,writers=events,quiet=end-start,
-                                  throttles=after['nr_throttled']-before['nr_throttled'])),flush=True)
+                                  throttles=after.get('nr_throttled',0)-before.get('nr_throttled',0))),flush=True)
 
 
 if __name__=='__main__':

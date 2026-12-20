@@ -12,6 +12,13 @@ class Confirmation(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'complete'):
             score('local',self.rows[:32])
 
+    def test_diagnostic(self):
+        for extra in ('endpoints','writer_io'):
+            rows=deepcopy(self.rows)
+            rows[1][extra]=None
+            with self.assertRaisesRegex(ValueError,'diagnostic batch'):
+                score('local',rows)
+
     def test_repeated(self):
         with self.assertRaisesRegex(ValueError,'order'):
             score('local',self.rows[:32]*2)
