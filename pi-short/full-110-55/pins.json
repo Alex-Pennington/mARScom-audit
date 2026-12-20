@@ -1,0 +1,59 @@
+{
+  "peak": {
+    "sha256": "02d16e127120f8b10befb39271da136789f5860b11686c66635b488e91aef133",
+    "tasks": 5,
+    "resources": {
+      "cpus": 1,
+      "peak_ram_mib": 512,
+      "scratch_mib": 64,
+      "timeout_seconds": 3600,
+      "output_mib": 1,
+      "min_available_mib": 710,
+      "expected_seconds": 600
+    },
+    "smoke": {
+      "task": "short/110A-2400L-2f-2ms-1hz/d1c1",
+      "boards": 1,
+      "expect_exit": 0
+    }
+  },
+  "short": {
+    "sha256": "4c86890af77b524d216aa9978e86df1dd4a60a584b31794dfa00adf9d587b909",
+    "tasks": 274,
+    "resources": {
+      "cpus": 1,
+      "peak_ram_mib": 448,
+      "scratch_mib": 64,
+      "timeout_seconds": 3600,
+      "output_mib": 1,
+      "min_available_mib": 660,
+      "expected_seconds": 900
+    },
+    "smoke": {
+      "task": "smoke/110B-C-3200VL-awgn/d1c1",
+      "boards": 2,
+      "expect_exit": 0
+    }
+  },
+  "bundle": {
+    "sha256": "f20bf647bfe8d702b02efeaeba0406b9c582cc04f67c22e5721bffa42ac0b7b5"
+  },
+  "binaries": {
+    "build/bM/bin/modem_tx_wav": "4d50212f73d3c2c80decb4717f30505fc808d0e7977836241987a9241fc90d2f",
+    "build/bM/bin/m110a_rx": "80f681eafb7b89c2ef2e13f947b48d98b49bb9ed364ad213945c238ffa20e7e2",
+    "build/bM/bin/m110d_tx": "f81e538811a6b03478ae2dead4fb6e204f09d666190e9b790f445d394bc7d6f3",
+    "build/bM/bin/m110d_rx": "d4b3b824067ca9337cbed5a953cb9a44875f03fe4af702643e30d6d6d371230d",
+    "build/dsp/appc_tx": "d245ca24904467bf4b72fd28ceb9024edd4ec3adea6550a7bbebf59def070ba3",
+    "build/dsp/appc_rx": "fe17a25dd49e6f4a14f2d55e97f961cfedb1986a7c2f77c2ee398afb6ff7c655",
+    "build/conformance/m110d_chan": "29b1bed8c2ab9c1afc4ebf238ce7a1a19f6ca8f02cbaf418a86e7c820d5e368e"
+  },
+  "modem": "740c967b4dd440868e94ef1a6abdf7fb9bcecabb",
+  "cluster": "452a0fcee8886faeeda62e1c23ca50fa92f24ac4",
+  "files": {
+    "verify_task.py": "fbbf641dacea79b71b157ab644286e01fce57092f282b37e82e794f555ae69dc",
+    "rows.txt": "e9bd3552c8eede1defe2db1e32b0c6ffd7e502938745c4167751400230d5f8ec",
+    "row_table.tsv": "95fdefbf69346fa6a708b1c3e87e07b208ff307383ca3809f2b1f2bc406ecce8",
+    "job.yaml": "4c86890af77b524d216aa9978e86df1dd4a60a584b31794dfa00adf9d587b909"
+  },
+  "wheel": "c181ba05ce8299c7aa3125c27b9c2167bca4a4445b7ce73d5febc411ca692e43"
+}

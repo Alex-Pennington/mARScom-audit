@@ -1,0 +1,32 @@
+{
+  "filename": "numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+  "sha256": "2312b2aa89e1f43ecea6da6ea9a810d06aae08321609d8dc0d0eda6d946a541b",
+  "archive_bytes": 16043185,
+  "unpacked_bytes": 55005940,
+  "unpacked_without_tests": 48723226,
+  "x86_64_files": 22,
+  "binaries": {
+    "numpy/random/mtrand.cpython-312-x86_64-linux-gnu.so": "96314952057828d41601f4d7aaad113fe1929bdbda2cf174a9ae714ec9282cad",
+    "numpy/random/_pcg64.cpython-312-x86_64-linux-gnu.so": "0753a9e88c339d79a54e90d5bb941e9073d60c38445fe8978028efe11067b996",
+    "numpy/random/bit_generator.cpython-312-x86_64-linux-gnu.so": "2d67011ab6713d22bf766e3b72e0e41ed8df75611d1bccc68e78c9f394f7eac0",
+    "numpy/random/_philox.cpython-312-x86_64-linux-gnu.so": "d2b7740c420b3e06d3fd66832de99b2322c66836d7055ad972bfa59c77ea5038",
+    "numpy/random/_mt19937.cpython-312-x86_64-linux-gnu.so": "50ebfd5319fa8d2be1562bde2e943c2066bdad0a11749cedce219333e275fe75",
+    "numpy/random/_common.cpython-312-x86_64-linux-gnu.so": "f70b58f39556bb593c6b397d022fb30f3a6ed4f3f61255ec8e2728a64263746a",
+    "numpy/random/_sfc64.cpython-312-x86_64-linux-gnu.so": "50e7e04fe1afbea13f0198e968c74708842bade6a5a10cd714844ddcbf2703a9",
+    "numpy/random/_generator.cpython-312-x86_64-linux-gnu.so": "f3d84326f2dc20a939c903131ee6d7d01ec36c1d4eb640498c2658e2f8388612",
+    "numpy/random/_bounded_integers.cpython-312-x86_64-linux-gnu.so": "e8c9c9e2dc28949e6a5144044aa31586ab72110679ccf07dde7e1f296e9591cb",
+    "numpy/fft/_pocketfft_umath.cpython-312-x86_64-linux-gnu.so": "18caba329ca56282504877dd05d2d3f695ac92deb044c406db1cc50f75091894",
+    "numpy/linalg/_umath_linalg.cpython-312-x86_64-linux-gnu.so": "8c33e67aec001e268d105f9babf7c18219067c1c985f36a1cf5f03e0c4a9aaaf",
+    "numpy/linalg/lapack_lite.cpython-312-x86_64-linux-gnu.so": "068fd77594a6b65e52fd23b6f31507dd0f2417cca03d3f78bfa0ad61dcc54d98",
+    "numpy/_core/_umath_tests.cpython-312-x86_64-linux-gnu.so": "748682e30aca23d832e0571235ebbcced53a4a83163cb122314c1b6d746aae65",
+    "numpy/_core/_simd.cpython-312-x86_64-linux-gnu.so": "9888bb2a927432dd090f426b043652dd687692db6c3a6af3486d3cefd50ee2ef",
+    "numpy/_core/_multiarray_tests.cpython-312-x86_64-linux-gnu.so": "0d2d26d1f7d8cf03dc16774bcb7a14f5a6c30600c40d47c90c1932204943e538",
+    "numpy/_core/_operand_flag_tests.cpython-312-x86_64-linux-gnu.so": "e13a51c775c895385f62bd84c807c507bcd1c4877c88e2bf1d8a55130b1ab17f",
+    "numpy/_core/_struct_ufunc_tests.cpython-312-x86_64-linux-gnu.so": "03ccfe43b4dac8e5bad627142b2c6fad6968a57b2363850af2067173181db16c",
+    "numpy/_core/_multiarray_umath.cpython-312-x86_64-linux-gnu.so": "a94d3fe5be076987c4fa70d063f06364933b7d3c96edb0d92fff3750551d30fe",
+    "numpy/_core/_rational_tests.cpython-312-x86_64-linux-gnu.so": "e3b166cefd55e6e1d5a1c943c64c8e62bd82ded78baf72ba52ede0758de36358",
+    "numpy.libs/libquadmath-96973f99-934c22de.so.0.0.0": "6ed5137f412781ad7863439fb543613f620b43c32b63292a0029246162f5bbc6",
+    "numpy.libs/libgfortran-040039e1-0352e75f.so.5.0.0": "c6090048eccc763522c12ef016f81da6b627cb3a044f55cf0479a839c41c0980",
+    "numpy.libs/libscipy_openblas64_-ff651d7f.so": "189a83ef383c24ecbcd28555a9e249ffeb0d3eb7d209373b4ae527d9104e43d0"
+  }
+}

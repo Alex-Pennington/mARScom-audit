@@ -1,0 +1,42 @@
+{
+  "knownbad/110A-2400L-2f-2ms-5hz/d1c1": {
+    "bit_errors": 3041,
+    "bits_sent": 72000,
+    "offset_db": 20,
+    "peak_mib": 249.2,
+    "received_sha256": "d9e03c0cf9dfbb68f613e09fd104b02f7c1b6c4134c47bb3cb4ae8248430966c",
+    "result": "fail"
+  },
+  "knownbad/110B-2400L-2f-5ms-1hz/d1c1": {
+    "bit_errors": 33793,
+    "bits_sent": 72000,
+    "offset_db": 30,
+    "peak_mib": 235.0,
+    "received_sha256": "76b3c12db2b9f1b0fcb0248fc093522972390d83f9f8202fbffe54f3aa4d1061",
+    "result": "fail"
+  },
+  "short/110A-2400L-1fixed/d1c1": {
+    "bit_errors": 0,
+    "bits_sent": 144000,
+    "offset_db": null,
+    "peak_mib": 237.5,
+    "received_sha256": "0b0e47a257d04354bb247ac13058ccdb6cc26116b4de38e0873baa1499b7cc96",
+    "result": "pass"
+  },
+  "short/110A-2400L-2f-2ms-1hz/d1c1": {
+    "bit_errors": 0,
+    "bits_sent": 144000,
+    "offset_db": null,
+    "peak_mib": 241.7,
+    "received_sha256": "0b0e47a257d04354bb247ac13058ccdb6cc26116b4de38e0873baa1499b7cc96",
+    "result": "pass"
+  },
+  "smoke/110B-C-3200VL-awgn/d1c1": {
+    "bit_errors": 0,
+    "bits_sent": 96000,
+    "offset_db": null,
+    "peak_mib": 47.9,
+    "received_sha256": "d3360cbd176847ce27728376d40b999482fbbce0c9e3f7f4d330ee4d5cf3c6fe",
+    "result": "pass"
+  }
+}
