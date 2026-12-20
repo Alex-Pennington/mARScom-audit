@@ -1,14 +1,14 @@
 {
   "peak": {
-    "sha256": "02d16e127120f8b10befb39271da136789f5860b11686c66635b488e91aef133",
+    "sha256": "30c46388b075482839072b26d92b8519872161311e6dc233db84b069cc7a6e81",
     "tasks": 5,
     "resources": {
       "cpus": 1,
-      "peak_ram_mib": 512,
+      "peak_ram_mib": 480,
       "scratch_mib": 64,
       "timeout_seconds": 3600,
       "output_mib": 1,
-      "min_available_mib": 710,
+      "min_available_mib": 690,
       "expected_seconds": 600
     },
     "smoke": {
@@ -18,7 +18,7 @@
     }
   },
   "short": {
-    "sha256": "4c86890af77b524d216aa9978e86df1dd4a60a584b31794dfa00adf9d587b909",
+    "sha256": "3d12e63afcbbe3d3cd8d2905189937e0bba7d2060c0620f5f71cbb52ba8c1411",
     "tasks": 274,
     "resources": {
       "cpus": 1,
@@ -26,7 +26,7 @@
       "scratch_mib": 64,
       "timeout_seconds": 3600,
       "output_mib": 1,
-      "min_available_mib": 660,
+      "min_available_mib": 675,
       "expected_seconds": 900
     },
     "smoke": {
@@ -48,12 +48,12 @@
     "build/conformance/m110d_chan": "29b1bed8c2ab9c1afc4ebf238ce7a1a19f6ca8f02cbaf418a86e7c820d5e368e"
   },
   "modem": "740c967b4dd440868e94ef1a6abdf7fb9bcecabb",
-  "cluster": "452a0fcee8886faeeda62e1c23ca50fa92f24ac4",
+  "cluster": "8680fe759573b92adea23b9ea084b8f16b1b3007",
   "files": {
     "verify_task.py": "fbbf641dacea79b71b157ab644286e01fce57092f282b37e82e794f555ae69dc",
     "rows.txt": "e9bd3552c8eede1defe2db1e32b0c6ffd7e502938745c4167751400230d5f8ec",
     "row_table.tsv": "95fdefbf69346fa6a708b1c3e87e07b208ff307383ca3809f2b1f2bc406ecce8",
-    "job.yaml": "4c86890af77b524d216aa9978e86df1dd4a60a584b31794dfa00adf9d587b909"
+    "job.yaml": "3d12e63afcbbe3d3cd8d2905189937e0bba7d2060c0620f5f71cbb52ba8c1411"
   },
   "wheel": "c181ba05ce8299c7aa3125c27b9c2167bca4a4445b7ce73d5febc411ca692e43"
 }

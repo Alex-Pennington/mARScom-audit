@@ -1,0 +1,41 @@
+{
+  "modem": "740c967b4dd440868e94ef1a6abdf7fb9bcecabb",
+  "row": "110A-2400L-2f-2ms-5hz",
+  "seeds": [
+    1,
+    1
+  ],
+  "architecture": "x86_64",
+  "numpy": "2.1.3",
+  "steps": [
+    {
+      "channel_input": "d27bd5e143894c9585f76edc31f7b2142657b66f53f8004cd3ec52a73eff4a57",
+      "channel_output": "f696cfe4918769cceb63697e718537ab029d95b0f69e1bdbeba6add9a9cec74b",
+      "receiver_wav": "f696cfe4918769cceb63697e718537ab029d95b0f69e1bdbeba6add9a9cec74b",
+      "iq": "d1c242a6c711c3b4aae250fb2e3c59dffee241ee3308b536b09b904837acab31",
+      "received": "cb5c0bfe70ae6556b30a15873735bad67d557e2b7d393addca9e759299682209",
+      "offset_db": 10,
+      "snr_db": 20,
+      "bit_errors": 0,
+      "result": "pass"
+    },
+    {
+      "channel_input": "d27bd5e143894c9585f76edc31f7b2142657b66f53f8004cd3ec52a73eff4a57",
+      "channel_output": "67812235698ab262173d6bb82748881d7f6c606e769e64b31ac1181661a406f9",
+      "receiver_wav": "67812235698ab262173d6bb82748881d7f6c606e769e64b31ac1181661a406f9",
+      "iq": "d94f393fc1dc26883c7f8736735a2e937db8d2a320b7bbb030d2c701c1328c44",
+      "received": "d9e03c0cf9dfbb68f613e09fd104b02f7c1b6c4134c47bb3cb4ae8248430966c",
+      "offset_db": 20,
+      "snr_db": 10,
+      "bit_errors": 3041,
+      "result": "fail"
+    }
+  ],
+  "binaries": {
+    "modem_tx_wav": "60ff67027a3efa9184d216d86594b19652407ffd0003a0588ef9d6e8734039da",
+    "m110d_chan": "8aea3600309f98d63fd40998941d6e3a96f57fc3ac222fd9599f830c3e35f122",
+    "m110a_rx": "67fba624ac042cda0b16166907463e46bc7f19099b20ba0fee53da1dab2c15a6"
+  },
+  "tx_wav": "85ab8450931a030c437a66c01e5cb3face7bbf4b47794c5d1ae97ce444ba31b8",
+  "data_sha256": "cb5c0bfe70ae6556b30a15873735bad67d557e2b7d393addca9e759299682209"
+}

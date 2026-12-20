@@ -1,0 +1,23 @@
+{
+  "measured_peak_mib": 293.7,
+  "provisional_floor_mib": 675,
+  "observed_under_short_cap": true,
+  "comparisons": {
+    "short/110A-2400L-2f-2ms-1hz/d1c1": {
+      "digest": "equal",
+      "error_delta_arm_minus_x86": 0
+    },
+    "short/110A-2400L-1fixed/d1c1": {
+      "digest": "partial match",
+      "error_delta_arm_minus_x86": 0
+    },
+    "knownbad/110A-2400L-2f-2ms-5hz/d1c1": {
+      "digest": "different",
+      "error_delta_arm_minus_x86": -349,
+      "max_errors": 72,
+      "both_exceed_limit": true
+    },
+    "selfcheck/selfcheck/d1c1": "pass",
+    "knownbad/110B-2400L-2f-5ms-1hz/d1c1": "not_run"
+  }
+}

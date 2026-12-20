@@ -1,0 +1,30 @@
+{
+  "sources": [
+    "https://github.com/Alex-Pennington/greybeard-pi-cluster/pull/1#issuecomment-7893299775",
+    "https://github.com/Alex-Pennington/mARScom/issues/1#issuecomment-7893311083",
+    "https://github.com/Alex-Pennington/mARScom-modem/issues/32"
+  ],
+  "request": "1797794786814277716-dce1d581d5ab",
+  "evidence": "Published aggregates only",
+  "bundle_prefix": "f20bf647",
+  "manifest_prefix": "30c46388",
+  "architecture": "aarch64",
+  "python": "3.13.5",
+  "swap_used": 0,
+  "observations": {
+    "short/110A-2400L-2f-2ms-1hz/d1c1": {
+      "bits_sent": 144000, "bit_errors": 0, "peak_mib": 293.7, "wall_s": 131,
+      "received_sha256": "0b0e47a257d04354bb247ac13058ccdb6cc26116b4de38e0873baa1499b7cc96"
+    },
+    "short/110A-2400L-1fixed/d1c1": {
+      "bits_sent": 144000, "bit_errors": 0, "peak_mib": 292.8, "wall_s": 112,
+      "digest_prefix": "0b0e47a2", "digest_suffix": "99b7cc96"
+    },
+    "knownbad/110A-2400L-2f-2ms-5hz/d1c1": {
+      "bits_sent": 72000, "bit_errors": 2692, "peak_mib": 262.2, "wall_s": 555,
+      "offset_db": 20, "digest_prefix": "9df7786d", "digest_suffix": "344ab009"
+    },
+    "selfcheck/selfcheck/d1c1": {"result": "pass", "peak_mib": 238.5, "wall_s": 6},
+    "knownbad/110B-2400L-2f-5ms-1hz/d1c1": {"result": "not_run", "reason": "cache admission accounting"}
+  }
+}

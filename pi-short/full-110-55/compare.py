@@ -57,7 +57,8 @@ def collect(workloads, tasks, root, arch, campaign=False, worker_cap=None):
     for key, task in tasks.items():
         d = root / key
         group, row, _ = key.split('/')
-        cap = 448 if campaign or group == 'smoke' else 512
+        job = 'short' if campaign or group == 'smoke' else 'peak'
+        cap = PINS[job]['resources']['peak_ram_mib']
         if arch == 'x86_64' and worker_cap is not None:
             require(0 < worker_cap <= 512, 'unsupported worker cap')
             cap = worker_cap

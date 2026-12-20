@@ -32,7 +32,7 @@ def main(workloads):
                     continue
                 r = good(group, row)
                 r['run_time']['host_type'] = {'machine': arch}
-                r['run_time']['memory']['limit_mb'] = 448 if group == 'smoke' else 512
+                r['run_time']['memory']['limit_mb'] = 448 if group == 'smoke' else 480
                 Attempt(tmp, group, r).dir.rename(dest)
         args = [sys.executable, '-B', str(here / 'compare.py'), str(workloads),
                 str(arm), '--workers', str(a), str(b)]
