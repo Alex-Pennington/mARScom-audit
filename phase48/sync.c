@@ -77,6 +77,9 @@ static int flush(int fd, long op) {
     char *base = strrchr(file, '/');
     if (!base || (strcmp(base,"/A.db-wal") && strcmp(base,"/B.db-wal") &&
                   strcmp(base,"/A.db") && strcmp(base,"/B.db"))) return syscall(op,fd);
+#ifdef WAL51
+    struct sample51 before = prepare51(fd,base);
+#endif
     long long wait = wait_ns(), cpu = stamp(CLOCK_THREAD_CPUTIME_ID);
     long long t0 = stamp(CLOCK_MONOTONIC);
     int rc = syscall(op, fd);
@@ -84,6 +87,9 @@ static int flush(int fd, long op) {
     long long t1 = stamp(CLOCK_MONOTONIC);
     cpu = stamp(CLOCK_THREAD_CPUTIME_ID)-cpu;
     wait = wait_ns()-wait;
+#ifdef WAL51
+    finish51(before,t0);
+#endif
     char row[200];
     int size = snprintf(row,sizeof row,"SYNC48 %c %c %lld %lld %lld %lld %d %c %lld %lld\n",
                         base[1],base[5] ? 'W':'D',t0,t1,cpu,wait,rc,stage ? stage : 'X',
