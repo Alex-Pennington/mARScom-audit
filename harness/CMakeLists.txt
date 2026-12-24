@@ -183,9 +183,14 @@ target_link_libraries(ale_link_test PRIVATE openale_rx)
 set(APPC_DIR ${CMAKE_CURRENT_SOURCE_DIR}/third_party/m110b-appc)
 add_library(appc STATIC
   ${APPC_DIR}/src/appc_rx.cpp ${APPC_DIR}/src/appc_tx.cpp ${APPC_DIR}/src/dsp.cpp
-  ${APPC_DIR}/src/fec.cpp ${APPC_DIR}/src/tables.cpp ${APPC_DIR}/src/wav.cpp)
+  ${APPC_DIR}/src/fec.cpp ${APPC_DIR}/src/turbo.cpp ${APPC_DIR}/src/chanest.cpp
+  ${APPC_DIR}/src/paramchan.cpp ${APPC_DIR}/src/tables.cpp ${APPC_DIR}/src/wav.cpp)
 target_include_directories(appc PUBLIC ${APPC_DIR}/src)
 target_compile_options(appc PRIVATE -Wall -Wextra)
+# As mARScom-modem builds it and its programs: separate rounding on ARM64, as on x86-64.
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  target_compile_options(appc PUBLIC -fno-fast-math -ffp-contract=off)
+endif()
 add_executable(appc_rx ${APPC_DIR}/tools/appc_rx.cpp)
 target_link_libraries(appc_rx PRIVATE appc)
 # Its table checks, known answers measured on real air, and loopback of every mode
@@ -217,6 +222,17 @@ if(BUILD_TESTING)
   add_test(NAME ale_aqc_handshake COMMAND ale_link_test --aqc)
   add_test(NAME ale_lqa_poll COMMAND ale_link_test --lqa-poll)
   add_test(NAME ale_collective COMMAND ale_link_test --collective)
+  add_executable(ale_goertzel_test tests/ale_goertzel_test.cpp)
+  target_link_libraries(ale_goertzel_test PRIVATE openale_rx)
+  add_test(NAME ale_goertzel COMMAND ale_goertzel_test)
+  add_executable(make_ale_wav tests/make_ale_wav.cpp)
+  target_include_directories(make_ale_wav PRIVATE src)
+  target_link_libraries(make_ale_wav PRIVATE openale_rx)
+  if(Python3_Interpreter_FOUND)
+    add_test(NAME ale_rx_timing COMMAND "${Python3_EXECUTABLE}" -IB
+             "${CMAKE_CURRENT_SOURCE_DIR}/tests/ale_rx_timing_test.py"
+             $<TARGET_FILE:make_ale_wav> $<TARGET_FILE:ale-rx>)
+  endif()
   add_executable(ale_signal_sinad_test tests/ale_signal_sinad_test.cpp)
   target_include_directories(ale_signal_sinad_test PRIVATE src)
   target_link_libraries(ale_signal_sinad_test PRIVATE openale_rx)
@@ -225,4 +241,17 @@ if(BUILD_TESTING)
   endforeach()
   add_test(NAME rsp2_record COMMAND rsp2_record_test)
   add_test(NAME rtlsdr COMMAND rtlsdr_test)
+  # Modem and Station tests of merged fixes that no harness target runs. Each is added once the
+  # index map brings its file into the assembled tree.
+  foreach(test archive_check bigbrain m110d_stream)
+    set(TEST_FILE "${CMAKE_CURRENT_SOURCE_DIR}/tests/test_${test}.py")
+    if(Python3_Interpreter_FOUND AND EXISTS "${TEST_FILE}")
+      add_test(NAME ${test} COMMAND "${Python3_EXECUTABLE}" -IB "${TEST_FILE}")
+    else()
+      message(STATUS "Test ${test} not added: no ${TEST_FILE}, or no Python")
+    endif()
+  endforeach()
+  add_test(NAME appc_quick COMMAND appc_test --quick)
+  # Not part of a plain or --quick run.
+  add_test(NAME appc_post_eom COMMAND appc_test --post-eom)
 endif()
