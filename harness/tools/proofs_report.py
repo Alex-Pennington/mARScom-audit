@@ -295,7 +295,9 @@ REQUIREMENTS = [
        "Every target below is from public descriptions of the STANAG "
        "(RapidM's 4415 page, an SWL blog post and the MARS Data Modem Primer), not from the STANAG text. "
        "The voice and co-channel test signals are our own design, because the STANAG's test conditions are not held. "
-       "Results are on simulated channels (measured).",
+       "Results are on simulated channels (measured). "
+       "The second-signal and voice results are from the modem repo's results file "
+       "third_party/m110-modem/results/4415_interference.json (measured).",
        (("Test", "Target: bit errors", "Result", "State"),
         [("Noise at -9 dB", "Under 1 in 1000", "About 1 in 7700 (75L) and 1 in 8300 (75S). Every message synced. "
           "With the stricter success check, 30 of 48 test messages pass, 0 wrong (75L, 450 bytes)", "met"),
@@ -305,16 +307,19 @@ REQUIREMENTS = [
           "No errors. Every message synced", "met"),
          ("Swept carrier, FSK, and up to 4 steady tones, each 40 dB stronger than the signal", "Under 1 in 10,000",
           "No errors (tone removal added)", "met"),
-         ("A second 4415 signal, only 6 dB weaker", "Under 1 in 10,000", "4 of 72 test messages lost", "notmet"),
+         ("A second 4415 signal, 6 dB stronger than ours", "Under 1 in 10,000",
+          "About 1 bit in 365; 11 of 2000 test messages lost", "notmet"),
          ("Voice-like interference, 25 dB stronger", "Under 1 in 10,000",
-          "About 1 in 12,000, but too few errors were counted to show it is under 1 in 10,000", "notshown")])),
+          "About 1 bit in 92,000 with our own speech-like signal; the listed voice test tape was not used. "
+          "8 of 2000 messages were marked good with 1 to 12 wrong bits", "notshown")])),
       ("done", "75 bps over the modem's network interface (110D Appendix A, above), which the MARS core uses. "
        "A client sends and receives 75S and 75L through it: exact, clean and at -6 dB (measured). "
        "The modem is set to 75 bps when it is started. The interface itself has no rate choice."),
       ("done", "gale-tx writes 75S and 75L. Our receiver decodes them exactly, clean and at -5 dB (measured)."),
       ("open", "Into a dummy load: not yet. On the air: only after the authority to operate.")],
      "Limits: removal of steady tones and sweeps is built. "
-     "A second 4415 signal 6 dB weaker than ours still costs some messages. "
+     "A second 4415 signal 6 dB stronger than ours caused the loss of 11 of 2000 test messages. "
+     "The loss occurs when the two signals line up in time. "
      "At -9 dB the success check now refuses many long messages that are right. Their bytes are still delivered, "
      "marked as not passed. In a run not used for tuning, 1 of 1600 decodes at -9 dB passed wrong (measured). "
      "Finding a signal without its preamble is not built. "
