@@ -59,3 +59,7 @@ In each paired ARQ round, reusing the link reduced the time to far indication. T
 All 725 timed observations passed their checks. ALE detection counts are separate. The functional checks passed 13 top-level Greybeard CTests, seven selected Phoenix CTests and three standalone node tests. One Wireshark check was skipped because tshark was unavailable. The controller stand requires an active user systemd manager. The web API and guide copy differences identified in Phase 0 remain open.
 
 These are single-host references. The first release budgets should follow repeated runs on a representative station. Use the raw records to review outliers before selecting thresholds.
+
+## Checks on a pull request
+
+Every pull request and push to main starts the `suite` workflow. It assembles the suite from the index pins with your commit in place of this repository's pin, and runs what `tools/harness.py select` picks for the changed paths. Audit changes always run the path map check and the harness tests. A check that fails runs again on the base commit: only a failure the base does not have turns the run red, and the others are listed by name as KNOWN. A change that needs a second repository names it in the pull request body, for example `Suite-With: mARScom-contracts@pull/12`. To run one part by hand, see [Pull requests in the harness guide](https://github.com/Alex-Pennington/mARScom-station/blob/main/docs/harness.md#pull-requests).
