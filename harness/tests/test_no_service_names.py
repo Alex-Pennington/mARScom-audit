@@ -54,6 +54,8 @@ PROGRAM_NAME = "MARS-ALE"                  # the program whose database dump a .
 WORLD_DOC = "docs/amateur-world.md"        # a document's file name (the identity file's format)
 RETIRED_PLAN = "amateur-plan"              # the name of a retired host-file key, accepted and ignored
 CORE_CONF = ".config/phoenix-nest-mars/appliance.conf"  # the core's own settings file, a path on the station
+CORE_DATA = ".local/share/phoenix-nest-mars"           # the core's own database folder, a path on the station
+CORE_APP = "CORE_APP=phoenix-nest-mars"                # the core's folder name, stated once by the installer
 ALLOWED = {
     # Generated spellings of the core's existing API command, not a service selector.
     "apps/gale-web/src/core/core-api.gen.ts": ("'mars_import',", "mars_import: { class: 'change' },"),
@@ -62,6 +64,8 @@ ALLOWED = {
     "apps/gale-web/src/screens/steps/Steps.tsx": (REPO_NAME,),
     "scripts/build_image.sh": (REPO_NAME, CORE_NAME),
     "scripts/station_values.py": (CORE_CONF,),
+    "scripts/fresh_records.py": (CORE_CONF, CORE_DATA),    # the settings file and database folder it holds
+    "scripts/install.sh": (CORE_APP, REPO_NAME),           # the core's folder name; its repository, fetched for DRAWS
     "scripts/install_core.sh": (REPO_NAME, CORE_NAME),
     "scripts/install_gale_term.sh": (REPO_NAME, CORE_NAME),
     "src/ale_scan.cpp": (WORLD_DOC,),                      # the comment citing the identity file's document
