@@ -170,13 +170,15 @@ def sent_ok(sender, msg_id, cap_s=180):
     wait_for(done, cap_s, f"{msg_id} sent by {sender.name}")
 
 
-def send_text(sender, receiver, service, text, procedure="16L_P2P_FULL", key=None, routing=None):
-    """A message by the compose call, keyed, and arrived. The default form is 16L, the amateur's plain traffic (no key, no
-    cipher). Returns the id."""
+def send_text(sender, receiver, service, text, procedure=None, key=None, routing=None):
+    """A message by the compose call, keyed, and arrived. With no procedure the request names none, so the core takes the
+    service's usual one for free text: plain traffic, with no key and no cipher. Returns the id."""
     to = receiver.address(service)
-    req = dict(cmd="compose_send", service=service, template="FREE_FORM", procedure=procedure, prec="R",
+    req = dict(cmd="compose_send", service=service, template="FREE_FORM", prec="R",
                routing=routing or to, originator=sender.address(service), to=to, to_station=to, text=text,
                **{"from": sender.address(service)})
+    if procedure:
+        req["procedure"] = procedure
     if key:
         req["key"] = key
     rep = need_ok(sender.call(**req), f"{sender.name} compose_send in {service}")
