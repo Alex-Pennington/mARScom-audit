@@ -13,6 +13,11 @@ a Node (its core's line API, the operator's y on one held connection) and the Ho
   restore   a station's core stopped, what the walk made moved into the run's archive (never deleted), its saved files
             copied back, the core started, and the controller's link to it up again.
 
+Each of these starts of a core is in EMCON (radio silence), and each is proved to be, with the cause "restart". None of
+them releases it. The release is a step of the walk, directly before the first message of a leg:
+
+  release   the station proved in EMCON still, then released by the stand's release (rt_stand.Stand.release_station).
+
 The four legs run in order: station A keymaster and B the member by air, the same by stick, then the roles swapped (B
 keymaster, A the member), by air and by stick. Each leg ends with both stations on their own keys, checked by fingerprint.
 The exit code is the only gate.
@@ -95,6 +100,7 @@ class StandHooks(gz.Hooks):
         for sv in x.s["services"]:     # the controller is back on the core: each service's SIS served to it
             x.wait(lambda x=x, sv=sv: sv in ((x.ctl({"cmd": "status"}).get("sis") or {}).get("sockets") or []),
                    f"{sv} SIS served to the core again")
+        self.stand.prove_emcon(x)      # at every start; the release is the walk's own step (release)
 
     def _copy(self, x, names, dest):
         os.makedirs(dest, exist_ok=True)
@@ -119,6 +125,9 @@ class StandHooks(gz.Hooks):
             raise gz.GzFail(f"{node.name}: its fingerprint changed over a restart")
         self.saved[x.k] = {"dir": dest, "fingerprint": fp, "manifest": man}
         return man
+
+    def release(self, node):
+        self.stand.release_station(node.x)
 
     def own_fingerprint(self, node):
         return self.saved[node.x.k]["fingerprint"]

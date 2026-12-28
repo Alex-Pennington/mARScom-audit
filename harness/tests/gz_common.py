@@ -89,6 +89,11 @@ class Hooks:
     def restore(self, node):
         raise NotImplementedError
 
+    def release(self, node):
+        """The operator's release of EMCON at node: proved on since the restart of its core, then released. run_leg calls
+        it directly before a leg's first message. level0, save and restore restart a core and never release it."""
+        raise NotImplementedError
+
     def own_fingerprint(self, node):
         raise NotImplementedError
 
@@ -317,6 +322,12 @@ def run_leg(rec, route, k, m, hooks, public, mars, text_k="NET OPENS AT 1900Z", 
             return [f"both stations work {service} alone, parked on its channel"]
         return go
     rec.step(f"{tag}: both stations work {public}", turn(public))
+
+    def released():
+        for n in (k, m):
+            hooks.release(n)
+        return [f"{k.name} and {m.name} in EMCON since the restart of their cores, then released to send"]
+    rec.step(f"{tag}: EMCON on since the restart, released on both stations to send", released)
 
     def amateur():
         a = send_text(m, k, public, "AMATEUR TRAFFIC FROM LEVEL ZERO")
