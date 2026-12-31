@@ -1,6 +1,6 @@
 # Phase 46 · Consecutive uninstrumented release checks
 
-[Hosted workflow](https://github.com/Alex-Pennington/mARScom/actions/runs/50546284084) · [Candidate](https://github.com/Alex-Pennington/mARScom/blob/main/WRITES46.md) · [Local launcher](https://github.com/Alex-Pennington/mARScom/blob/main/confirm46.sh)
+[Hosted workflow](https://github.com/Alex-Pennington/mARScom/actions/runs/50546284084) · [Candidate](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/WRITES46.md) · [Local launcher](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/confirm46.sh)
 
 Each session has two consecutive 32-batch passes on a single release binary. A pass uses the same eight control/direct/direct/control rotations as Phase 46. Each batch includes 100 fresh-socket status requests, then 25 rounds of Z, O, P and R deliveries. The foreground runs on CPUs 2 and 3. Two unpaced batch-policy writers at nice 19 run on CPUs 0 and 1. There is no instrumented replica or fixed responder. No scored trial is retried or dropped.
 

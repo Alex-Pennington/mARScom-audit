@@ -1,6 +1,6 @@
 # Phase 23 · CPU placement and modem timing
 
-[Report](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE23.md) · [Hosted job](https://github.com/Alex-Pennington/mARScom/actions/runs/50399081828) · [Evidence](evidence)
+[Report](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE23.md) · [Hosted job](https://github.com/Alex-Pennington/mARScom/actions/runs/50399081828) · [Evidence](evidence)
 
 ## Experiment
 
@@ -20,7 +20,7 @@ Release status and delivery samples are in milliseconds. Diagnostic timestamps a
 
 ## Reproduce
 
-Use the [index preparation script](https://github.com/Alex-Pennington/mARScom/blob/main/prepare-placement.sh) to fetch the pinned collector. From a new workspace run the commands below after installing the workflow dependencies. Use a fresh output path. To check published evidence, use this Audit checkout and run `python3 -B phase23/test_results.py` and `python3 -B phase23/verify.py --strict`. The index also verifies every raw replay observation.
+Use the [index preparation script](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/prepare-placement.sh) to fetch the pinned collector. From a new workspace run the commands below after installing the workflow dependencies. Use a fresh output path. To check published evidence, use this Audit checkout and run `python3 -B phase23/test_results.py` and `python3 -B phase23/verify.py --strict`. The index also verifies every raw replay observation.
 
 ```sh
 bash prepare-placement.sh work23

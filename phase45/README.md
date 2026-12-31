@@ -1,6 +1,6 @@
 # Phase 45 · Socket and delivery timing
 
-[Findings](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE45.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50536519803) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6)
+[Findings](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE45.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50536519803) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6)
 
 ## Reproduce
 

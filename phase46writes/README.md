@@ -1,6 +1,6 @@
 # Phase 46 follow-up · Durable writes
 
-[Decisions](https://github.com/Alex-Pennington/mARScom/blob/main/WRITES46.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50543828094) · [Independent control](../phase46host/README.md) · [Trace layout](../phase46/README.md)
+[Decisions](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/WRITES46.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50543828094) · [Independent control](../phase46host/README.md) · [Trace layout](../phase46/README.md)
 
 Run the [pinned workflow](https://github.com/Alex-Pennington/mARScom/blob/main/.github/workflows/writes46.yml) or use prepare-writes46.sh in the index with the Phase 46 build and collection commands. In the additional local crossover, pass the build from prepare-reads46.sh as prior and the build from prepare-writes46.sh as candidate to [paired.py](../phase46reads/paired.py). The previous release ran the same synthetic fixtures, service contracts, writer placement and foreground slices. No threshold, delivery order, synchronization mode or workload changes.
 

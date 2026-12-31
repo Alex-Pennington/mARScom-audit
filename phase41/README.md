@@ -1,6 +1,6 @@
 # Phase 41 · Status startup and SQLite steps
 
-[Findings](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE41.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50507450159) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6)
+[Findings](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE41.md) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50507450159) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6)
 
 ## Reproduction
 

@@ -4,7 +4,7 @@
 
 ## How to reproduce
 
-From the [index](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE11.md), use a fresh short destination for each invocation.
+From the [index](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE11.md), use a fresh short destination for each invocation.
 
 ```sh
 bash verify-phase11.sh /tmp/m11-check

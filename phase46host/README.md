@@ -1,6 +1,6 @@
 # Phase 46 · Loopback timing control
 
-[Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50543324024) · [Release](https://github.com/Alex-Pennington/mARScom/blob/main/READS46.md) · [Evidence](evidence/results.json)
+[Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50543324024) · [Release](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/READS46.md) · [Evidence](evidence/results.json)
 
 The unmodified phase46reads release runs first with the original writers, scheduling policy, status clients, 25 Z/O/P/R rounds and limits. Only this workload scores release qualification. For every release batch, the same writers then continue during an independent 100-call control on CPUs 2 and 3. A C responder serves the same bytes captured from a disposable synthetic station's successful status reply over a new loopback socket per call. No API worker, live database lookup or status construction runs in this responder. The original clients still parse every reply. The harness checks the parsed object outside the timer. No payloads are published.
 
