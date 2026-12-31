@@ -36,14 +36,17 @@ the core is in EMCON: after the restart the stand proves that and releases it wi
 of the core's API, the question and then the yes, as tools/emcon_start.py gives them. Then:
 
   1. the controller serves SIS to the core's unit, and the core binds SAP 13 on sis-amateur.sock;
-  2. a message sent before the station's approvals are there: the core hands it down after the
-     y, the controller builds the burst and orders gale-key, gale-key refuses at its marker gate,
-     the controller answers S_UNIDATA_REQUEST_REJECTED, and the core marks the message failed
-     with gale-key's sentence, read from the controller's status.last;
-  3. EMCON on: the core's y is refused, nothing is handed down, and the message stays written;
-  4. with the approvals there: the same send is keyed. The burst in the controller's spool is the
-     WAV gale-tx builds from the core's frame, gale-key asserts the fake PTT line for it, the
-     controller reports local transmission, and the core marks the message sent.
+  2. a message sent before the PTT line step: the core refuses before the y question (key_prepare),
+     with gale-key's reason. The message stays written, and nothing is handed to the controller;
+  3. the PTT line step made, FIRST ON AIR not: the same refusal, with the place to do it;
+  4. both steps made, the sound card gone, which no step shows: the core asks the y and hands the
+     message down, the controller builds the burst and orders gale-key, gale-key refuses, the
+     controller answers S_UNIDATA_REQUEST_REJECTED, and the core marks the message failed with
+     gale-key's sentence, read from the controller's status.last;
+  5. EMCON on: the core's y is refused, nothing is handed down, and the message stays written;
+  6. with the approvals and the card there: the same send is keyed. The burst in the controller's
+     spool is the WAV gale-tx builds from the core's frame, gale-key asserts the fake PTT line for
+     it, the controller reports local transmission, and the core marks the message sent.
 
 CoreVectors runs everywhere: the core's own SIS byte vectors, read by the controller's codec.
 
@@ -446,6 +449,36 @@ class Rehearsal(unittest.TestCase):
             time.sleep(0.7)  # the core refuses a y sooner than 0.5 s after the question
             return prep, self.api(c, cmd="key_confirm", prepare_id=prep["prepare_id"], confirm="Y")
 
+    def approve(self, *names):
+        """The station's approvals, as the root steps leave them (gale-key --confirm-ptt-line,
+        --first-on-air): here this user's files, which gale-key believes under --test-fakes only."""
+        for name in names:
+            gale_key.write_marker(self.p("gk/state", name), {"marker": name, "host": gale_key.host_name(),
+                                                             "written": "rehearsal", "ptt": "rts"})
+
+    def refused_before_the_y(self, text, step, place):
+        """A send while `step` is not made: key_prepare refuses with gale-key's reason and `place`, and nothing
+        of it leaves the core."""
+        for name in (gale_key.PTT_CONFIRMED_NAME, gale_key.ON_AIR_NAME):
+            made = os.path.exists(self.p("gk/state", name))
+            self.assertEqual(made, step == "first_on_air" and name == gale_key.PTT_CONFIRMED_NAME, name)
+        before = self.ctl({"cmd": "status"})["last"]
+        n_rx, n_key = len(self.rx_log()), len(self.key_log())
+        mid = self.compose(text)
+        row = self.key({"cmd": "steps"})[step]
+        prep, conf = self.y(mid)
+        self.assertIsNone(conf, "the y question was asked")
+        self.assertFalse(prep.get("ok"), prep)
+        self.assertEqual(prep.get("error"), "not keyed: " + row["why"] + place)
+        time.sleep(2)
+        m = self.message(mid)
+        self.assertEqual(m["state"], "written", m)
+        self.assertEqual(self.sends_logged(n_rx), [], "handed to the controller")
+        self.assertEqual(self.ctl({"cmd": "status"})["last"], before)
+        self.assertEqual(self.key_log()[n_key:], [], "gale-key was ordered")
+        self.assertFalse([r for r in self.ptt_log() if r.get("ev", "").startswith("assert")], "PTT was asserted")
+        return mid, m, prep
+
     # ---- the rehearsal ----------------------------------------------------------------------------
     def test_1_the_controller_serves_the_core(self):
         # The core holds the channel the controller reads from the plan, in the same service.
@@ -475,7 +508,25 @@ class Rehearsal(unittest.TestCase):
         self.note(f"1 controller log: sis-peer ok, cgroup ends /{self.unit['core']}; sis-bound kind=operator "
                   f"(SAP 13 on sis-{SERVICE}.sock)")
 
-    def test_2_before_the_station_approvals_rejected_and_failed(self):
+    def test_2_before_the_ptt_line_step_refused_before_the_y(self):
+        mid, m, prep = self.refused_before_the_y("REHEARSAL NO PTT STEP", "ptt_line", "")
+        self.assertIn("has not been confirmed on the dummy-load bench", prep["error"])
+        self.note(f"2 core key_prepare: {prep['error']!r}; core get {mid}: state={m['state']}; nothing handed down")
+
+    def test_3_before_first_on_air_refused_before_the_y(self):
+        self.approve(gale_key.PTT_CONFIRMED_NAME)
+        mid, m, prep = self.refused_before_the_y(
+            "REHEARSAL NO FIRST ON AIR", "first_on_air",
+            ". On the station screen open SETTINGS, then STEPS, and do FIRST ON AIR")
+        self.assertIn("the first on-air key is not recorded", prep["error"])
+        self.note(f"3 core key_prepare: {prep['error']!r}; core get {mid}: state={m['state']}; nothing handed down")
+
+    def test_4_gale_key_refuses_after_the_y_rejected_and_failed(self):
+        self.approve(gale_key.PTT_CONFIRMED_NAME, gale_key.ON_AIR_NAME)
+        # gale-key looks for the sound card when it keys; no step and no earlier program does.
+        card, gone = self.p("asound/FAKECARD/id"), self.p("asound/FAKECARD/id.gone")
+        os.rename(card, gone)
+        self.addCleanup(os.rename, gone, card)
         n_rx, n_key = len(self.rx_log()), len(self.key_log())
         mid = self.compose("REHEARSAL REFUSED")
         sha, _ = self.frame_sha(mid)
@@ -489,8 +540,7 @@ class Rehearsal(unittest.TestCase):
         m = self.message(mid)
         last = self.ctl({"cmd": "status"})["last"][0]
         self.assertEqual((last["sha256"], last["service"], last["channel"], last["result"]), (sha, SERVICE, CHANNEL, "refused"))
-        # gale-key's first marker gate: the PTT line was never confirmed on the bench (a root step).
-        self.assertIn("has not been confirmed on the dummy-load bench", last["why"])
+        self.assertIn("no ALSA card named FAKECARD", last["why"])
         self.assertEqual(m["state"], "failed", m)
         self.assertIn("not keyed: " + last["why"], m["last_error"])
         klog = self.key_log()[n_key:]
@@ -499,16 +549,17 @@ class Rehearsal(unittest.TestCase):
         self.assertFalse([r for r in self.ptt_log() if r.get("ev", "").startswith("assert")], "PTT was asserted")
         self.assertEqual(self.sends_logged(n_rx), ["send-accepted kind=operator ok=True", "send-ordered kind=operator",
                                                    f"send-done kind=operator ok=False why_code=refused why={last['why']}"])
-        self.note(f"2 core get {mid}: state={m['state']} last_error={m['last_error']!r}")
-        self.note(f"2 core log: {self.core_lines(mid)[-1]}")
-        self.note(f"2 core frame sha256: {sha}")
-        self.note(f"2 controller status.last[0]: {json.dumps(last)}")
-        self.note(f"2 controller log: {'; '.join(self.sends_logged(n_rx))}")
+        self.note(f"4 core get {mid}: state={m['state']} last_error={m['last_error']!r}")
+        self.note(f"4 core log: {self.core_lines(mid)[-1]}")
+        self.note(f"4 core frame sha256: {sha}")
+        self.note(f"4 controller status.last[0]: {json.dumps(last)}")
+        self.note(f"4 controller log: {'; '.join(self.sends_logged(n_rx))}")
         for r in klog:
-            self.note(f"2 gale-key log: {json.dumps(r)}")
-        self.note("2 fake PTT line: never asserted")
+            self.note(f"4 gale-key log: {json.dumps(r)}")
+        self.note("4 fake PTT line: never asserted")
 
-    def test_3_emcon_on_nothing_is_handed_down(self):
+    def test_5_emcon_on_nothing_is_handed_down(self):
+        self.approve(gale_key.PTT_CONFIRMED_NAME, gale_key.ON_AIR_NAME)
         before = self.ctl({"cmd": "status"})["last"]
         mid = self.compose("REHEARSAL EMCON")
         self.assertTrue(self.api(cmd="emcon", on="Y").get("emcon"))
@@ -516,21 +567,18 @@ class Rehearsal(unittest.TestCase):
             prep, conf = self.y(mid)
             refusal = prep if conf is None else conf
             self.assertFalse(refusal.get("ok") and refusal.get("asked"), refusal)
+            self.assertIn("EMCON", refusal.get("error", ""), refusal)
             time.sleep(2)
             m = self.message(mid)
             self.assertEqual(m["state"], "written", m)
             self.assertEqual(self.ctl({"cmd": "status"})["last"], before, "nothing reached the controller")
         finally:
             self.release_emcon()
-        self.note(f"3 EMCON on: core {'key_prepare' if conf is None else 'key_confirm'} refused: "
+        self.note(f"5 EMCON on: core {'key_prepare' if conf is None else 'key_confirm'} refused: "
                   f"{refusal.get('error')!r}; core get {mid}: state={m['state']}; controller status.last unchanged")
 
-    def test_4_keyed_confirmed_and_sent(self):
-        # The station's approvals, as the root steps leave them (gale-key --confirm-ptt-line,
-        # --first-on-air): here this user's files, which gale-key believes under --test-fakes only.
-        for name in (gale_key.PTT_CONFIRMED_NAME, gale_key.ON_AIR_NAME):
-            gale_key.write_marker(self.p("gk/state", name), {"marker": name, "host": gale_key.host_name(),
-                                                             "written": "rehearsal", "ptt": "rts"})
+    def test_6_keyed_confirmed_and_sent(self):
+        self.approve(gale_key.PTT_CONFIRMED_NAME, gale_key.ON_AIR_NAME)
         n_rx, n_key, n_ptt = len(self.rx_log()), len(self.key_log()), len(self.ptt_log())
         mid = self.compose("REHEARSAL ONE")
         sha, frame = self.frame_sha(mid)
@@ -573,18 +621,18 @@ class Rehearsal(unittest.TestCase):
         self.assertEqual(self.sends_logged(n_rx), ["send-accepted kind=operator ok=True", "send-ordered kind=operator",
                                                    "send-done kind=operator ok=True why_code=keyed"])
         self.wait(lambda: not list(pathlib.Path(self.p("spool")).rglob("sis-*")), "the spool emptied")
-        self.note(f"4 core get {mid}: state={m['state']} sends={m.get('sends')}")
-        self.note(f"4 core log: {self.core_lines(mid)[-1]}")
-        self.note(f"4 core frame sha256: {sha}")
-        self.note(f"4 controller status.last[0]: {json.dumps(last)}")
-        self.note(f"4 controller log: {'; '.join(self.sends_logged(n_rx))}")
+        self.note(f"6 core get {mid}: state={m['state']} sends={m.get('sends')}")
+        self.note(f"6 core log: {self.core_lines(mid)[-1]}")
+        self.note(f"6 core frame sha256: {sha}")
+        self.note(f"6 controller status.last[0]: {json.dumps(last)}")
+        self.note(f"6 controller log: {'; '.join(self.sends_logged(n_rx))}")
         for r in klog:
-            self.note(f"4 gale-key log: {json.dumps(r)}")
-        self.note(f"4 burst WAV in the spool, sha256 {self.spool.seen[burst]}: equal to gale-tx 110a 600S of the core's frame")
-        self.note(f"4 fake PTT line: {ptt}; fake aplay played {os.path.basename(played[0]['args'][-1])}")
+            self.note(f"6 gale-key log: {json.dumps(r)}")
+        self.note(f"6 burst WAV in the spool, sha256 {self.spool.seen[burst]}: equal to gale-tx 110a 600S of the core's frame")
+        self.note(f"6 fake PTT line: {ptt}; fake aplay played {os.path.basename(played[0]['args'][-1])}")
         # No real device was opened by the controller or gale-key.
         self.assertEqual(jsonl(self.p("rx_guard.jsonl")) + jsonl(self.p("key_guard.jsonl")), [])
-        self.note("4 device guard: no real serial port or sound device was opened")
+        self.note("6 device guard: no real serial port or sound device was opened")
 
 
 if __name__ == "__main__":
