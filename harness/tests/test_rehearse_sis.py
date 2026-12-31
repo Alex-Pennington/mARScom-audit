@@ -31,7 +31,9 @@ two other orders were tried on this stand (2026-11-27): a controller that starts
 does not answer has its first tune deferred by the keyed guard until the schedule's next tune
 point (docs/rx-scheduler.md, "The keyed guard"), so it names no channel and the core's y is
 refused, "no channel for service"; a gale-key that starts while the controller does not run
-takes no order until it is restarted, and every send is rejected with its sentence. Then:
+takes no order until it is restarted, and every send is rejected with its sentence. Each start of
+the core is in EMCON: after the restart the stand proves that and releases it with the two calls
+of the core's API, the question and then the yes, as tools/emcon_start.py gives them. Then:
 
   1. the controller serves SIS to the core's unit, and the core binds SAP 13 on sis-amateur.sock;
   2. a message sent before the station's approvals are there: the core hands it down after the
@@ -78,6 +80,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "tools"))
 sys.path.insert(0, HERE)
 
+import emcon_start  # noqa: E402
 import gale_key  # noqa: E402
 import sis  # noqa: E402
 from test_gale_key import FAKE_APLAY, GUARD as KEY_GUARD  # noqa: E402
@@ -306,6 +309,14 @@ class Rehearsal(unittest.TestCase):
                                timeout=120)
             assert r.returncode == 0, r.stdout + r.stderr
             cls.ready(kind)
+        st = cls.api(cmd="status")
+        assert (st.get("emcon"), st.get("emcon_cause")) == (True, "restart"), f"a started core is not in EMCON: {st}"
+        cls.release_emcon()
+
+    @classmethod
+    def release_emcon(cls):
+        """As the operator: the question, which changes nothing, then the yes to the count and the modes it names."""
+        emcon_start.release(lambda req: cls.api(**req), cls.note, CALL)
 
     @classmethod
     def ready(cls, kind):
@@ -510,7 +521,7 @@ class Rehearsal(unittest.TestCase):
             self.assertEqual(m["state"], "written", m)
             self.assertEqual(self.ctl({"cmd": "status"})["last"], before, "nothing reached the controller")
         finally:
-            self.assertFalse(self.api(cmd="emcon", on="N").get("emcon"))
+            self.release_emcon()
         self.note(f"3 EMCON on: core {'key_prepare' if conf is None else 'key_confirm'} refused: "
                   f"{refusal.get('error')!r}; core get {mid}: state={m['state']}; controller status.last unchanged")
 
