@@ -1,6 +1,6 @@
 # Phase 46 follow-up · Single-message reads
 
-[Results](https://github.com/Alex-Pennington/mARScom/blob/main/READS46.md) · [Hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50540897695) · [Phase 46 trace definitions](../phase46/README.md)
+[Results](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/READS46.md) · [Hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50540897695) · [Phase 46 trace definitions](../phase46/README.md)
 
 Use the Linux dependencies and collection commands from Phase 46, substituting prepare-reads46.sh for prepare-admission46.sh and a fresh directory. The collector is unchanged. Run the following commands from this Audit checkout, substituting the two assembled roots containing P, contracts and the corresponding release bP. Use the same CPU placement, shared-host launcher and short-slice binary as Phase 46.
 

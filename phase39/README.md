@@ -1,6 +1,6 @@
 # Phase 39 · API handler attribution
 
-[Hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50495199465) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6) · [Decisions](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE39.md)
+[Hosted jobs](https://github.com/Alex-Pennington/mARScom/actions/runs/50495199465) · [Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6) · [Decisions](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE39.md)
 
 Reproduce on Linux with logical CPUs 0–3, 100 µs slice support and the [workflow dependencies](https://github.com/Alex-Pennington/mARScom/blob/main/.github/workflows/handler.yml). Run from the index checkout with a new destination.
 

@@ -1,6 +1,6 @@
 # Phase 38 · Matching client and API status requests
 
-[Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50492439333) · [Decision](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE38.md)
+[Network #6](https://github.com/Alex-Pennington/mARScom-network/issues/6) · [Hosted runs](https://github.com/Alex-Pennington/mARScom/actions/runs/50492439333) · [Decision](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE38.md)
 
 ## Reproduce
 

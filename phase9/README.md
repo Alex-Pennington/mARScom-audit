@@ -1,6 +1,6 @@
 # Phase 9 · Loopback inbox latency
 
-[Run from the index](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE9.md) · [First control](control.csv) · [Second control](reference.csv) · [Replay](replay/comparison.csv) · [Repeat](repeat/comparison.csv) · [Native checks](native.csv)
+[Run from the index](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE9.md) · [First control](control.csv) · [Second control](reference.csv) · [Replay](replay/comparison.csv) · [Repeat](repeat/comparison.csv) · [Native checks](native.csv)
 
 ## What changed
 

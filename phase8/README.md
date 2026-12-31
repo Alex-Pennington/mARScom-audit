@@ -1,6 +1,6 @@
 # Phase 8 controller audit
 
-[Release and commands](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE8.md) · [Native tests](native.csv) · [Executable hashes](binaries.sha256)
+[Release and commands](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE8.md) · [Native tests](native.csv) · [Executable hashes](binaries.sha256)
 
 ## Separating the measurements
 

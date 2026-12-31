@@ -1,6 +1,6 @@
 # Phase 22 · ACK and status under writer load
 
-[Release report](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE22.md) · [Hosted comparison](https://github.com/Alex-Pennington/mARScom/actions/runs/50396176669) · [Raw evidence](evidence)
+[Release report](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE22.md) · [Hosted comparison](https://github.com/Alex-Pennington/mARScom/actions/runs/50396176669) · [Raw evidence](evidence)
 
 ## Reproduce
 

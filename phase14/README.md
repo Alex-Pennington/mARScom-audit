@@ -1,6 +1,6 @@
 # Phase 14 · Safety and authorization checks
 
-[Issue dispositions](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE14.md) · [Native results](evidence/native.csv) · [Browser cases](evidence/runs/browser.json) · [Concurrent replay](evidence/replay/comparison.csv) · [Idle replay](evidence/idle/comparison.csv)
+[Issue dispositions](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE14.md) · [Native results](evidence/native.csv) · [Browser cases](evidence/runs/browser.json) · [Concurrent replay](evidence/replay/comparison.csv) · [Idle replay](evidence/idle/comparison.csv)
 
 ## Software evidence
 

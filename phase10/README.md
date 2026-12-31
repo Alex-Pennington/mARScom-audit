@@ -1,6 +1,6 @@
 # Phase 10 performance audits
 
-[Reproduce from the index](https://github.com/Alex-Pennington/mARScom/blob/main/PHASE10.md) · [Summary](report/summary.json) · [Timings](report/measurements.csv) · [Quality](report/quality.csv) · [Coverage](report/coverage.csv) · [Layers](report/layers.csv) · [Groups](report/groups.csv)
+[Reproduce from the index](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/PHASE10.md) · [Summary](report/summary.json) · [Timings](report/measurements.csv) · [Quality](report/quality.csv) · [Coverage](report/coverage.csv) · [Layers](report/layers.csv) · [Groups](report/groups.csv)
 
 ## Reading the results
 
@@ -13,7 +13,7 @@ Start with the [timing decisions](report/measurements.csv). Filter by layer, gro
 
 ## Evidence and comparability
 
-The unchanged [Phase 1 runner](../run.py) uses the original clean fixtures. The [manifest](evidence/repeat/manifest.json) identifies those fixtures separately from executable hashes. The [index](https://github.com/Alex-Pennington/mARScom/blob/main/verify-phase10.sh) selects the child sources. The historical service table, payload, request, observation schema, trial order, ALE words and link outcomes are verified before interpreting durations. The [15 supplemental transfers](evidence/link-result/transfers.csv) retain their own far-indication and node-confirmation endpoints.
+The unchanged [Phase 1 runner](../run.py) uses the original clean fixtures. The [manifest](evidence/repeat/manifest.json) identifies those fixtures separately from executable hashes. The [index](https://github.com/Alex-Pennington/mARScom/blob/main/history/phases/verify-phase10.sh) selects the child sources. The historical service table, payload, request, observation schema, trial order, ALE words and link outcomes are verified before interpreting durations. The [15 supplemental transfers](evidence/link-result/transfers.csv) retain their own far-indication and node-confirmation endpoints.
 
 * [Native suite times](evidence/native.csv) cover 73 Apps host checks against Phase 9 and [36 extraction checks](suites.csv) against retained Phase 3 and 4 CTest timings. The payload test uses its original CTest cost entry. Suite times include harness startup and any built-in waits. The 44-case RLSU suite uses the 1.416 s Phase 3 run. The 51 radio head cases use the 85.546 s Phase 4 fake hardware run. The scanner compares each synthetic input with the same-run reference and requires the three Phase 4 input hashes and decoded words.
 * [App trials](evidence/apps.csv) measure file delivery through peer readback and sender ACK for four sizes, plus form listing, BBS status and session counters. Framed chat requires exact peer content and sender ACK. Bundle generation checks length and fingerprint presence. All nine operations have 25 trials. File content, counters and fixture state must match. [Codec2 trials](evidence/voice.csv) use five 20-second synthetic clips per mode with a fixed seed. Each encode and decode includes process startup. The checks cover frame counts and nonempty audio, not intelligibility. [App](app-reference.csv) and [voice](voice-reference.csv) reference runs were collected separately on this release. No Phase 1 thresholds existed for these probes.
