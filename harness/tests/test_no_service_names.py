@@ -67,7 +67,6 @@ ALLOWED = {
     "scripts/fresh_records.py": (CORE_CONF, CORE_DATA),    # the settings file and database folder it holds
     "scripts/install.sh": (CORE_APP, REPO_NAME),           # the core's folder name; its repository, fetched for DRAWS
     "scripts/install_core.sh": (REPO_NAME, CORE_NAME),
-    "scripts/install_gale_term.sh": (REPO_NAME, CORE_NAME),
     "src/ale_scan.cpp": (WORLD_DOC,),                      # the comment citing the identity file's document
     "tools/gale_key.py": (RETIRED_PLAN, REPO_NAME),        # the retired-key list; the core's repository in a comment
     "tools/gale_rx.py": (REPO_NAME,),
@@ -75,7 +74,6 @@ ALLOWED = {
     "tools/link_quality.py": (REPO_NAME,),        # the core checkout key
     "tools/mode_table.py": (REPO_NAME,),          # the table's core commit field
     "tools/radio_head.py": (REPO_NAME,),                   # the unit's README, in the core's repository
-    "tools/gale_term.py": (REPO_NAME,),
     "tools/agent_walk.py": (REPO_NAME, "side-loaded by MARS members"),
     "tools/deploy_station.py": ("MARS members side-load",),
     "tools/voice_leg.py": ("MARS members side-load",),
