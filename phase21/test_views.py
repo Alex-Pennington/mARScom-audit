@@ -10,9 +10,21 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import pairs
 
 
+def release(case, port):
+    """Each start of the core is in EMCON: its release is a question and then a yes
+    (apps appliance/docs/api.md, "emcon")."""
+    asked = pairs.call(port, cmd='emcon', on='N')
+    case.assertTrue(asked['ok'], asked)
+    case.assertIs(asked['released'], False, asked)
+    done = pairs.call(port, cmd='emcon', on='N', prepare_id=asked['prepare_id'], confirm='Y')
+    case.assertTrue(done['ok'], done)
+    case.assertIs(done['emcon'], False, done)
+
+
 class Views(unittest.TestCase):
     def test_parallel_waiters_only_get_their_own_committed_message(self):
         with pairs.stations(root,None,False) as a, ThreadPoolExecutor(max_workers=8) as executor:
+            release(self,a+1)
             self.assertTrue(pairs.call(a,cmd='emcon',on='Y')['ok'])
             messages = [pairs.call(a,**dict(pairs.request,text=f'SYNTHETIC VIEW {i}',prec='O'))
                         for i in range(4)]
@@ -41,7 +53,7 @@ class Views(unittest.TestCase):
 
             futures = [executor.submit(read,m) for m in messages*2]
             barrier.wait()
-            self.assertTrue(pairs.call(a,cmd='emcon',on='N')['ok'])
+            release(self,a)
             for f in futures:
                 f.result()
             self.assertFalse(pairs.call(a+1,cmd='get',id='NEVER-SENT')['ok'])
