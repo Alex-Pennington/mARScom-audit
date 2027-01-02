@@ -11,7 +11,7 @@ not scanned: the tables (plans/), documents (docs/), tests and their fixtures (t
 
 The kiosk keeps its tests beside its source, so they are under a scanned root. A kiosk test
 (is_test: vitest's own pattern, *.test.ts and *.test.tsx under apps/gale-web/src) is a test like
-any in tests/ and is not scanned. Every other kiosk file is scanned, the stub core and the test
+any in tests/ and is not scanned. Every other kiosk file is scanned, the test
 setup included, and no scanned kiosk file may import a test.
 
 A proper name that happens to hold a service's word, and is no service rule, is allowed by its
@@ -59,8 +59,6 @@ CORE_APP = "CORE_APP=phoenix-nest-mars"                # the core's folder name,
 ALLOWED = {
     # Generated spellings of the core's existing API command, not a service selector.
     "apps/gale-web/src/core/core-api.gen.ts": ("'mars_import',", "mars_import: { class: 'change' },"),
-    "apps/gale-web/src/core/stub-roundtrip.ts": (REPO_NAME,),
-    "apps/gale-web/src/core/stub.ts": (REPO_NAME,),
     "apps/gale-web/src/screens/steps/Steps.tsx": (REPO_NAME,),
     "scripts/build_image.sh": (REPO_NAME, CORE_NAME),
     "scripts/station_values.py": (CORE_CONF,),
@@ -169,7 +167,7 @@ class NoServiceNames(unittest.TestCase):
     def test_proper_names_still_count_service_literals(self):
         examples = {
             "apps/gale-web/src/core/core-api.gen.ts": "'mars_import',\nmars_import: { class: 'change' },",
-            "apps/gale-web/src/core/stub.ts": REPO_NAME,
+            "apps/gale-web/src/screens/steps/Steps.tsx": REPO_NAME,
             "tools/ldg_tuner.py": PROGRAM_NAME,
             "tools/agent_walk.py": "side-loaded by MARS members",
             "tools/voice_leg.py": "MARS members side-load",
@@ -182,10 +180,10 @@ class NoServiceNames(unittest.TestCase):
                 self.assertGreater(count("tools/service_route.py", name), 0)
 
     def test_a_kiosk_test_is_a_test(self):
-        for rel in ("apps/gale-web/src/core/stub.test.ts", "apps/gale-web/src/screens/compose.test.tsx",
+        for rel in ("apps/gale-web/src/core/client.test.ts", "apps/gale-web/src/screens/net/net.test.tsx",
                     "apps/gale-web/src/a.test.ts"):
             self.assertTrue(is_test(rel), rel)
-        for rel in ("apps/gale-web/src/core/stub.ts", "apps/gale-web/src/core/stub-radio.ts",
+        for rel in ("apps/gale-web/src/core/client.ts", "apps/gale-web/src/core/scanner.ts",
                     "apps/gale-web/src/test-setup.ts", "apps/gale-web/src/test.ts",
                     "apps/gale-web/src/core/contest.ts", "apps/gale-web/src/core/a.test.js",
                     "apps/gale-web/src/core/a.test.ts.sh", "tools/a.test.ts", "scripts/a.test.tsx",
