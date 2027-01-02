@@ -47,7 +47,7 @@ class QueueTest(unittest.TestCase):
         for msg in batch:
             self.assertEqual(self.state(self.a, msg), 'queued')
             self.assertIsNone(self.state(self.b, msg))
-        self.command('emcon', on='N')
+        pairs.release(self.a)
         self.delivered(batch)
 
     def test_peer_emcon_holds_ack(self):
@@ -59,7 +59,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(self.state(self.b, msg), 'received')
         time.sleep(.25)
         self.assertEqual(self.state(self.a, msg), 'sent')
-        self.assertTrue(pairs.call(self.b, cmd='emcon', on='N')['ok'])
+        pairs.release(self.b)
         self.delivered([msg])
 
     def test_hold_cancel_requeue(self):
@@ -67,7 +67,7 @@ class QueueTest(unittest.TestCase):
         held, cancelled = self.send(1), self.send(2)
         self.command('hold', id=held['id'])
         self.command('cancel', id=cancelled['id'])
-        self.command('emcon', on='N')
+        pairs.release(self.a)
         self.delivered([self.send(3)])
         for msg, state in [(held, 'held'), (cancelled, 'cancelled')]:
             self.assertEqual(self.state(self.a, msg), state)
@@ -99,6 +99,7 @@ class GapTest(unittest.TestCase):
                         time.sleep(.05)
                     else:
                         self.fail('loopback unavailable')
+                    pairs.release(peer)
                 start = time.monotonic()
                 msg = pairs.call(port, **pairs.request, prec='R')
                 self.assertTrue(msg['ok'])

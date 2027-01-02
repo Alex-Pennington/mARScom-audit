@@ -39,6 +39,7 @@ class Dispatch(unittest.TestCase):
                 try:
                     for p in (port, port+1):
                         self.wait_for(lambda: pairs.call(p, cmd='status')['modem_ready'])
+                        pairs.release(p)
                     with closing(sqlite3.connect(Path(tmp)/'A.db', isolation_level=None)) as db:
                         db.execute("""CREATE TRIGGER reject_attempt BEFORE INSERT ON events
                                    WHEN NEW.text LIKE 'sending, attempt %'

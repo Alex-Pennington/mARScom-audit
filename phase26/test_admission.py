@@ -31,6 +31,7 @@ def station(tmp):
                 time.sleep(.025)
             else:
                 raise RuntimeError('station unavailable')
+            pairs.release(target)
         yield port
     finally:
         pairs.stop(p)

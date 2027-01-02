@@ -26,6 +26,17 @@ def call(port, **message):
             return json.loads(f.readline())
 
 
+def release(port):
+    """Each start of the core is in EMCON: release it with the two steps, the question and then
+    the yes (apps appliance/docs/api.md, "emcon"). Raises when EMCON is still on."""
+    asked = call(port, cmd='emcon', on='N')
+    if asked.get('prepare_id'):
+        call(port, cmd='emcon', on='N', prepare_id=asked['prepare_id'], confirm='Y')
+    status = call(port, cmd='status')
+    if status.get('emcon') is not False:
+        raise RuntimeError('still in EMCON after the release')
+
+
 def setup(root):
     os.environ['S5066_NODE'] = str(root/'bG/s5066-node')
     os.environ['S5066_CHANNEL'] = str(root/'bG/s5066-channel')
@@ -92,6 +103,8 @@ def stations(root, sim, linked):
                 time.sleep(.1)
             else:
                 raise RuntimeError('modem unavailable')
+        for target in (port, port+1):
+            release(target)
         yield port
 
 
