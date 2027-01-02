@@ -61,10 +61,10 @@ class Coverage(unittest.TestCase):
                 self.assertTrue(any(isinstance(n, ast.Call) and isinstance(n.func, ast.Name)
                                     and n.func.id == "main_reads" and any(isinstance(a, ast.Constant)
                                     and a.value == state for a in n.args) for n in ast.walk(fn)), (path, state))
-            self.assertIn(f"`{WEB}/link.test.tsx`", evidence)
+            self.assertNotIn("link.test.tsx", evidence)
         # One file-level citation plus one at each of the stand's two observations.
         expected = Counter({("35", "tools/agent_walk.py"): 3, ("35", "tools/ale_leg.py"): 1,
-                         ("35", f"{WEB}/link.test.tsx"): 1, ("35", f"{WEB}/link.ts"): 1})
+                         ("35", f"{WEB}/link.ts"): 1})
         self.assertEqual(Counter(citations()), expected)
 
 
