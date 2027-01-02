@@ -65,6 +65,7 @@ ALLOWED = {
     "scripts/fresh_records.py": (CORE_CONF, CORE_DATA),    # the settings file and database folder it holds
     "scripts/install.sh": (CORE_APP, REPO_NAME),           # the core's folder name; its repository, fetched for DRAWS
     "scripts/install_core.sh": (REPO_NAME, CORE_NAME),
+    "scripts/install_gale_term.sh": (REPO_NAME, CORE_NAME),  # its --core stage installs the core
     "src/ale_scan.cpp": (WORLD_DOC,),                      # the comment citing the identity file's document
     "tools/gale_key.py": (RETIRED_PLAN, REPO_NAME),        # the retired-key list; the core's repository in a comment
     "tools/gale_rx.py": (REPO_NAME,),
